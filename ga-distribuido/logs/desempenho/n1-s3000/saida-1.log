@@ -1,0 +1,30 @@
+20:16:13.520 INFO  no 1 ouvindo na porta 50071
+20:16:13.526 INFO  iniciando eleicao: inicializacao
+20:16:13.526 INFO  no 1 e o lider, epoca 1
+20:16:15.543 INFO  iniciando job-1795475775537 com a instancia kroA100
+20:16:15.573 INFO  ilha entrou no job-1795475775537
+20:16:15.602 INFO  melhor global 72793 (no 1, geracao 50)
+20:16:15.621 INFO  melhor global 54615 (no 1, geracao 100)
+20:16:15.634 INFO  melhor global 42704 (no 1, geracao 150)
+20:16:15.648 INFO  melhor global 35105 (no 1, geracao 200)
+20:16:15.662 INFO  melhor global 30279 (no 1, geracao 250)
+20:16:15.683 INFO  melhor global 27949 (no 1, geracao 300)
+20:16:15.691 INFO  melhor global 25760 (no 1, geracao 350)
+20:16:15.703 INFO  melhor global 24616 (no 1, geracao 400)
+20:16:15.710 INFO  melhor global 23567 (no 1, geracao 450)
+20:16:15.717 INFO  melhor global 23493 (no 1, geracao 500)
+20:16:15.729 INFO  melhor global 23130 (no 1, geracao 550)
+20:16:15.735 INFO  melhor global 22941 (no 1, geracao 600)
+20:16:15.743 INFO  melhor global 22609 (no 1, geracao 650)
+20:16:15.749 INFO  melhor global 22504 (no 1, geracao 700)
+20:16:15.759 INFO  melhor global 22373 (no 1, geracao 750)
+20:16:15.769 INFO  melhor global 21810 (no 1, geracao 800)
+20:16:15.775 INFO  melhor global 21702 (no 1, geracao 850)
+20:16:15.792 INFO  melhor global 21670 (no 1, geracao 1000)
+20:16:17.873 INFO  melhor global 21425 (no 1, geracao 17600)
+20:16:35.543 INFO  parando job-1795475775537: 20 s de execucao
+20:16:35.547 INFO  ===== RESULTADO job-1795475775537 =====
+20:16:35.547 INFO  instancia: kroA100  motivo da parada: 20 s de execucao
+20:16:35.547 INFO  geracoes: 139254  tempo: 20004 ms
+20:16:35.553 INFO  melhor custo: 21425 (ilha 1)  gap: 0.67%
+20:16:35.553 INFO  rota: [34, 61, 59, 76, 22, 97, 90, 44, 31, 14, 16, 10, 46, 62, 5, 48, 89, 9, 83, 71, 20, 73, 58, 35, 98, 37, 23, 17, 78, 52, 87, 15, 93, 21, 69, 65, 25, 64, 3, 18, 74, 96, 55, 79, 30, 88, 41, 7, 91, 0, 92, 27, 66, 57, 60, 50, 86, 24, 80, 68, 63, 39, 53, 1, 43, 49, 72, 67, 84, 38, 81, 94, 12, 75, 32, 36, 4, 51, 77, 95, 29, 47, 99, 40, 70, 13, 2, 42, 45, 28, 33, 82, 54, 6, 8, 56, 19, 11, 26, 85]

@@ -1,0 +1,34 @@
+20:17:37.605 INFO  no 8 ouvindo na porta 50078
+20:17:37.625 INFO  iniciando eleicao: inicializacao
+20:17:37.632 INFO  no 8 e o lider, epoca 1
+20:17:38.648 WARN  no 4 suspeito
+20:17:38.655 WARN  no 7 suspeito
+20:17:38.726 INFO  no 7 voltou
+20:17:38.829 INFO  no 4 voltou
+20:17:39.660 INFO  iniciando job-1795475859660 com a instancia kroA100
+20:17:39.667 INFO  ilha entrou no job-1795475859660
+20:17:39.766 INFO  melhor global 65818 (no 8, geracao 50)
+20:17:39.839 INFO  melhor global 49524 (no 8, geracao 100)
+20:17:39.891 INFO  melhor global 38938 (no 8, geracao 150)
+20:17:39.929 INFO  melhor global 30255 (no 8, geracao 200)
+20:17:39.962 INFO  melhor global 27704 (no 8, geracao 250)
+20:17:40.017 INFO  melhor global 25778 (no 8, geracao 300)
+20:17:40.045 INFO  melhor global 25168 (no 8, geracao 350)
+20:17:40.067 INFO  melhor global 24416 (no 8, geracao 400)
+20:17:40.115 INFO  melhor global 24322 (no 8, geracao 450)
+20:17:40.127 INFO  melhor global 24165 (no 1, geracao 100)
+20:17:40.132 INFO  melhor global 23600 (no 2, geracao 400)
+20:17:40.158 INFO  melhor global 23511 (no 2, geracao 450)
+20:17:40.234 INFO  melhor global 23359 (no 2, geracao 550)
+20:17:40.251 INFO  melhor global 23355 (no 2, geracao 600)
+20:17:40.286 INFO  melhor global 23115 (no 2, geracao 700)
+20:17:40.325 INFO  melhor global 22430 (no 2, geracao 800)
+20:17:41.331 INFO  melhor global 22251 (no 8, geracao 2550)
+20:17:41.428 INFO  melhor global 21807 (no 2, geracao 2750)
+20:17:53.857 WARN  nao consegui gravar o checkpoint: java.nio.file.AccessDeniedException: logs\desempenho\n8-s3000\checkpoints\node-8.ckpt.tmp -> logs\desempenho\n8-s3000\checkpoints\node-8.ckpt
+20:18:00.636 INFO  parando job-1795475859660: 20 s de execucao
+20:18:00.715 INFO  ===== RESULTADO job-1795475859660 =====
+20:18:00.717 INFO  instancia: kroA100  motivo da parada: 20 s de execucao
+20:18:00.717 INFO  geracoes: 28926  tempo: 21041 ms
+20:18:00.735 INFO  melhor custo: 21807 (ilha 2)  gap: 2.47%
+20:18:00.735 INFO  rota: [21, 69, 65, 25, 64, 3, 96, 55, 79, 30, 88, 41, 7, 91, 74, 18, 89, 48, 5, 62, 0, 92, 27, 66, 57, 68, 63, 39, 53, 1, 43, 49, 81, 94, 12, 75, 32, 36, 4, 51, 77, 95, 38, 29, 47, 99, 40, 70, 13, 2, 42, 45, 28, 33, 82, 54, 84, 67, 72, 80, 24, 60, 50, 86, 8, 6, 56, 19, 11, 26, 85, 34, 61, 59, 76, 22, 97, 44, 90, 46, 31, 10, 14, 16, 58, 73, 20, 71, 9, 83, 35, 98, 37, 23, 17, 78, 52, 87, 15, 93]

@@ -1,0 +1,38 @@
+20:19:00.376 INFO  no 4 ouvindo na porta 50074
+20:19:00.387 INFO  iniciando eleicao: inicializacao
+20:19:00.389 INFO  no 4 e o lider, epoca 1
+20:19:02.403 INFO  iniciando job-1795475942403 com a instancia kroA100
+20:19:02.403 INFO  ilha entrou no job-1795475942403
+20:19:02.514 INFO  melhor global 72461 (no 4, geracao 50)
+20:19:02.556 INFO  melhor global 54036 (no 4, geracao 100)
+20:19:02.608 INFO  melhor global 39107 (no 1, geracao 100)
+20:19:02.618 INFO  melhor global 38131 (no 4, geracao 150)
+20:19:02.638 INFO  melhor global 33412 (no 1, geracao 150)
+20:19:02.667 INFO  melhor global 32608 (no 4, geracao 200)
+20:19:02.671 INFO  melhor global 32079 (no 3, geracao 150)
+20:19:02.677 INFO  melhor global 29428 (no 1, geracao 200)
+20:19:02.682 INFO  melhor global 28819 (no 2, geracao 150)
+20:19:02.698 INFO  melhor global 28312 (no 4, geracao 250)
+20:19:02.705 INFO  melhor global 26650 (no 3, geracao 200)
+20:19:02.716 INFO  melhor global 26609 (no 1, geracao 250)
+20:19:02.728 INFO  melhor global 25679 (no 3, geracao 250)
+20:19:02.740 INFO  melhor global 25219 (no 2, geracao 250)
+20:19:02.777 INFO  melhor global 24499 (no 3, geracao 300)
+20:19:02.783 INFO  melhor global 24318 (no 4, geracao 350)
+20:19:02.838 INFO  melhor global 23258 (no 4, geracao 400)
+20:19:02.878 INFO  melhor global 23011 (no 1, geracao 450)
+20:19:02.898 INFO  melhor global 22992 (no 3, geracao 450)
+20:19:02.907 INFO  melhor global 22935 (no 2, geracao 400)
+20:19:02.930 INFO  melhor global 22542 (no 3, geracao 500)
+20:19:02.986 INFO  melhor global 22517 (no 3, geracao 600)
+20:19:03.017 INFO  melhor global 22312 (no 3, geracao 650)
+20:19:03.077 INFO  melhor global 22219 (no 2, geracao 650)
+20:19:03.097 INFO  melhor global 22181 (no 3, geracao 800)
+20:19:03.124 INFO  melhor global 22139 (no 2, geracao 750)
+20:19:03.138 INFO  melhor global 22100 (no 1, geracao 900)
+20:19:23.400 INFO  parando job-1795475942403: 20 s de execucao
+20:19:23.453 INFO  ===== RESULTADO job-1795475942403 =====
+20:19:23.453 INFO  instancia: kroA100  motivo da parada: 20 s de execucao
+20:19:23.453 INFO  geracoes: 50764  tempo: 21040 ms
+20:19:23.473 INFO  melhor custo: 22100 (ilha 1)  gap: 3.84%
+20:19:23.473 INFO  rota: [11, 54, 82, 33, 6, 8, 56, 86, 50, 67, 84, 38, 29, 28, 45, 42, 2, 13, 70, 40, 99, 47, 51, 77, 95, 4, 36, 32, 75, 12, 94, 81, 49, 72, 43, 1, 53, 39, 63, 68, 80, 24, 60, 57, 66, 27, 92, 0, 91, 7, 41, 88, 30, 79, 55, 96, 74, 18, 3, 64, 25, 65, 69, 21, 93, 15, 87, 52, 78, 89, 48, 5, 62, 9, 83, 17, 23, 37, 98, 35, 71, 20, 73, 58, 16, 14, 10, 31, 46, 90, 44, 97, 22, 76, 59, 61, 34, 85, 26, 19]

@@ -1,0 +1,34 @@
+20:15:15.999 INFO  no 4 ouvindo na porta 50074
+20:15:16.013 INFO  iniciando eleicao: inicializacao
+20:15:16.014 INFO  no 4 e o lider, epoca 1
+20:15:18.034 INFO  iniciando job-1795475718022 com a instancia kroA100
+20:15:18.043 INFO  ilha entrou no job-1795475718022
+20:15:18.117 INFO  melhor global 69302 (no 4, geracao 50)
+20:15:18.175 INFO  melhor global 48210 (no 4, geracao 100)
+20:15:18.226 INFO  melhor global 45259 (no 3, geracao 100)
+20:15:18.235 INFO  melhor global 39413 (no 1, geracao 100)
+20:15:18.253 INFO  melhor global 34852 (no 2, geracao 100)
+20:15:18.260 INFO  melhor global 34779 (no 3, geracao 150)
+20:15:18.262 INFO  melhor global 33323 (no 4, geracao 200)
+20:15:18.290 INFO  melhor global 29881 (no 4, geracao 250)
+20:15:18.323 INFO  melhor global 26747 (no 1, geracao 250)
+20:15:18.344 INFO  melhor global 26653 (no 2, geracao 200)
+20:15:18.360 INFO  melhor global 25450 (no 4, geracao 300)
+20:15:18.365 INFO  melhor global 25148 (no 2, geracao 250)
+20:15:18.404 INFO  melhor global 24308 (no 3, geracao 300)
+20:15:18.458 INFO  melhor global 23907 (no 3, geracao 350)
+20:15:18.472 INFO  melhor global 23601 (no 4, geracao 400)
+20:15:18.508 INFO  melhor global 23357 (no 4, geracao 450)
+20:15:18.530 INFO  melhor global 23334 (no 1, geracao 450)
+20:15:18.551 INFO  melhor global 23327 (no 1, geracao 500)
+20:15:18.556 INFO  melhor global 23237 (no 2, geracao 450)
+20:15:18.560 INFO  melhor global 23041 (no 4, geracao 500)
+20:15:18.577 INFO  melhor global 22912 (no 3, geracao 500)
+20:15:18.592 INFO  melhor global 22730 (no 4, geracao 550)
+20:15:18.613 INFO  melhor global 22629 (no 1, geracao 600)
+20:15:39.019 INFO  parando job-1795475718022: 20 s de execucao
+20:15:39.058 INFO  ===== RESULTADO job-1795475718022 =====
+20:15:39.058 INFO  instancia: kroA100  motivo da parada: 20 s de execucao
+20:15:39.058 INFO  geracoes: 42222  tempo: 21014 ms
+20:15:39.067 INFO  melhor custo: 22629 (ilha 1)  gap: 6.33%
+20:15:39.067 INFO  rota: [45, 28, 33, 82, 54, 6, 8, 56, 11, 26, 34, 85, 19, 61, 59, 76, 22, 97, 90, 44, 31, 10, 14, 16, 58, 73, 20, 71, 35, 98, 37, 23, 83, 9, 46, 0, 62, 5, 48, 89, 18, 52, 78, 17, 93, 87, 15, 21, 69, 65, 25, 64, 3, 96, 55, 74, 91, 7, 41, 79, 30, 88, 66, 27, 92, 57, 60, 50, 86, 24, 80, 68, 63, 39, 53, 1, 43, 49, 72, 67, 84, 81, 94, 12, 75, 32, 36, 4, 38, 29, 95, 77, 51, 47, 99, 40, 70, 13, 2, 42]

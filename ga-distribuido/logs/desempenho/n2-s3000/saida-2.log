@@ -1,0 +1,36 @@
+20:16:39.989 INFO  no 2 ouvindo na porta 50072
+20:16:39.993 INFO  iniciando eleicao: inicializacao
+20:16:39.993 INFO  no 2 e o lider, epoca 1
+20:16:42.016 INFO  iniciando job-1795475802012 com a instancia kroA100
+20:16:42.029 INFO  ilha entrou no job-1795475802012
+20:16:42.089 INFO  melhor global 71327 (no 2, geracao 50)
+20:16:42.126 INFO  melhor global 51095 (no 2, geracao 100)
+20:16:42.149 INFO  melhor global 40774 (no 2, geracao 150)
+20:16:42.168 INFO  melhor global 35693 (no 2, geracao 200)
+20:16:42.168 INFO  melhor global 34661 (no 1, geracao 150)
+20:16:42.191 INFO  melhor global 30265 (no 1, geracao 200)
+20:16:42.198 INFO  melhor global 27634 (no 1, geracao 250)
+20:16:42.229 INFO  melhor global 26908 (no 2, geracao 300)
+20:16:42.237 INFO  melhor global 26186 (no 1, geracao 300)
+20:16:42.241 INFO  melhor global 24907 (no 2, geracao 350)
+20:16:42.256 INFO  melhor global 24158 (no 1, geracao 350)
+20:16:42.265 INFO  melhor global 23877 (no 2, geracao 400)
+20:16:42.274 INFO  melhor global 23719 (no 1, geracao 400)
+20:16:42.289 INFO  melhor global 23460 (no 2, geracao 450)
+20:16:42.304 INFO  melhor global 23196 (no 2, geracao 500)
+20:16:42.310 INFO  melhor global 23157 (no 1, geracao 500)
+20:16:42.312 INFO  melhor global 23105 (no 2, geracao 550)
+20:16:42.332 INFO  melhor global 22696 (no 1, geracao 550)
+20:16:42.336 INFO  melhor global 22617 (no 2, geracao 600)
+20:16:42.354 INFO  melhor global 22601 (no 2, geracao 650)
+20:16:42.361 INFO  melhor global 22555 (no 1, geracao 650)
+20:16:43.210 INFO  melhor global 22517 (no 1, geracao 4600)
+20:16:43.215 INFO  melhor global 22323 (no 2, geracao 4750)
+20:17:01.220 INFO  melhor global 22290 (no 1, geracao 76050)
+20:17:01.312 INFO  melhor global 22279 (no 1, geracao 76400)
+20:17:02.998 INFO  parando job-1795475802012: 20 s de execucao
+20:17:03.016 INFO  ===== RESULTADO job-1795475802012 =====
+20:17:03.016 INFO  instancia: kroA100  motivo da parada: 20 s de execucao
+20:17:03.016 INFO  geracoes: 89935  tempo: 20982 ms
+20:17:03.024 INFO  melhor custo: 22279 (ilha 1)  gap: 4.68%
+20:17:03.024 INFO  rota: [88, 30, 79, 55, 96, 74, 18, 3, 64, 25, 65, 52, 87, 15, 69, 21, 93, 78, 17, 23, 37, 98, 35, 58, 73, 20, 71, 83, 9, 89, 48, 5, 62, 46, 31, 10, 16, 14, 44, 90, 97, 22, 76, 59, 61, 34, 85, 26, 19, 11, 54, 82, 45, 42, 2, 13, 70, 40, 99, 47, 51, 77, 95, 4, 36, 32, 75, 12, 94, 81, 49, 72, 43, 1, 53, 39, 63, 68, 80, 24, 67, 84, 38, 29, 28, 33, 6, 8, 56, 86, 50, 60, 57, 66, 27, 92, 0, 91, 7, 41]

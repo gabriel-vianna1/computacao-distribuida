@@ -1,0 +1,42 @@
+20:17:07.911 INFO  no 4 ouvindo na porta 50074
+20:17:07.922 INFO  iniciando eleicao: inicializacao
+20:17:07.925 INFO  no 4 e o lider, epoca 1
+20:17:09.942 INFO  iniciando job-1795475829938 com a instancia kroA100
+20:17:09.952 INFO  ilha entrou no job-1795475829938
+20:17:10.034 INFO  melhor global 69280 (no 4, geracao 50)
+20:17:10.071 INFO  melhor global 52927 (no 4, geracao 100)
+20:17:10.131 INFO  melhor global 40459 (no 4, geracao 150)
+20:17:10.146 INFO  melhor global 40416 (no 2, geracao 100)
+20:17:10.160 INFO  melhor global 35494 (no 1, geracao 150)
+20:17:10.199 INFO  melhor global 33563 (no 2, geracao 150)
+20:17:10.212 INFO  melhor global 31375 (no 1, geracao 200)
+20:17:10.229 INFO  melhor global 30959 (no 4, geracao 250)
+20:17:10.244 INFO  melhor global 28269 (no 2, geracao 200)
+20:17:10.262 INFO  melhor global 27139 (no 2, geracao 250)
+20:17:10.298 INFO  melhor global 26042 (no 3, geracao 200)
+20:17:10.317 INFO  melhor global 25969 (no 2, geracao 300)
+20:17:10.333 INFO  melhor global 25665 (no 1, geracao 350)
+20:17:10.342 INFO  melhor global 24979 (no 4, geracao 400)
+20:17:10.351 INFO  melhor global 24464 (no 1, geracao 400)
+20:17:10.365 INFO  melhor global 23989 (no 1, geracao 450)
+20:17:10.385 INFO  melhor global 23658 (no 1, geracao 500)
+20:17:10.389 INFO  melhor global 23493 (no 2, geracao 350)
+20:17:10.400 INFO  melhor global 23479 (no 4, geracao 500)
+20:17:10.407 INFO  melhor global 23406 (no 3, geracao 300)
+20:17:10.418 INFO  melhor global 23197 (no 1, geracao 550)
+20:17:10.421 INFO  melhor global 22915 (no 2, geracao 400)
+20:17:10.445 INFO  melhor global 22803 (no 4, geracao 550)
+20:17:10.451 INFO  melhor global 22499 (no 2, geracao 450)
+20:17:10.462 INFO  melhor global 22476 (no 4, geracao 600)
+20:17:10.487 INFO  melhor global 22471 (no 2, geracao 500)
+20:17:10.497 INFO  melhor global 22425 (no 4, geracao 650)
+20:17:10.517 INFO  melhor global 22414 (no 3, geracao 400)
+20:17:10.526 INFO  melhor global 22072 (no 4, geracao 700)
+20:17:10.566 INFO  melhor global 21827 (no 4, geracao 800)
+20:17:10.599 INFO  melhor global 21758 (no 2, geracao 700)
+20:17:30.931 INFO  parando job-1795475829938: 20 s de execucao
+20:17:31.478 INFO  ===== RESULTADO job-1795475829938 =====
+20:17:31.478 INFO  instancia: kroA100  motivo da parada: 20 s de execucao
+20:17:31.478 INFO  geracoes: 51023  tempo: 21529 ms
+20:17:31.491 INFO  melhor custo: 21758 (ilha 2)  gap: 2.24%
+20:17:31.492 INFO  rota: [81, 38, 84, 67, 72, 49, 43, 1, 53, 39, 63, 68, 80, 24, 60, 50, 86, 56, 8, 6, 11, 19, 76, 57, 66, 27, 92, 46, 0, 62, 5, 48, 89, 18, 74, 91, 7, 41, 88, 30, 79, 55, 96, 3, 64, 25, 65, 69, 21, 93, 15, 87, 52, 78, 17, 23, 37, 98, 35, 83, 9, 71, 20, 73, 58, 16, 14, 10, 31, 44, 90, 97, 22, 59, 61, 34, 85, 26, 54, 82, 33, 28, 45, 42, 2, 13, 70, 40, 99, 47, 29, 95, 77, 51, 4, 36, 32, 75, 12, 94]

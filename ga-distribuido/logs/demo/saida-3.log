@@ -1,0 +1,43 @@
+20:43:03.986 INFO  no 3 ouvindo na porta 50053
+20:43:03.996 INFO  iniciando eleicao: inicializacao
+20:43:03.997 INFO  no 3 e o lider, epoca 1
+20:43:06.013 INFO  iniciando job-1795477386010 com a instancia kroA100
+20:43:06.024 INFO  ilha entrou no job-1795477386010
+20:43:07.704 INFO  melhor global 78770 (no 3, geracao 50)
+20:43:07.717 INFO  melhor global 72917 (no 1, geracao 50)
+20:43:07.733 INFO  melhor global 72218 (no 2, geracao 50)
+20:43:09.372 INFO  melhor global 52900 (no 3, geracao 100)
+20:43:09.392 INFO  melhor global 51954 (no 1, geracao 100)
+20:43:11.058 INFO  melhor global 41874 (no 3, geracao 150)
+20:43:11.061 INFO  melhor global 40800 (no 1, geracao 150)
+20:43:11.092 INFO  melhor global 39366 (no 2, geracao 150)
+20:43:21.314 INFO  no 3 ouvindo na porta 50053
+20:43:21.316 INFO  iniciando eleicao: inicializacao
+20:43:21.316 INFO  no 3 e o lider, epoca 1
+20:43:21.498 WARN  epoca 2 maior que a minha (1): deixo de ser lider
+20:43:21.500 INFO  iniciando eleicao: epoca maior vista
+20:43:21.500 INFO  no 3 e o lider, epoca 3
+20:43:21.505 INFO  assumindo a coordenacao do job-1795477386010
+20:43:21.517 INFO  ilha entrou no job-1795477386010
+20:43:21.517 INFO  estado do coordenador restaurado da replica: melhor 24816, geracao 400
+20:43:21.524 INFO  estado do coordenador restaurado da replica: melhor 51954, geracao 100
+20:43:21.524 INFO  estado do coordenador restaurado da replica: melhor 51954, geracao 100
+20:43:22.837 INFO  melhor global 23974 (no 2, geracao 500)
+20:43:22.847 INFO  melhor global 23703 (no 1, geracao 500)
+20:43:24.532 INFO  melhor global 23513 (no 2, geracao 550)
+20:43:24.532 INFO  melhor global 23224 (no 1, geracao 550)
+20:43:24.860 INFO  melhor global 23001 (no 3, geracao 100)
+20:43:26.209 INFO  melhor global 22793 (no 1, geracao 600)
+20:43:26.327 WARN  no 1 suspeito
+20:43:27.882 INFO  melhor global 22688 (no 2, geracao 650)
+20:43:29.925 INFO  melhor global 22589 (no 3, geracao 250)
+20:43:30.263 INFO  no 1 voltou
+20:43:30.270 INFO  estado do coordenador restaurado da replica: melhor 22688, geracao 650
+20:43:37.129 INFO  melhor global 22576 (no 1, geracao 700)
+20:43:38.291 INFO  melhor global 22413 (no 3, geracao 500)
+20:43:56.394 INFO  parando job-1795477386010: 10 rodadas sem melhora
+20:43:56.440 INFO  ===== RESULTADO job-1795477386010 =====
+20:43:56.440 INFO  instancia: kroA100  motivo da parada: 10 rodadas sem melhora
+20:43:56.440 INFO  geracoes: 1500  tempo: 50418 ms
+20:43:56.447 INFO  melhor custo: 22413 (ilha 3)  gap: 5.31%
+20:43:56.447 INFO  rota: [92, 57, 60, 24, 80, 68, 67, 84, 72, 63, 39, 53, 1, 43, 49, 81, 94, 12, 75, 32, 36, 4, 51, 77, 95, 38, 29, 47, 99, 40, 70, 13, 2, 42, 45, 28, 33, 82, 54, 11, 6, 8, 86, 50, 56, 19, 26, 85, 34, 61, 59, 76, 22, 97, 44, 90, 46, 31, 10, 14, 16, 58, 73, 20, 71, 9, 83, 35, 98, 37, 23, 17, 78, 89, 18, 52, 87, 15, 93, 21, 69, 65, 25, 64, 3, 96, 55, 74, 48, 5, 62, 0, 91, 7, 41, 79, 30, 88, 66, 27]

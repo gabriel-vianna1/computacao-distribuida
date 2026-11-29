@@ -1,0 +1,1295 @@
+{"lamport":1,"node":4,"type":"NODE_START","detail":"porta 50074","wallMs":1795475858464}
+{"lamport":2,"node":4,"type":"ELECTION_START","detail":"inicializacao","wallMs":1795475858470}
+{"lamport":115,"node":4,"type":"LEADER_ACCEPTED","detail":"lider 8 epoca 1","wallMs":1795475858864}
+{"lamport":149,"node":4,"type":"ISLAND_START","detail":"job-1795475859660","wallMs":1795475859715}
+{"lamport":151,"node":4,"type":"NEW_BEST","detail":"custo 144339 gen 1","wallMs":1795475859737}
+{"lamport":152,"node":4,"type":"NEW_BEST","detail":"custo 139254 gen 2","wallMs":1795475859738}
+{"lamport":153,"node":4,"type":"NEW_BEST","detail":"custo 132243 gen 3","wallMs":1795475859740}
+{"lamport":154,"node":4,"type":"NEW_BEST","detail":"custo 129423 gen 4","wallMs":1795475859748}
+{"lamport":155,"node":4,"type":"NEW_BEST","detail":"custo 127366 gen 5","wallMs":1795475859752}
+{"lamport":156,"node":4,"type":"NEW_BEST","detail":"custo 120282 gen 6","wallMs":1795475859758}
+{"lamport":157,"node":4,"type":"NEW_BEST","detail":"custo 118264 gen 7","wallMs":1795475859764}
+{"lamport":158,"node":4,"type":"NEW_BEST","detail":"custo 116790 gen 9","wallMs":1795475859766}
+{"lamport":159,"node":4,"type":"NEW_BEST","detail":"custo 116133 gen 10","wallMs":1795475859768}
+{"lamport":160,"node":4,"type":"NEW_BEST","detail":"custo 113772 gen 11","wallMs":1795475859768}
+{"lamport":161,"node":4,"type":"NEW_BEST","detail":"custo 111306 gen 12","wallMs":1795475859770}
+{"lamport":162,"node":4,"type":"NEW_BEST","detail":"custo 106966 gen 13","wallMs":1795475859770}
+{"lamport":163,"node":4,"type":"NEW_BEST","detail":"custo 102739 gen 14","wallMs":1795475859776}
+{"lamport":164,"node":4,"type":"NEW_BEST","detail":"custo 102566 gen 15","wallMs":1795475859776}
+{"lamport":165,"node":4,"type":"NEW_BEST","detail":"custo 102302 gen 16","wallMs":1795475859778}
+{"lamport":166,"node":4,"type":"NEW_BEST","detail":"custo 100956 gen 17","wallMs":1795475859780}
+{"lamport":167,"node":4,"type":"NEW_BEST","detail":"custo 99073 gen 18","wallMs":1795475859782}
+{"lamport":168,"node":4,"type":"NEW_BEST","detail":"custo 98224 gen 19","wallMs":1795475859785}
+{"lamport":169,"node":4,"type":"NEW_BEST","detail":"custo 95246 gen 20","wallMs":1795475859787}
+{"lamport":170,"node":4,"type":"NEW_BEST","detail":"custo 92514 gen 22","wallMs":1795475859789}
+{"lamport":171,"node":4,"type":"NEW_BEST","detail":"custo 90628 gen 24","wallMs":1795475859791}
+{"lamport":172,"node":4,"type":"NEW_BEST","detail":"custo 89161 gen 26","wallMs":1795475859793}
+{"lamport":173,"node":4,"type":"NEW_BEST","detail":"custo 87825 gen 27","wallMs":1795475859800}
+{"lamport":174,"node":4,"type":"NEW_BEST","detail":"custo 86786 gen 28","wallMs":1795475859801}
+{"lamport":175,"node":4,"type":"NEW_BEST","detail":"custo 85580 gen 29","wallMs":1795475859803}
+{"lamport":176,"node":4,"type":"NEW_BEST","detail":"custo 83260 gen 30","wallMs":1795475859809}
+{"lamport":177,"node":4,"type":"NEW_BEST","detail":"custo 82868 gen 34","wallMs":1795475859817}
+{"lamport":178,"node":4,"type":"NEW_BEST","detail":"custo 81495 gen 35","wallMs":1795475859819}
+{"lamport":179,"node":4,"type":"NEW_BEST","detail":"custo 79161 gen 37","wallMs":1795475859821}
+{"lamport":180,"node":4,"type":"NEW_BEST","detail":"custo 78372 gen 38","wallMs":1795475859821}
+{"lamport":181,"node":4,"type":"NEW_BEST","detail":"custo 77916 gen 39","wallMs":1795475859823}
+{"lamport":182,"node":4,"type":"NEW_BEST","detail":"custo 73175 gen 42","wallMs":1795475859825}
+{"lamport":183,"node":4,"type":"NEW_BEST","detail":"custo 71861 gen 46","wallMs":1795475859829}
+{"lamport":184,"node":4,"type":"NEW_BEST","detail":"custo 70947 gen 47","wallMs":1795475859829}
+{"lamport":185,"node":4,"type":"NEW_BEST","detail":"custo 69280 gen 49","wallMs":1795475859831}
+{"lamport":186,"node":4,"type":"MIGRATION_ROUND","detail":"gen 50","wallMs":1795475859833}
+{"lamport":187,"node":4,"type":"MIGRATION_SEND","detail":"gen 50","wallMs":1795475859883,"peer":5,"msgLamport":187}
+{"lamport":189,"node":4,"type":"NEW_BEST","detail":"custo 68742 gen 51","wallMs":1795475859969}
+{"lamport":190,"node":4,"type":"NEW_BEST","detail":"custo 67557 gen 52","wallMs":1795475859983}
+{"lamport":191,"node":4,"type":"NEW_BEST","detail":"custo 67449 gen 55","wallMs":1795475859985}
+{"lamport":192,"node":4,"type":"NEW_BEST","detail":"custo 67132 gen 56","wallMs":1795475859987}
+{"lamport":193,"node":4,"type":"NEW_BEST","detail":"custo 66095 gen 57","wallMs":1795475859987}
+{"lamport":194,"node":4,"type":"NEW_BEST","detail":"custo 65986 gen 58","wallMs":1795475859987}
+{"lamport":351,"node":4,"type":"NEW_BEST","detail":"custo 65413 gen 60","wallMs":1795475860000}
+{"lamport":352,"node":4,"type":"NEW_BEST","detail":"custo 65312 gen 61","wallMs":1795475860000}
+{"lamport":353,"node":4,"type":"NEW_BEST","detail":"custo 64961 gen 62","wallMs":1795475860001}
+{"lamport":354,"node":4,"type":"NEW_BEST","detail":"custo 64803 gen 64","wallMs":1795475860002}
+{"lamport":355,"node":4,"type":"NEW_BEST","detail":"custo 63205 gen 65","wallMs":1795475860003}
+{"lamport":356,"node":4,"type":"NEW_BEST","detail":"custo 62704 gen 68","wallMs":1795475860015}
+{"lamport":357,"node":4,"type":"NEW_BEST","detail":"custo 62277 gen 69","wallMs":1795475860017}
+{"lamport":358,"node":4,"type":"NEW_BEST","detail":"custo 61772 gen 70","wallMs":1795475860180}
+{"lamport":359,"node":4,"type":"NEW_BEST","detail":"custo 60213 gen 71","wallMs":1795475860182}
+{"lamport":360,"node":4,"type":"NEW_BEST","detail":"custo 59730 gen 73","wallMs":1795475860182}
+{"lamport":361,"node":4,"type":"NEW_BEST","detail":"custo 59491 gen 74","wallMs":1795475860184}
+{"lamport":362,"node":4,"type":"NEW_BEST","detail":"custo 58737 gen 77","wallMs":1795475860185}
+{"lamport":363,"node":4,"type":"NEW_BEST","detail":"custo 58492 gen 80","wallMs":1795475860187}
+{"lamport":364,"node":4,"type":"NEW_BEST","detail":"custo 57720 gen 82","wallMs":1795475860189}
+{"lamport":365,"node":4,"type":"NEW_BEST","detail":"custo 56917 gen 84","wallMs":1795475860191}
+{"lamport":366,"node":4,"type":"NEW_BEST","detail":"custo 55408 gen 86","wallMs":1795475860193}
+{"lamport":367,"node":4,"type":"NEW_BEST","detail":"custo 55332 gen 90","wallMs":1795475860195}
+{"lamport":368,"node":4,"type":"NEW_BEST","detail":"custo 55130 gen 91","wallMs":1795475860197}
+{"lamport":369,"node":4,"type":"NEW_BEST","detail":"custo 54715 gen 92","wallMs":1795475860197}
+{"lamport":370,"node":4,"type":"NEW_BEST","detail":"custo 54391 gen 93","wallMs":1795475860199}
+{"lamport":371,"node":4,"type":"NEW_BEST","detail":"custo 53924 gen 96","wallMs":1795475860201}
+{"lamport":372,"node":4,"type":"NEW_BEST","detail":"custo 53833 gen 97","wallMs":1795475860201}
+{"lamport":373,"node":4,"type":"NEW_BEST","detail":"custo 53158 gen 98","wallMs":1795475860203}
+{"lamport":374,"node":4,"type":"NEW_BEST","detail":"custo 52927 gen 100","wallMs":1795475860205}
+{"lamport":375,"node":4,"type":"MIGRATION_ROUND","detail":"gen 100","wallMs":1795475860205}
+{"lamport":376,"node":4,"type":"MIGRATION_SEND","detail":"gen 100","wallMs":1795475860205,"peer":5,"msgLamport":376}
+{"lamport":378,"node":4,"type":"NEW_BEST","detail":"custo 52046 gen 101","wallMs":1795475860365}
+{"lamport":379,"node":4,"type":"NEW_BEST","detail":"custo 52045 gen 102","wallMs":1795475860365}
+{"lamport":380,"node":4,"type":"NEW_BEST","detail":"custo 51876 gen 103","wallMs":1795475860367}
+{"lamport":381,"node":4,"type":"NEW_BEST","detail":"custo 51417 gen 104","wallMs":1795475860367}
+{"lamport":382,"node":4,"type":"NEW_BEST","detail":"custo 51123 gen 105","wallMs":1795475860369}
+{"lamport":584,"node":4,"type":"NEW_BEST","detail":"custo 50523 gen 108","wallMs":1795475860371}
+{"lamport":585,"node":4,"type":"NEW_BEST","detail":"custo 49293 gen 111","wallMs":1795475860372}
+{"lamport":586,"node":4,"type":"NEW_BEST","detail":"custo 48995 gen 113","wallMs":1795475860375}
+{"lamport":587,"node":4,"type":"NEW_BEST","detail":"custo 48666 gen 115","wallMs":1795475860376}
+{"lamport":588,"node":4,"type":"NEW_BEST","detail":"custo 48539 gen 116","wallMs":1795475860377}
+{"lamport":589,"node":4,"type":"NEW_BEST","detail":"custo 47559 gen 118","wallMs":1795475860378}
+{"lamport":590,"node":4,"type":"NEW_BEST","detail":"custo 47391 gen 120","wallMs":1795475860378}
+{"lamport":591,"node":4,"type":"NEW_BEST","detail":"custo 47181 gen 121","wallMs":1795475860379}
+{"lamport":592,"node":4,"type":"NEW_BEST","detail":"custo 46628 gen 122","wallMs":1795475860380}
+{"lamport":593,"node":4,"type":"NEW_BEST","detail":"custo 46589 gen 123","wallMs":1795475860380}
+{"lamport":594,"node":4,"type":"NEW_BEST","detail":"custo 45695 gen 124","wallMs":1795475860381}
+{"lamport":595,"node":4,"type":"NEW_BEST","detail":"custo 45444 gen 127","wallMs":1795475860382}
+{"lamport":596,"node":4,"type":"NEW_BEST","detail":"custo 44839 gen 128","wallMs":1795475860382}
+{"lamport":597,"node":4,"type":"NEW_BEST","detail":"custo 44813 gen 130","wallMs":1795475860383}
+{"lamport":598,"node":4,"type":"NEW_BEST","detail":"custo 44625 gen 131","wallMs":1795475860386}
+{"lamport":599,"node":4,"type":"NEW_BEST","detail":"custo 43916 gen 132","wallMs":1795475860386}
+{"lamport":600,"node":4,"type":"NEW_BEST","detail":"custo 43548 gen 133","wallMs":1795475860387}
+{"lamport":601,"node":4,"type":"NEW_BEST","detail":"custo 43109 gen 134","wallMs":1795475860387}
+{"lamport":602,"node":4,"type":"NEW_BEST","detail":"custo 42915 gen 136","wallMs":1795475860388}
+{"lamport":603,"node":4,"type":"NEW_BEST","detail":"custo 42831 gen 139","wallMs":1795475860389}
+{"lamport":604,"node":4,"type":"NEW_BEST","detail":"custo 42245 gen 140","wallMs":1795475860390}
+{"lamport":605,"node":4,"type":"NEW_BEST","detail":"custo 41722 gen 141","wallMs":1795475860391}
+{"lamport":606,"node":4,"type":"NEW_BEST","detail":"custo 41600 gen 142","wallMs":1795475860393}
+{"lamport":607,"node":4,"type":"NEW_BEST","detail":"custo 41130 gen 143","wallMs":1795475860393}
+{"lamport":608,"node":4,"type":"NEW_BEST","detail":"custo 41079 gen 144","wallMs":1795475860394}
+{"lamport":609,"node":4,"type":"NEW_BEST","detail":"custo 40965 gen 146","wallMs":1795475860394}
+{"lamport":610,"node":4,"type":"NEW_BEST","detail":"custo 40891 gen 147","wallMs":1795475860395}
+{"lamport":611,"node":4,"type":"NEW_BEST","detail":"custo 40459 gen 150","wallMs":1795475860396}
+{"lamport":612,"node":4,"type":"MIGRATION_ROUND","detail":"gen 150","wallMs":1795475860397}
+{"lamport":613,"node":4,"type":"MIGRATION_SEND","detail":"gen 150","wallMs":1795475860397,"peer":5,"msgLamport":613}
+{"lamport":615,"node":4,"type":"NEW_BEST","detail":"custo 40376 gen 153","wallMs":1795475860401}
+{"lamport":616,"node":4,"type":"NEW_BEST","detail":"custo 40359 gen 154","wallMs":1795475860402}
+{"lamport":617,"node":4,"type":"NEW_BEST","detail":"custo 40245 gen 155","wallMs":1795475860403}
+{"lamport":618,"node":4,"type":"NEW_BEST","detail":"custo 40171 gen 158","wallMs":1795475860404}
+{"lamport":619,"node":4,"type":"NEW_BEST","detail":"custo 39837 gen 159","wallMs":1795475860405}
+{"lamport":620,"node":4,"type":"NEW_BEST","detail":"custo 39782 gen 162","wallMs":1795475860409}
+{"lamport":621,"node":4,"type":"NEW_BEST","detail":"custo 39608 gen 163","wallMs":1795475860409}
+{"lamport":622,"node":4,"type":"NEW_BEST","detail":"custo 39420 gen 164","wallMs":1795475860410}
+{"lamport":624,"node":4,"type":"NEW_BEST","detail":"custo 39306 gen 166","wallMs":1795475860411}
+{"lamport":625,"node":4,"type":"NEW_BEST","detail":"custo 39078 gen 167","wallMs":1795475860411}
+{"lamport":626,"node":4,"type":"NEW_BEST","detail":"custo 38845 gen 168","wallMs":1795475860412}
+{"lamport":627,"node":4,"type":"NEW_BEST","detail":"custo 38816 gen 169","wallMs":1795475860412}
+{"lamport":628,"node":4,"type":"NEW_BEST","detail":"custo 38761 gen 170","wallMs":1795475860413}
+{"lamport":629,"node":4,"type":"NEW_BEST","detail":"custo 38592 gen 172","wallMs":1795475860416}
+{"lamport":630,"node":4,"type":"NEW_BEST","detail":"custo 38537 gen 173","wallMs":1795475860417}
+{"lamport":631,"node":4,"type":"NEW_BEST","detail":"custo 38432 gen 174","wallMs":1795475860417}
+{"lamport":632,"node":4,"type":"NEW_BEST","detail":"custo 38397 gen 175","wallMs":1795475860418}
+{"lamport":633,"node":4,"type":"NEW_BEST","detail":"custo 37840 gen 177","wallMs":1795475860419}
+{"lamport":634,"node":4,"type":"NEW_BEST","detail":"custo 37748 gen 180","wallMs":1795475860420}
+{"lamport":635,"node":4,"type":"NEW_BEST","detail":"custo 37462 gen 184","wallMs":1795475860422}
+{"lamport":636,"node":4,"type":"NEW_BEST","detail":"custo 37425 gen 188","wallMs":1795475860423}
+{"lamport":637,"node":4,"type":"NEW_BEST","detail":"custo 37305 gen 189","wallMs":1795475860424}
+{"lamport":638,"node":4,"type":"NEW_BEST","detail":"custo 37264 gen 191","wallMs":1795475860425}
+{"lamport":639,"node":4,"type":"NEW_BEST","detail":"custo 37166 gen 192","wallMs":1795475860425}
+{"lamport":640,"node":4,"type":"NEW_BEST","detail":"custo 36683 gen 193","wallMs":1795475860426}
+{"lamport":641,"node":4,"type":"NEW_BEST","detail":"custo 36544 gen 194","wallMs":1795475860426}
+{"lamport":642,"node":4,"type":"NEW_BEST","detail":"custo 36507 gen 195","wallMs":1795475860427}
+{"lamport":643,"node":4,"type":"NEW_BEST","detail":"custo 36240 gen 196","wallMs":1795475860427}
+{"lamport":644,"node":4,"type":"NEW_BEST","detail":"custo 36101 gen 197","wallMs":1795475860428}
+{"lamport":645,"node":4,"type":"NEW_BEST","detail":"custo 36086 gen 198","wallMs":1795475860428}
+{"lamport":646,"node":4,"type":"NEW_BEST","detail":"custo 35873 gen 199","wallMs":1795475860429}
+{"lamport":647,"node":4,"type":"NEW_BEST","detail":"custo 35680 gen 200","wallMs":1795475860429}
+{"lamport":648,"node":4,"type":"MIGRATION_ROUND","detail":"gen 200","wallMs":1795475860429}
+{"lamport":649,"node":4,"type":"MIGRATION_SEND","detail":"gen 200","wallMs":1795475860430,"peer":5,"msgLamport":649}
+{"lamport":651,"node":4,"type":"NEW_BEST","detail":"custo 35382 gen 201","wallMs":1795475860432}
+{"lamport":652,"node":4,"type":"NEW_BEST","detail":"custo 34920 gen 204","wallMs":1795475860433}
+{"lamport":653,"node":4,"type":"NEW_BEST","detail":"custo 34904 gen 206","wallMs":1795475860434}
+{"lamport":654,"node":4,"type":"NEW_BEST","detail":"custo 34499 gen 207","wallMs":1795475860435}
+{"lamport":655,"node":4,"type":"NEW_BEST","detail":"custo 34291 gen 208","wallMs":1795475860435}
+{"lamport":656,"node":4,"type":"NEW_BEST","detail":"custo 33964 gen 209","wallMs":1795475860437}
+{"lamport":657,"node":4,"type":"NEW_BEST","detail":"custo 33870 gen 211","wallMs":1795475860438}
+{"lamport":658,"node":4,"type":"NEW_BEST","detail":"custo 33782 gen 212","wallMs":1795475860438}
+{"lamport":659,"node":4,"type":"NEW_BEST","detail":"custo 33748 gen 215","wallMs":1795475860440}
+{"lamport":660,"node":4,"type":"NEW_BEST","detail":"custo 33660 gen 217","wallMs":1795475860440}
+{"lamport":661,"node":4,"type":"NEW_BEST","detail":"custo 33615 gen 222","wallMs":1795475860442}
+{"lamport":662,"node":4,"type":"NEW_BEST","detail":"custo 33569 gen 225","wallMs":1795475860444}
+{"lamport":663,"node":4,"type":"NEW_BEST","detail":"custo 33127 gen 227","wallMs":1795475860444}
+{"lamport":664,"node":4,"type":"NEW_BEST","detail":"custo 33095 gen 233","wallMs":1795475860447}
+{"lamport":665,"node":4,"type":"NEW_BEST","detail":"custo 32189 gen 235","wallMs":1795475860448}
+{"lamport":670,"node":4,"type":"MIGRATION_RECV","detail":"gen 50","wallMs":1795475860491,"peer":3,"msgLamport":628}
+{"lamport":672,"node":4,"type":"MIGRATION_ROUND","detail":"gen 250","wallMs":1795475860526}
+{"lamport":673,"node":4,"type":"MIGRATION_SEND","detail":"gen 250","wallMs":1795475860526,"peer":5,"msgLamport":673}
+{"lamport":682,"node":4,"type":"MIGRATION_RECV","detail":"gen 100","wallMs":1795475860560,"peer":3,"msgLamport":677}
+{"lamport":693,"node":4,"type":"MIGRATION_RECV","detail":"gen 150","wallMs":1795475860617,"peer":3,"msgLamport":692}
+{"lamport":698,"node":4,"type":"MIGRATION_RECV","detail":"gen 200","wallMs":1795475860628,"peer":3,"msgLamport":697}
+{"lamport":734,"node":4,"type":"CHECKPOINT","detail":"gen 250","wallMs":1795475860695}
+{"lamport":767,"node":4,"type":"MIGRATION_RECV","detail":"gen 250","wallMs":1795475860813,"peer":3,"msgLamport":766}
+{"lamport":769,"node":4,"type":"MIGRATION_ROUND","detail":"gen 300","wallMs":1795475861082}
+{"lamport":770,"node":4,"type":"MIGRATION_SEND","detail":"gen 300","wallMs":1795475861082,"peer":5,"msgLamport":770}
+{"lamport":916,"node":4,"type":"MIGRATION_ROUND","detail":"gen 350","wallMs":1795475861209}
+{"lamport":917,"node":4,"type":"MIGRATION_SEND","detail":"gen 350","wallMs":1795475861209,"peer":5,"msgLamport":917}
+{"lamport":943,"node":4,"type":"MIGRATION_ROUND","detail":"gen 400","wallMs":1795475861241}
+{"lamport":944,"node":4,"type":"MIGRATION_SEND","detail":"gen 400","wallMs":1795475861241,"peer":5,"msgLamport":944}
+{"lamport":948,"node":4,"type":"MIGRATION_ROUND","detail":"gen 450","wallMs":1795475861274}
+{"lamport":949,"node":4,"type":"MIGRATION_SEND","detail":"gen 450","wallMs":1795475861274,"peer":5,"msgLamport":949}
+{"lamport":964,"node":4,"type":"MIGRATION_ROUND","detail":"gen 500","wallMs":1795475861323}
+{"lamport":965,"node":4,"type":"MIGRATION_SEND","detail":"gen 500","wallMs":1795475861347,"peer":5,"msgLamport":965}
+{"lamport":991,"node":4,"type":"MIGRATION_RECV","detail":"gen 300","wallMs":1795475861404,"peer":3,"msgLamport":990}
+{"lamport":1014,"node":4,"type":"MIGRATION_RECV","detail":"gen 350","wallMs":1795475861461,"peer":3,"msgLamport":1013}
+{"lamport":1034,"node":4,"type":"MIGRATION_RECV","detail":"gen 400","wallMs":1795475861496,"peer":3,"msgLamport":1033}
+{"lamport":1049,"node":4,"type":"MIGRATION_RECV","detail":"gen 450","wallMs":1795475861540,"peer":3,"msgLamport":1048}
+{"lamport":1051,"node":4,"type":"CHECKPOINT","detail":"gen 500","wallMs":1795475861554}
+{"lamport":1063,"node":4,"type":"MIGRATION_RECV","detail":"gen 500","wallMs":1795475861569,"peer":3,"msgLamport":1062}
+{"lamport":1085,"node":4,"type":"MIGRATION_RECV","detail":"gen 550","wallMs":1795475861632,"peer":3,"msgLamport":1084}
+{"lamport":1112,"node":4,"type":"MIGRATION_RECV","detail":"gen 600","wallMs":1795475861703,"peer":3,"msgLamport":1111}
+{"lamport":1114,"node":4,"type":"MIGRATION_ROUND","detail":"gen 550","wallMs":1795475861728}
+{"lamport":1115,"node":4,"type":"MIGRATION_SEND","detail":"gen 550","wallMs":1795475861728,"peer":5,"msgLamport":1115}
+{"lamport":1151,"node":4,"type":"MIGRATION_RECV","detail":"gen 650","wallMs":1795475861773,"peer":3,"msgLamport":1150}
+{"lamport":1153,"node":4,"type":"MIGRATION_ROUND","detail":"gen 600","wallMs":1795475861790}
+{"lamport":1154,"node":4,"type":"MIGRATION_SEND","detail":"gen 600","wallMs":1795475861790,"peer":5,"msgLamport":1154}
+{"lamport":1188,"node":4,"type":"MIGRATION_ROUND","detail":"gen 650","wallMs":1795475861840}
+{"lamport":1189,"node":4,"type":"MIGRATION_SEND","detail":"gen 650","wallMs":1795475861840,"peer":5,"msgLamport":1189}
+{"lamport":1205,"node":4,"type":"MIGRATION_ROUND","detail":"gen 700","wallMs":1795475861875}
+{"lamport":1206,"node":4,"type":"MIGRATION_SEND","detail":"gen 700","wallMs":1795475861875,"peer":5,"msgLamport":1206}
+{"lamport":1216,"node":4,"type":"MIGRATION_RECV","detail":"gen 700","wallMs":1795475861900,"peer":3,"msgLamport":1201}
+{"lamport":1218,"node":4,"type":"MIGRATION_ROUND","detail":"gen 750","wallMs":1795475861903}
+{"lamport":1219,"node":4,"type":"MIGRATION_SEND","detail":"gen 750","wallMs":1795475861904,"peer":5,"msgLamport":1219}
+{"lamport":1225,"node":4,"type":"CHECKPOINT","detail":"gen 750","wallMs":1795475861931}
+{"lamport":1226,"node":4,"type":"MIGRATION_ROUND","detail":"gen 800","wallMs":1795475861960}
+{"lamport":1227,"node":4,"type":"MIGRATION_SEND","detail":"gen 800","wallMs":1795475861979,"peer":5,"msgLamport":1227}
+{"lamport":1256,"node":4,"type":"MIGRATION_RECV","detail":"gen 750","wallMs":1795475861988,"peer":3,"msgLamport":1226}
+{"lamport":1259,"node":4,"type":"MIGRATION_ROUND","detail":"gen 850","wallMs":1795475862013}
+{"lamport":1260,"node":4,"type":"MIGRATION_SEND","detail":"gen 850","wallMs":1795475862013,"peer":5,"msgLamport":1260}
+{"lamport":1273,"node":4,"type":"MIGRATION_ROUND","detail":"gen 900","wallMs":1795475862115}
+{"lamport":1274,"node":4,"type":"MIGRATION_SEND","detail":"gen 900","wallMs":1795475862115,"peer":5,"msgLamport":1274}
+{"lamport":1324,"node":4,"type":"MIGRATION_RECV","detail":"gen 800","wallMs":1795475862144,"peer":3,"msgLamport":1300}
+{"lamport":1334,"node":4,"type":"MIGRATION_RECV","detail":"gen 850","wallMs":1795475862193,"peer":3,"msgLamport":1333}
+{"lamport":1355,"node":4,"type":"MIGRATION_RECV","detail":"gen 900","wallMs":1795475862221,"peer":3,"msgLamport":1354}
+{"lamport":1357,"node":4,"type":"MIGRATION_ROUND","detail":"gen 950","wallMs":1795475862227}
+{"lamport":1358,"node":4,"type":"MIGRATION_SEND","detail":"gen 950","wallMs":1795475862229,"peer":5,"msgLamport":1358}
+{"lamport":1369,"node":4,"type":"MIGRATION_RECV","detail":"gen 950","wallMs":1795475862262,"peer":3,"msgLamport":1368}
+{"lamport":1383,"node":4,"type":"MIGRATION_RECV","detail":"gen 1000","wallMs":1795475862301,"peer":3,"msgLamport":1382}
+{"lamport":1385,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1000","wallMs":1795475862335}
+{"lamport":1386,"node":4,"type":"MIGRATION_SEND","detail":"gen 1000","wallMs":1795475862337,"peer":5,"msgLamport":1386}
+{"lamport":1416,"node":4,"type":"CHECKPOINT","detail":"gen 1000","wallMs":1795475862396}
+{"lamport":1417,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1050","wallMs":1795475862462}
+{"lamport":1418,"node":4,"type":"MIGRATION_SEND","detail":"gen 1050","wallMs":1795475862462,"peer":5,"msgLamport":1418}
+{"lamport":1475,"node":4,"type":"MIGRATION_RECV","detail":"gen 1050","wallMs":1795475862498,"peer":3,"msgLamport":1464}
+{"lamport":1477,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1100","wallMs":1795475862504}
+{"lamport":1478,"node":4,"type":"MIGRATION_SEND","detail":"gen 1100","wallMs":1795475862504,"peer":5,"msgLamport":1478}
+{"lamport":1497,"node":4,"type":"MIGRATION_RECV","detail":"gen 1100","wallMs":1795475862547,"peer":3,"msgLamport":1495}
+{"lamport":1518,"node":4,"type":"MIGRATION_RECV","detail":"gen 1150","wallMs":1795475862580,"peer":3,"msgLamport":1517}
+{"lamport":1520,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1150","wallMs":1795475862600}
+{"lamport":1521,"node":4,"type":"MIGRATION_SEND","detail":"gen 1150","wallMs":1795475862613,"peer":5,"msgLamport":1521}
+{"lamport":1540,"node":4,"type":"MIGRATION_RECV","detail":"gen 1200","wallMs":1795475862625,"peer":3,"msgLamport":1534}
+{"lamport":1554,"node":4,"type":"MIGRATION_RECV","detail":"gen 1250","wallMs":1795475862688,"peer":3,"msgLamport":1553}
+{"lamport":1556,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1200","wallMs":1795475862688}
+{"lamport":1557,"node":4,"type":"MIGRATION_SEND","detail":"gen 1200","wallMs":1795475862688,"peer":5,"msgLamport":1557}
+{"lamport":1581,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1250","wallMs":1795475862749}
+{"lamport":1582,"node":4,"type":"MIGRATION_SEND","detail":"gen 1250","wallMs":1795475862751,"peer":5,"msgLamport":1582}
+{"lamport":1609,"node":4,"type":"CHECKPOINT","detail":"gen 1250","wallMs":1795475862764}
+{"lamport":1620,"node":4,"type":"MIGRATION_RECV","detail":"gen 1300","wallMs":1795475862818,"peer":3,"msgLamport":1619}
+{"lamport":1622,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1300","wallMs":1795475862851}
+{"lamport":1623,"node":4,"type":"MIGRATION_SEND","detail":"gen 1300","wallMs":1795475862852,"peer":5,"msgLamport":1623}
+{"lamport":1652,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1350","wallMs":1795475862920}
+{"lamport":1658,"node":4,"type":"MIGRATION_RECV","detail":"gen 1350","wallMs":1795475862927,"peer":3,"msgLamport":1657}
+{"lamport":1659,"node":4,"type":"MIGRATION_SEND","detail":"gen 1350","wallMs":1795475862928,"peer":5,"msgLamport":1659}
+{"lamport":1701,"node":4,"type":"MIGRATION_RECV","detail":"gen 1400","wallMs":1795475863004,"peer":3,"msgLamport":1687}
+{"lamport":1703,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1400","wallMs":1795475863013}
+{"lamport":1704,"node":4,"type":"MIGRATION_SEND","detail":"gen 1400","wallMs":1795475863013,"peer":5,"msgLamport":1704}
+{"lamport":1725,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1450","wallMs":1795475863108}
+{"lamport":1726,"node":4,"type":"MIGRATION_SEND","detail":"gen 1450","wallMs":1795475863108,"peer":5,"msgLamport":1726}
+{"lamport":1771,"node":4,"type":"MIGRATION_RECV","detail":"gen 1450","wallMs":1795475863143,"peer":3,"msgLamport":1765}
+{"lamport":1773,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1500","wallMs":1795475863175}
+{"lamport":1774,"node":4,"type":"MIGRATION_SEND","detail":"gen 1500","wallMs":1795475863175,"peer":5,"msgLamport":1774}
+{"lamport":1796,"node":4,"type":"MIGRATION_RECV","detail":"gen 1500","wallMs":1795475863225,"peer":3,"msgLamport":1795}
+{"lamport":1815,"node":4,"type":"CHECKPOINT","detail":"gen 1500","wallMs":1795475863304}
+{"lamport":1821,"node":4,"type":"MIGRATION_RECV","detail":"gen 1550","wallMs":1795475863313,"peer":3,"msgLamport":1820}
+{"lamport":1823,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1550","wallMs":1795475863330}
+{"lamport":1824,"node":4,"type":"MIGRATION_SEND","detail":"gen 1550","wallMs":1795475863344,"peer":5,"msgLamport":1824}
+{"lamport":1859,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1600","wallMs":1795475863390}
+{"lamport":1860,"node":4,"type":"MIGRATION_SEND","detail":"gen 1600","wallMs":1795475863390,"peer":5,"msgLamport":1860}
+{"lamport":1861,"node":4,"type":"MIGRATION_RECV","detail":"gen 1600","wallMs":1795475863399,"peer":3,"msgLamport":1858}
+{"lamport":1901,"node":4,"type":"MIGRATION_RECV","detail":"gen 1650","wallMs":1795475863450,"peer":3,"msgLamport":1900}
+{"lamport":1903,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1650","wallMs":1795475863472}
+{"lamport":1904,"node":4,"type":"MIGRATION_SEND","detail":"gen 1650","wallMs":1795475863475,"peer":5,"msgLamport":1904}
+{"lamport":1921,"node":4,"type":"MIGRATION_RECV","detail":"gen 1700","wallMs":1795475863491,"peer":3,"msgLamport":1909}
+{"lamport":1923,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1700","wallMs":1795475863532}
+{"lamport":1924,"node":4,"type":"MIGRATION_SEND","detail":"gen 1700","wallMs":1795475863532,"peer":5,"msgLamport":1924}
+{"lamport":1942,"node":4,"type":"MIGRATION_RECV","detail":"gen 1750","wallMs":1795475863552,"peer":3,"msgLamport":1928}
+{"lamport":1944,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1750","wallMs":1795475863592}
+{"lamport":1945,"node":4,"type":"MIGRATION_SEND","detail":"gen 1750","wallMs":1795475863601,"peer":5,"msgLamport":1945}
+{"lamport":1962,"node":4,"type":"CHECKPOINT","detail":"gen 1750","wallMs":1795475863616}
+{"lamport":1981,"node":4,"type":"MIGRATION_RECV","detail":"gen 1800","wallMs":1795475863692,"peer":3,"msgLamport":1958}
+{"lamport":1993,"node":4,"type":"MIGRATION_RECV","detail":"gen 1850","wallMs":1795475863726,"peer":3,"msgLamport":1992}
+{"lamport":1995,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1800","wallMs":1795475863766}
+{"lamport":1996,"node":4,"type":"MIGRATION_SEND","detail":"gen 1800","wallMs":1795475863767,"peer":5,"msgLamport":1996}
+{"lamport":2030,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1850","wallMs":1795475863818}
+{"lamport":2031,"node":4,"type":"MIGRATION_SEND","detail":"gen 1850","wallMs":1795475863818,"peer":5,"msgLamport":2031}
+{"lamport":2035,"node":4,"type":"MIGRATION_RECV","detail":"gen 1900","wallMs":1795475863847,"peer":3,"msgLamport":2032}
+{"lamport":2048,"node":4,"type":"MIGRATION_RECV","detail":"gen 1950","wallMs":1795475863887,"peer":3,"msgLamport":2047}
+{"lamport":2050,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1900","wallMs":1795475863898}
+{"lamport":2051,"node":4,"type":"MIGRATION_SEND","detail":"gen 1900","wallMs":1795475863899,"peer":5,"msgLamport":2051}
+{"lamport":2068,"node":4,"type":"MIGRATION_RECV","detail":"gen 2000","wallMs":1795475863936,"peer":3,"msgLamport":2067}
+{"lamport":2070,"node":4,"type":"MIGRATION_ROUND","detail":"gen 1950","wallMs":1795475864004}
+{"lamport":2071,"node":4,"type":"MIGRATION_SEND","detail":"gen 1950","wallMs":1795475864005,"peer":5,"msgLamport":2071}
+{"lamport":2116,"node":4,"type":"MIGRATION_RECV","detail":"gen 2050","wallMs":1795475864039,"peer":3,"msgLamport":2102}
+{"lamport":2118,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2000","wallMs":1795475864073}
+{"lamport":2119,"node":4,"type":"MIGRATION_SEND","detail":"gen 2000","wallMs":1795475864073,"peer":5,"msgLamport":2119}
+{"lamport":2127,"node":4,"type":"MIGRATION_RECV","detail":"gen 2100","wallMs":1795475864078,"peer":3,"msgLamport":2126}
+{"lamport":2140,"node":4,"type":"CHECKPOINT","detail":"gen 2000","wallMs":1795475864103}
+{"lamport":2144,"node":4,"type":"MIGRATION_RECV","detail":"gen 2150","wallMs":1795475864145,"peer":3,"msgLamport":2143}
+{"lamport":2146,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2050","wallMs":1795475864173}
+{"lamport":2147,"node":4,"type":"MIGRATION_SEND","detail":"gen 2050","wallMs":1795475864173,"peer":5,"msgLamport":2147}
+{"lamport":2179,"node":4,"type":"MIGRATION_RECV","detail":"gen 2200","wallMs":1795475864203,"peer":3,"msgLamport":2160}
+{"lamport":2181,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2100","wallMs":1795475864251}
+{"lamport":2182,"node":4,"type":"MIGRATION_SEND","detail":"gen 2100","wallMs":1795475864253,"peer":5,"msgLamport":2182}
+{"lamport":2218,"node":4,"type":"MIGRATION_RECV","detail":"gen 2250","wallMs":1795475864301,"peer":3,"msgLamport":2217}
+{"lamport":2220,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2150","wallMs":1795475864334}
+{"lamport":2221,"node":4,"type":"MIGRATION_SEND","detail":"gen 2150","wallMs":1795475864334,"peer":5,"msgLamport":2221}
+{"lamport":2240,"node":4,"type":"MIGRATION_RECV","detail":"gen 2300","wallMs":1795475864391,"peer":3,"msgLamport":2236}
+{"lamport":2242,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2200","wallMs":1795475864425}
+{"lamport":2243,"node":4,"type":"MIGRATION_SEND","detail":"gen 2200","wallMs":1795475864433,"peer":5,"msgLamport":2243}
+{"lamport":2293,"node":4,"type":"MIGRATION_RECV","detail":"gen 2350","wallMs":1795475864528,"peer":3,"msgLamport":2292}
+{"lamport":2295,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2250","wallMs":1795475864569}
+{"lamport":2296,"node":4,"type":"MIGRATION_SEND","detail":"gen 2250","wallMs":1795475864569,"peer":5,"msgLamport":2296}
+{"lamport":2342,"node":4,"type":"MIGRATION_RECV","detail":"gen 2400","wallMs":1795475864599,"peer":3,"msgLamport":2328}
+{"lamport":2344,"node":4,"type":"CHECKPOINT","detail":"gen 2250","wallMs":1795475864614}
+{"lamport":2368,"node":4,"type":"MIGRATION_RECV","detail":"gen 2450","wallMs":1795475864643,"peer":3,"msgLamport":2367}
+{"lamport":2380,"node":4,"type":"MIGRATION_RECV","detail":"gen 2500","wallMs":1795475864681,"peer":3,"msgLamport":2379}
+{"lamport":2382,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2300","wallMs":1795475864691}
+{"lamport":2383,"node":4,"type":"MIGRATION_SEND","detail":"gen 2300","wallMs":1795475864693,"peer":5,"msgLamport":2383}
+{"lamport":2400,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2350","wallMs":1795475864731}
+{"lamport":2401,"node":4,"type":"MIGRATION_SEND","detail":"gen 2350","wallMs":1795475864733,"peer":5,"msgLamport":2401}
+{"lamport":2415,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2400","wallMs":1795475864780}
+{"lamport":2416,"node":4,"type":"MIGRATION_SEND","detail":"gen 2400","wallMs":1795475864780,"peer":5,"msgLamport":2416}
+{"lamport":2430,"node":4,"type":"MIGRATION_RECV","detail":"gen 2550","wallMs":1795475864789,"peer":3,"msgLamport":2414}
+{"lamport":2433,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2450","wallMs":1795475864819}
+{"lamport":2434,"node":4,"type":"MIGRATION_SEND","detail":"gen 2450","wallMs":1795475864819,"peer":5,"msgLamport":2434}
+{"lamport":2445,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2500","wallMs":1795475864850}
+{"lamport":2446,"node":4,"type":"MIGRATION_SEND","detail":"gen 2500","wallMs":1795475864850,"peer":5,"msgLamport":2446}
+{"lamport":2462,"node":4,"type":"CHECKPOINT","detail":"gen 2500","wallMs":1795475864860}
+{"lamport":2464,"node":4,"type":"MIGRATION_RECV","detail":"gen 2600","wallMs":1795475864896,"peer":3,"msgLamport":2462}
+{"lamport":2466,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2550","wallMs":1795475864927}
+{"lamport":2467,"node":4,"type":"MIGRATION_SEND","detail":"gen 2550","wallMs":1795475864929,"peer":5,"msgLamport":2467}
+{"lamport":2498,"node":4,"type":"MIGRATION_RECV","detail":"gen 2650","wallMs":1795475864955,"peer":3,"msgLamport":2497}
+{"lamport":2500,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2600","wallMs":1795475865002}
+{"lamport":2501,"node":4,"type":"MIGRATION_SEND","detail":"gen 2600","wallMs":1795475865012,"peer":5,"msgLamport":2501}
+{"lamport":2540,"node":4,"type":"MIGRATION_RECV","detail":"gen 2700","wallMs":1795475865032,"peer":3,"msgLamport":2528}
+{"lamport":2542,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2650","wallMs":1795475865062}
+{"lamport":2543,"node":4,"type":"MIGRATION_SEND","detail":"gen 2650","wallMs":1795475865064,"peer":5,"msgLamport":2543}
+{"lamport":2563,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2700","wallMs":1795475865094}
+{"lamport":2564,"node":4,"type":"MIGRATION_SEND","detail":"gen 2700","wallMs":1795475865094,"peer":5,"msgLamport":2564}
+{"lamport":2574,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2750","wallMs":1795475865126}
+{"lamport":2575,"node":4,"type":"MIGRATION_SEND","detail":"gen 2750","wallMs":1795475865126,"peer":5,"msgLamport":2575}
+{"lamport":2595,"node":4,"type":"CHECKPOINT","detail":"gen 2750","wallMs":1795475865136}
+{"lamport":2596,"node":4,"type":"MIGRATION_RECV","detail":"gen 2750","wallMs":1795475865143,"peer":3,"msgLamport":2566}
+{"lamport":2598,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2800","wallMs":1795475865166}
+{"lamport":2599,"node":4,"type":"MIGRATION_SEND","detail":"gen 2800","wallMs":1795475865166,"peer":5,"msgLamport":2599}
+{"lamport":2610,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2850","wallMs":1795475865196}
+{"lamport":2611,"node":4,"type":"MIGRATION_SEND","detail":"gen 2850","wallMs":1795475865196,"peer":5,"msgLamport":2611}
+{"lamport":2627,"node":4,"type":"MIGRATION_RECV","detail":"gen 2800","wallMs":1795475865226,"peer":3,"msgLamport":2626}
+{"lamport":2629,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2900","wallMs":1795475865230}
+{"lamport":2630,"node":4,"type":"MIGRATION_SEND","detail":"gen 2900","wallMs":1795475865230,"peer":5,"msgLamport":2630}
+{"lamport":2640,"node":4,"type":"MIGRATION_ROUND","detail":"gen 2950","wallMs":1795475865259}
+{"lamport":2641,"node":4,"type":"MIGRATION_SEND","detail":"gen 2950","wallMs":1795475865286,"peer":5,"msgLamport":2641}
+{"lamport":2673,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3000","wallMs":1795475865328}
+{"lamport":2674,"node":4,"type":"MIGRATION_SEND","detail":"gen 3000","wallMs":1795475865328,"peer":5,"msgLamport":2674}
+{"lamport":2675,"node":4,"type":"MIGRATION_RECV","detail":"gen 2850","wallMs":1795475865333,"peer":3,"msgLamport":2666}
+{"lamport":2692,"node":4,"type":"MIGRATION_RECV","detail":"gen 2900","wallMs":1795475865369,"peer":3,"msgLamport":2691}
+{"lamport":2694,"node":4,"type":"CHECKPOINT","detail":"gen 3000","wallMs":1795475865375}
+{"lamport":2708,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3050","wallMs":1795475865402}
+{"lamport":2709,"node":4,"type":"MIGRATION_SEND","detail":"gen 3050","wallMs":1795475865404,"peer":5,"msgLamport":2709}
+{"lamport":2726,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3100","wallMs":1795475865434}
+{"lamport":2727,"node":4,"type":"MIGRATION_SEND","detail":"gen 3100","wallMs":1795475865434,"peer":5,"msgLamport":2727}
+{"lamport":2739,"node":4,"type":"MIGRATION_RECV","detail":"gen 2950","wallMs":1795475865462,"peer":3,"msgLamport":2736}
+{"lamport":2753,"node":4,"type":"MIGRATION_RECV","detail":"gen 3000","wallMs":1795475865492,"peer":3,"msgLamport":2752}
+{"lamport":2755,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3150","wallMs":1795475865516}
+{"lamport":2756,"node":4,"type":"MIGRATION_SEND","detail":"gen 3150","wallMs":1795475865518,"peer":5,"msgLamport":2756}
+{"lamport":2790,"node":4,"type":"MIGRATION_RECV","detail":"gen 3050","wallMs":1795475865573,"peer":3,"msgLamport":2777}
+{"lamport":2804,"node":4,"type":"MIGRATION_RECV","detail":"gen 3100","wallMs":1795475865623,"peer":3,"msgLamport":2803}
+{"lamport":2806,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3200","wallMs":1795475865643}
+{"lamport":2807,"node":4,"type":"MIGRATION_SEND","detail":"gen 3200","wallMs":1795475865645,"peer":5,"msgLamport":2807}
+{"lamport":2839,"node":4,"type":"MIGRATION_RECV","detail":"gen 3150","wallMs":1795475865668,"peer":3,"msgLamport":2836}
+{"lamport":2867,"node":4,"type":"MIGRATION_RECV","detail":"gen 3200","wallMs":1795475865736,"peer":3,"msgLamport":2866}
+{"lamport":2869,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3250","wallMs":1795475865757}
+{"lamport":2870,"node":4,"type":"MIGRATION_SEND","detail":"gen 3250","wallMs":1795475865757,"peer":5,"msgLamport":2870}
+{"lamport":2895,"node":4,"type":"CHECKPOINT","detail":"gen 3250","wallMs":1795475865801}
+{"lamport":2899,"node":4,"type":"MIGRATION_RECV","detail":"gen 3250","wallMs":1795475865807,"peer":3,"msgLamport":2898}
+{"lamport":2901,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3300","wallMs":1795475865852}
+{"lamport":2902,"node":4,"type":"MIGRATION_SEND","detail":"gen 3300","wallMs":1795475865853,"peer":5,"msgLamport":2902}
+{"lamport":2917,"node":4,"type":"MIGRATION_RECV","detail":"gen 3300","wallMs":1795475865856,"peer":3,"msgLamport":2916}
+{"lamport":2929,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3350","wallMs":1795475865909}
+{"lamport":2930,"node":4,"type":"MIGRATION_SEND","detail":"gen 3350","wallMs":1795475865911,"peer":5,"msgLamport":2930}
+{"lamport":2954,"node":4,"type":"MIGRATION_RECV","detail":"gen 3350","wallMs":1795475865930,"peer":3,"msgLamport":2941}
+{"lamport":2956,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3400","wallMs":1795475865952}
+{"lamport":2957,"node":4,"type":"MIGRATION_SEND","detail":"gen 3400","wallMs":1795475865952,"peer":5,"msgLamport":2957}
+{"lamport":2983,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3450","wallMs":1795475865980}
+{"lamport":2984,"node":4,"type":"MIGRATION_SEND","detail":"gen 3450","wallMs":1795475865980,"peer":5,"msgLamport":2984}
+{"lamport":2996,"node":4,"type":"MIGRATION_RECV","detail":"gen 3400","wallMs":1795475866014,"peer":3,"msgLamport":2990}
+{"lamport":2998,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3500","wallMs":1795475866016}
+{"lamport":2999,"node":4,"type":"MIGRATION_SEND","detail":"gen 3500","wallMs":1795475866016,"peer":5,"msgLamport":2999}
+{"lamport":3001,"node":4,"type":"CHECKPOINT","detail":"gen 3500","wallMs":1795475866025}
+{"lamport":3010,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3550","wallMs":1795475866066}
+{"lamport":3011,"node":4,"type":"MIGRATION_SEND","detail":"gen 3550","wallMs":1795475866066,"peer":5,"msgLamport":3011}
+{"lamport":3034,"node":4,"type":"MIGRATION_RECV","detail":"gen 3450","wallMs":1795475866083,"peer":3,"msgLamport":3017}
+{"lamport":3036,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3600","wallMs":1795475866094}
+{"lamport":3037,"node":4,"type":"MIGRATION_SEND","detail":"gen 3600","wallMs":1795475866094,"peer":5,"msgLamport":3037}
+{"lamport":3050,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3650","wallMs":1795475866127}
+{"lamport":3051,"node":4,"type":"MIGRATION_SEND","detail":"gen 3650","wallMs":1795475866127,"peer":5,"msgLamport":3051}
+{"lamport":3066,"node":4,"type":"MIGRATION_RECV","detail":"gen 3500","wallMs":1795475866147,"peer":3,"msgLamport":3053}
+{"lamport":3068,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3700","wallMs":1795475866174}
+{"lamport":3069,"node":4,"type":"MIGRATION_SEND","detail":"gen 3700","wallMs":1795475866175,"peer":5,"msgLamport":3069}
+{"lamport":3088,"node":4,"type":"MIGRATION_RECV","detail":"gen 3550","wallMs":1795475866193,"peer":3,"msgLamport":3081}
+{"lamport":3090,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3750","wallMs":1795475866204}
+{"lamport":3091,"node":4,"type":"MIGRATION_SEND","detail":"gen 3750","wallMs":1795475866204,"peer":5,"msgLamport":3091}
+{"lamport":3104,"node":4,"type":"CHECKPOINT","detail":"gen 3750","wallMs":1795475866211}
+{"lamport":3106,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3800","wallMs":1795475866254}
+{"lamport":3107,"node":4,"type":"MIGRATION_SEND","detail":"gen 3800","wallMs":1795475866256,"peer":5,"msgLamport":3107}
+{"lamport":3108,"node":4,"type":"MIGRATION_RECV","detail":"gen 3600","wallMs":1795475866258,"peer":3,"msgLamport":3104}
+{"lamport":3135,"node":4,"type":"MIGRATION_RECV","detail":"gen 3650","wallMs":1795475866290,"peer":3,"msgLamport":3129}
+{"lamport":3137,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3850","wallMs":1795475866301}
+{"lamport":3138,"node":4,"type":"MIGRATION_SEND","detail":"gen 3850","wallMs":1795475866304,"peer":5,"msgLamport":3138}
+{"lamport":3156,"node":4,"type":"MIGRATION_RECV","detail":"gen 3700","wallMs":1795475866327,"peer":3,"msgLamport":3151}
+{"lamport":3158,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3900","wallMs":1795475866353}
+{"lamport":3159,"node":4,"type":"MIGRATION_SEND","detail":"gen 3900","wallMs":1795475866353,"peer":5,"msgLamport":3159}
+{"lamport":3178,"node":4,"type":"MIGRATION_RECV","detail":"gen 3750","wallMs":1795475866371,"peer":3,"msgLamport":3170}
+{"lamport":3180,"node":4,"type":"MIGRATION_ROUND","detail":"gen 3950","wallMs":1795475866412}
+{"lamport":3181,"node":4,"type":"MIGRATION_SEND","detail":"gen 3950","wallMs":1795475866414,"peer":5,"msgLamport":3181}
+{"lamport":3205,"node":4,"type":"MIGRATION_RECV","detail":"gen 3800","wallMs":1795475866436,"peer":3,"msgLamport":3193}
+{"lamport":3207,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4000","wallMs":1795475866448}
+{"lamport":3208,"node":4,"type":"MIGRATION_SEND","detail":"gen 4000","wallMs":1795475866448,"peer":5,"msgLamport":3208}
+{"lamport":3225,"node":4,"type":"CHECKPOINT","detail":"gen 4000","wallMs":1795475866455}
+{"lamport":3226,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4050","wallMs":1795475866499}
+{"lamport":3227,"node":4,"type":"MIGRATION_SEND","detail":"gen 4050","wallMs":1795475866499,"peer":5,"msgLamport":3227}
+{"lamport":3249,"node":4,"type":"MIGRATION_RECV","detail":"gen 3850","wallMs":1795475866508,"peer":3,"msgLamport":3223}
+{"lamport":3251,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4100","wallMs":1795475866526}
+{"lamport":3252,"node":4,"type":"MIGRATION_SEND","detail":"gen 4100","wallMs":1795475866526,"peer":5,"msgLamport":3252}
+{"lamport":3262,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4150","wallMs":1795475866557}
+{"lamport":3263,"node":4,"type":"MIGRATION_SEND","detail":"gen 4150","wallMs":1795475866557,"peer":5,"msgLamport":3263}
+{"lamport":3279,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4200","wallMs":1795475866586}
+{"lamport":3280,"node":4,"type":"MIGRATION_SEND","detail":"gen 4200","wallMs":1795475866586,"peer":5,"msgLamport":3280}
+{"lamport":3292,"node":4,"type":"MIGRATION_RECV","detail":"gen 3900","wallMs":1795475866604,"peer":3,"msgLamport":3282}
+{"lamport":3294,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4250","wallMs":1795475866619}
+{"lamport":3295,"node":4,"type":"MIGRATION_SEND","detail":"gen 4250","wallMs":1795475866619,"peer":5,"msgLamport":3295}
+{"lamport":3306,"node":4,"type":"CHECKPOINT","detail":"gen 4250","wallMs":1795475866628}
+{"lamport":3315,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4300","wallMs":1795475866678}
+{"lamport":3316,"node":4,"type":"MIGRATION_SEND","detail":"gen 4300","wallMs":1795475866678,"peer":5,"msgLamport":3316}
+{"lamport":3341,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4350","wallMs":1795475866707}
+{"lamport":3342,"node":4,"type":"MIGRATION_SEND","detail":"gen 4350","wallMs":1795475866709,"peer":5,"msgLamport":3342}
+{"lamport":3343,"node":4,"type":"MIGRATION_RECV","detail":"gen 3950","wallMs":1795475866712,"peer":3,"msgLamport":3339}
+{"lamport":3361,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4400","wallMs":1795475866765}
+{"lamport":3362,"node":4,"type":"MIGRATION_SEND","detail":"gen 4400","wallMs":1795475866766,"peer":5,"msgLamport":3362}
+{"lamport":3393,"node":4,"type":"MIGRATION_RECV","detail":"gen 4000","wallMs":1795475866796,"peer":3,"msgLamport":3369}
+{"lamport":3395,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4450","wallMs":1795475866828}
+{"lamport":3396,"node":4,"type":"MIGRATION_SEND","detail":"gen 4450","wallMs":1795475866828,"peer":5,"msgLamport":3396}
+{"lamport":3414,"node":4,"type":"MIGRATION_RECV","detail":"gen 4050","wallMs":1795475866883,"peer":3,"msgLamport":3413}
+{"lamport":3416,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4500","wallMs":1795475866901}
+{"lamport":3417,"node":4,"type":"MIGRATION_SEND","detail":"gen 4500","wallMs":1795475866901,"peer":5,"msgLamport":3417}
+{"lamport":3443,"node":4,"type":"CHECKPOINT","detail":"gen 4500","wallMs":1795475866914}
+{"lamport":3444,"node":4,"type":"MIGRATION_RECV","detail":"gen 4100","wallMs":1795475866931,"peer":3,"msgLamport":3437}
+{"lamport":3446,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4550","wallMs":1795475866979}
+{"lamport":3447,"node":4,"type":"MIGRATION_SEND","detail":"gen 4550","wallMs":1795475866979,"peer":5,"msgLamport":3447}
+{"lamport":3469,"node":4,"type":"MIGRATION_RECV","detail":"gen 4150","wallMs":1795475866992,"peer":3,"msgLamport":3456}
+{"lamport":3476,"node":4,"type":"MIGRATION_RECV","detail":"gen 4200","wallMs":1795475867039,"peer":3,"msgLamport":3475}
+{"lamport":3478,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4600","wallMs":1795475867042}
+{"lamport":3479,"node":4,"type":"MIGRATION_SEND","detail":"gen 4600","wallMs":1795475867044,"peer":5,"msgLamport":3479}
+{"lamport":3511,"node":4,"type":"MIGRATION_RECV","detail":"gen 4250","wallMs":1795475867130,"peer":3,"msgLamport":3510}
+{"lamport":3513,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4650","wallMs":1795475867174}
+{"lamport":3514,"node":4,"type":"MIGRATION_SEND","detail":"gen 4650","wallMs":1795475867174,"peer":5,"msgLamport":3514}
+{"lamport":3550,"node":4,"type":"MIGRATION_RECV","detail":"gen 4300","wallMs":1795475867222,"peer":3,"msgLamport":3541}
+{"lamport":3552,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4700","wallMs":1795475867265}
+{"lamport":3553,"node":4,"type":"MIGRATION_SEND","detail":"gen 4700","wallMs":1795475867265,"peer":5,"msgLamport":3553}
+{"lamport":3593,"node":4,"type":"MIGRATION_RECV","detail":"gen 4350","wallMs":1795475867289,"peer":3,"msgLamport":3572}
+{"lamport":3595,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4750","wallMs":1795475867292}
+{"lamport":3596,"node":4,"type":"MIGRATION_SEND","detail":"gen 4750","wallMs":1795475867292,"peer":5,"msgLamport":3596}
+{"lamport":3606,"node":4,"type":"CHECKPOINT","detail":"gen 4750","wallMs":1795475867326}
+{"lamport":3607,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4800","wallMs":1795475867355}
+{"lamport":3608,"node":4,"type":"MIGRATION_SEND","detail":"gen 4800","wallMs":1795475867355,"peer":5,"msgLamport":3608}
+{"lamport":3628,"node":4,"type":"MIGRATION_RECV","detail":"gen 4400","wallMs":1795475867367,"peer":3,"msgLamport":3627}
+{"lamport":3639,"node":4,"type":"MIGRATION_RECV","detail":"gen 4450","wallMs":1795475867397,"peer":3,"msgLamport":3638}
+{"lamport":3653,"node":4,"type":"MIGRATION_RECV","detail":"gen 4500","wallMs":1795475867440,"peer":3,"msgLamport":3652}
+{"lamport":3655,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4850","wallMs":1795475867446}
+{"lamport":3656,"node":4,"type":"MIGRATION_SEND","detail":"gen 4850","wallMs":1795475867446,"peer":5,"msgLamport":3656}
+{"lamport":3690,"node":4,"type":"MIGRATION_RECV","detail":"gen 4550","wallMs":1795475867497,"peer":3,"msgLamport":3686}
+{"lamport":3692,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4900","wallMs":1795475867499}
+{"lamport":3693,"node":4,"type":"MIGRATION_SEND","detail":"gen 4900","wallMs":1795475867499,"peer":5,"msgLamport":3693}
+{"lamport":3706,"node":4,"type":"MIGRATION_ROUND","detail":"gen 4950","wallMs":1795475867528}
+{"lamport":3707,"node":4,"type":"MIGRATION_SEND","detail":"gen 4950","wallMs":1795475867529,"peer":5,"msgLamport":3707}
+{"lamport":3720,"node":4,"type":"MIGRATION_RECV","detail":"gen 4600","wallMs":1795475867568,"peer":3,"msgLamport":3707}
+{"lamport":3722,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5000","wallMs":1795475867581}
+{"lamport":3723,"node":4,"type":"MIGRATION_SEND","detail":"gen 5000","wallMs":1795475867581,"peer":5,"msgLamport":3723}
+{"lamport":3741,"node":4,"type":"CHECKPOINT","detail":"gen 5000","wallMs":1795475867591}
+{"lamport":3742,"node":4,"type":"MIGRATION_RECV","detail":"gen 4650","wallMs":1795475867624,"peer":3,"msgLamport":3733}
+{"lamport":3744,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5050","wallMs":1795475867625}
+{"lamport":3745,"node":4,"type":"MIGRATION_SEND","detail":"gen 5050","wallMs":1795475867626,"peer":5,"msgLamport":3745}
+{"lamport":3768,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5100","wallMs":1795475867675}
+{"lamport":3769,"node":4,"type":"MIGRATION_SEND","detail":"gen 5100","wallMs":1795475867676,"peer":5,"msgLamport":3769}
+{"lamport":3797,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5150","wallMs":1795475867716}
+{"lamport":3798,"node":4,"type":"MIGRATION_SEND","detail":"gen 5150","wallMs":1795475867717,"peer":5,"msgLamport":3798}
+{"lamport":3818,"node":4,"type":"MIGRATION_RECV","detail":"gen 4700","wallMs":1795475867730,"peer":3,"msgLamport":3796}
+{"lamport":3820,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5200","wallMs":1795475867754}
+{"lamport":3821,"node":4,"type":"MIGRATION_SEND","detail":"gen 5200","wallMs":1795475867754,"peer":5,"msgLamport":3821}
+{"lamport":3834,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5250","wallMs":1795475867794}
+{"lamport":3835,"node":4,"type":"MIGRATION_SEND","detail":"gen 5250","wallMs":1795475867795,"peer":5,"msgLamport":3835}
+{"lamport":3851,"node":4,"type":"MIGRATION_RECV","detail":"gen 4750","wallMs":1795475867831,"peer":3,"msgLamport":3849}
+{"lamport":3853,"node":4,"type":"CHECKPOINT","detail":"gen 5250","wallMs":1795475867854}
+{"lamport":3884,"node":4,"type":"MIGRATION_RECV","detail":"gen 4800","wallMs":1795475867902,"peer":3,"msgLamport":3883}
+{"lamport":3886,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5300","wallMs":1795475867929}
+{"lamport":3887,"node":4,"type":"MIGRATION_SEND","detail":"gen 5300","wallMs":1795475867930,"peer":5,"msgLamport":3887}
+{"lamport":3915,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5350","wallMs":1795475867964}
+{"lamport":3916,"node":4,"type":"MIGRATION_SEND","detail":"gen 5350","wallMs":1795475867965,"peer":5,"msgLamport":3916}
+{"lamport":3945,"node":4,"type":"MIGRATION_RECV","detail":"gen 4850","wallMs":1795475868010,"peer":3,"msgLamport":3933}
+{"lamport":3947,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5400","wallMs":1795475868020}
+{"lamport":3948,"node":4,"type":"MIGRATION_SEND","detail":"gen 5400","wallMs":1795475868021,"peer":5,"msgLamport":3948}
+{"lamport":3962,"node":4,"type":"MIGRATION_RECV","detail":"gen 4900","wallMs":1795475868049,"peer":3,"msgLamport":3961}
+{"lamport":3964,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5450","wallMs":1795475868077}
+{"lamport":3965,"node":4,"type":"MIGRATION_SEND","detail":"gen 5450","wallMs":1795475868077,"peer":5,"msgLamport":3965}
+{"lamport":3990,"node":4,"type":"MIGRATION_RECV","detail":"gen 4950","wallMs":1795475868126,"peer":3,"msgLamport":3989}
+{"lamport":3992,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5500","wallMs":1795475868144}
+{"lamport":3993,"node":4,"type":"MIGRATION_SEND","detail":"gen 5500","wallMs":1795475868145,"peer":5,"msgLamport":3993}
+{"lamport":4013,"node":4,"type":"MIGRATION_RECV","detail":"gen 5000","wallMs":1795475868156,"peer":3,"msgLamport":4012}
+{"lamport":4035,"node":4,"type":"MIGRATION_RECV","detail":"gen 5050","wallMs":1795475868194,"peer":3,"msgLamport":4034}
+{"lamport":4037,"node":4,"type":"CHECKPOINT","detail":"gen 5500","wallMs":1795475868218}
+{"lamport":4046,"node":4,"type":"MIGRATION_RECV","detail":"gen 5100","wallMs":1795475868219,"peer":3,"msgLamport":4045}
+{"lamport":4061,"node":4,"type":"MIGRATION_RECV","detail":"gen 5150","wallMs":1795475868245,"peer":3,"msgLamport":4060}
+{"lamport":4075,"node":4,"type":"MIGRATION_RECV","detail":"gen 5200","wallMs":1795475868272,"peer":3,"msgLamport":4074}
+{"lamport":4077,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5550","wallMs":1795475868273}
+{"lamport":4078,"node":4,"type":"MIGRATION_SEND","detail":"gen 5550","wallMs":1795475868274,"peer":5,"msgLamport":4078}
+{"lamport":4089,"node":4,"type":"MIGRATION_RECV","detail":"gen 5250","wallMs":1795475868312,"peer":3,"msgLamport":4088}
+{"lamport":4091,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5600","wallMs":1795475868324}
+{"lamport":4092,"node":4,"type":"MIGRATION_SEND","detail":"gen 5600","wallMs":1795475868328,"peer":5,"msgLamport":4092}
+{"lamport":4116,"node":4,"type":"MIGRATION_RECV","detail":"gen 5300","wallMs":1795475868363,"peer":3,"msgLamport":4109}
+{"lamport":4118,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5650","wallMs":1795475868383}
+{"lamport":4119,"node":4,"type":"MIGRATION_SEND","detail":"gen 5650","wallMs":1795475868384,"peer":5,"msgLamport":4119}
+{"lamport":4132,"node":4,"type":"MIGRATION_RECV","detail":"gen 5350","wallMs":1795475868396,"peer":3,"msgLamport":4131}
+{"lamport":4152,"node":4,"type":"MIGRATION_RECV","detail":"gen 5400","wallMs":1795475868434,"peer":3,"msgLamport":4151}
+{"lamport":4154,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5700","wallMs":1795475868455}
+{"lamport":4155,"node":4,"type":"MIGRATION_SEND","detail":"gen 5700","wallMs":1795475868455,"peer":5,"msgLamport":4155}
+{"lamport":4175,"node":4,"type":"MIGRATION_RECV","detail":"gen 5450","wallMs":1795475868493,"peer":3,"msgLamport":4174}
+{"lamport":4177,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5750","wallMs":1795475868510}
+{"lamport":4178,"node":4,"type":"MIGRATION_SEND","detail":"gen 5750","wallMs":1795475868510,"peer":5,"msgLamport":4178}
+{"lamport":4203,"node":4,"type":"CHECKPOINT","detail":"gen 5750","wallMs":1795475868523}
+{"lamport":4204,"node":4,"type":"MIGRATION_RECV","detail":"gen 5500","wallMs":1795475868534,"peer":3,"msgLamport":4196}
+{"lamport":4206,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5800","wallMs":1795475868565}
+{"lamport":4207,"node":4,"type":"MIGRATION_SEND","detail":"gen 5800","wallMs":1795475868565,"peer":5,"msgLamport":4207}
+{"lamport":4235,"node":4,"type":"MIGRATION_RECV","detail":"gen 5550","wallMs":1795475868588,"peer":3,"msgLamport":4219}
+{"lamport":4237,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5850","wallMs":1795475868601}
+{"lamport":4238,"node":4,"type":"MIGRATION_SEND","detail":"gen 5850","wallMs":1795475868601,"peer":5,"msgLamport":4238}
+{"lamport":4270,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5900","wallMs":1795475868634}
+{"lamport":4271,"node":4,"type":"MIGRATION_SEND","detail":"gen 5900","wallMs":1795475868634,"peer":5,"msgLamport":4271}
+{"lamport":4282,"node":4,"type":"MIGRATION_RECV","detail":"gen 5600","wallMs":1795475868648,"peer":3,"msgLamport":4270}
+{"lamport":4284,"node":4,"type":"MIGRATION_ROUND","detail":"gen 5950","wallMs":1795475868660}
+{"lamport":4285,"node":4,"type":"MIGRATION_SEND","detail":"gen 5950","wallMs":1795475868660,"peer":5,"msgLamport":4285}
+{"lamport":4298,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6000","wallMs":1795475868690}
+{"lamport":4299,"node":4,"type":"MIGRATION_SEND","detail":"gen 6000","wallMs":1795475868690,"peer":5,"msgLamport":4299}
+{"lamport":4313,"node":4,"type":"MIGRATION_RECV","detail":"gen 5650","wallMs":1795475868704,"peer":3,"msgLamport":4301}
+{"lamport":4315,"node":4,"type":"CHECKPOINT","detail":"gen 6000","wallMs":1795475868716}
+{"lamport":4327,"node":4,"type":"MIGRATION_RECV","detail":"gen 5700","wallMs":1795475868747,"peer":3,"msgLamport":4326}
+{"lamport":4329,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6050","wallMs":1795475868769}
+{"lamport":4330,"node":4,"type":"MIGRATION_SEND","detail":"gen 6050","wallMs":1795475868769,"peer":5,"msgLamport":4330}
+{"lamport":4351,"node":4,"type":"MIGRATION_RECV","detail":"gen 5750","wallMs":1795475868801,"peer":3,"msgLamport":4340}
+{"lamport":4353,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6100","wallMs":1795475868830}
+{"lamport":4354,"node":4,"type":"MIGRATION_SEND","detail":"gen 6100","wallMs":1795475868836,"peer":5,"msgLamport":4354}
+{"lamport":4386,"node":4,"type":"MIGRATION_RECV","detail":"gen 5800","wallMs":1795475868861,"peer":3,"msgLamport":4372}
+{"lamport":4407,"node":4,"type":"MIGRATION_RECV","detail":"gen 5850","wallMs":1795475868920,"peer":3,"msgLamport":4406}
+{"lamport":4409,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6150","wallMs":1795475868940}
+{"lamport":4410,"node":4,"type":"MIGRATION_SEND","detail":"gen 6150","wallMs":1795475868940,"peer":5,"msgLamport":4410}
+{"lamport":4432,"node":4,"type":"MIGRATION_RECV","detail":"gen 5900","wallMs":1795475868954,"peer":3,"msgLamport":4419}
+{"lamport":4448,"node":4,"type":"MIGRATION_RECV","detail":"gen 5950","wallMs":1795475868993,"peer":3,"msgLamport":4447}
+{"lamport":4450,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6200","wallMs":1795475869011}
+{"lamport":4451,"node":4,"type":"MIGRATION_SEND","detail":"gen 6200","wallMs":1795475869011,"peer":5,"msgLamport":4451}
+{"lamport":4464,"node":4,"type":"MIGRATION_RECV","detail":"gen 6000","wallMs":1795475869043,"peer":3,"msgLamport":4456}
+{"lamport":4466,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6250","wallMs":1795475869081}
+{"lamport":4467,"node":4,"type":"MIGRATION_SEND","detail":"gen 6250","wallMs":1795475869081,"peer":5,"msgLamport":4467}
+{"lamport":4482,"node":4,"type":"MIGRATION_RECV","detail":"gen 6050","wallMs":1795475869089,"peer":3,"msgLamport":4481}
+{"lamport":4504,"node":4,"type":"CHECKPOINT","detail":"gen 6250","wallMs":1795475869112}
+{"lamport":4505,"node":4,"type":"MIGRATION_RECV","detail":"gen 6100","wallMs":1795475869134,"peer":3,"msgLamport":4501}
+{"lamport":4507,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6300","wallMs":1795475869157}
+{"lamport":4508,"node":4,"type":"MIGRATION_SEND","detail":"gen 6300","wallMs":1795475869175,"peer":5,"msgLamport":4508}
+{"lamport":4519,"node":4,"type":"MIGRATION_RECV","detail":"gen 6150","wallMs":1795475869197,"peer":3,"msgLamport":4518}
+{"lamport":4556,"node":4,"type":"MIGRATION_RECV","detail":"gen 6200","wallMs":1795475869235,"peer":3,"msgLamport":4548}
+{"lamport":4558,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6350","wallMs":1795475869257}
+{"lamport":4559,"node":4,"type":"MIGRATION_SEND","detail":"gen 6350","wallMs":1795475869259,"peer":5,"msgLamport":4559}
+{"lamport":4588,"node":4,"type":"MIGRATION_RECV","detail":"gen 6250","wallMs":1795475869281,"peer":3,"msgLamport":4569}
+{"lamport":4590,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6400","wallMs":1795475869323}
+{"lamport":4591,"node":4,"type":"MIGRATION_SEND","detail":"gen 6400","wallMs":1795475869323,"peer":5,"msgLamport":4591}
+{"lamport":4613,"node":4,"type":"MIGRATION_RECV","detail":"gen 6300","wallMs":1795475869341,"peer":3,"msgLamport":4604}
+{"lamport":4615,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6450","wallMs":1795475869370}
+{"lamport":4616,"node":4,"type":"MIGRATION_SEND","detail":"gen 6450","wallMs":1795475869370,"peer":5,"msgLamport":4616}
+{"lamport":4636,"node":4,"type":"MIGRATION_RECV","detail":"gen 6350","wallMs":1795475869392,"peer":3,"msgLamport":4628}
+{"lamport":4638,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6500","wallMs":1795475869428}
+{"lamport":4639,"node":4,"type":"MIGRATION_SEND","detail":"gen 6500","wallMs":1795475869428,"peer":5,"msgLamport":4639}
+{"lamport":4661,"node":4,"type":"MIGRATION_RECV","detail":"gen 6400","wallMs":1795475869439,"peer":3,"msgLamport":4645}
+{"lamport":4663,"node":4,"type":"CHECKPOINT","detail":"gen 6500","wallMs":1795475869443}
+{"lamport":4664,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6550","wallMs":1795475869480}
+{"lamport":4665,"node":4,"type":"MIGRATION_SEND","detail":"gen 6550","wallMs":1795475869480,"peer":5,"msgLamport":4665}
+{"lamport":4671,"node":4,"type":"MIGRATION_RECV","detail":"gen 6450","wallMs":1795475869485,"peer":3,"msgLamport":4670}
+{"lamport":4687,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6600","wallMs":1795475869525}
+{"lamport":4688,"node":4,"type":"MIGRATION_SEND","detail":"gen 6600","wallMs":1795475869525,"peer":5,"msgLamport":4688}
+{"lamport":4690,"node":4,"type":"MIGRATION_RECV","detail":"gen 6500","wallMs":1795475869528,"peer":3,"msgLamport":4689}
+{"lamport":4712,"node":4,"type":"MIGRATION_RECV","detail":"gen 6550","wallMs":1795475869578,"peer":3,"msgLamport":4711}
+{"lamport":4714,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6650","wallMs":1795475869578}
+{"lamport":4715,"node":4,"type":"MIGRATION_SEND","detail":"gen 6650","wallMs":1795475869580,"peer":5,"msgLamport":4715}
+{"lamport":4738,"node":4,"type":"MIGRATION_RECV","detail":"gen 6600","wallMs":1795475869616,"peer":3,"msgLamport":4737}
+{"lamport":4740,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6700","wallMs":1795475869618}
+{"lamport":4741,"node":4,"type":"MIGRATION_SEND","detail":"gen 6700","wallMs":1795475869618,"peer":5,"msgLamport":4741}
+{"lamport":4774,"node":4,"type":"MIGRATION_RECV","detail":"gen 6650","wallMs":1795475869668,"peer":3,"msgLamport":4773}
+{"lamport":4776,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6750","wallMs":1795475869677}
+{"lamport":4777,"node":4,"type":"MIGRATION_SEND","detail":"gen 6750","wallMs":1795475869677,"peer":5,"msgLamport":4777}
+{"lamport":4795,"node":4,"type":"CHECKPOINT","detail":"gen 6750","wallMs":1795475869700}
+{"lamport":4796,"node":4,"type":"MIGRATION_RECV","detail":"gen 6700","wallMs":1795475869726,"peer":3,"msgLamport":4791}
+{"lamport":4798,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6800","wallMs":1795475869750}
+{"lamport":4799,"node":4,"type":"MIGRATION_SEND","detail":"gen 6800","wallMs":1795475869750,"peer":5,"msgLamport":4799}
+{"lamport":4824,"node":4,"type":"MIGRATION_RECV","detail":"gen 6750","wallMs":1795475869775,"peer":3,"msgLamport":4817}
+{"lamport":4826,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6850","wallMs":1795475869814}
+{"lamport":4827,"node":4,"type":"MIGRATION_SEND","detail":"gen 6850","wallMs":1795475869815,"peer":5,"msgLamport":4827}
+{"lamport":4858,"node":4,"type":"MIGRATION_RECV","detail":"gen 6800","wallMs":1795475869869,"peer":3,"msgLamport":4857}
+{"lamport":4860,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6900","wallMs":1795475869878}
+{"lamport":4861,"node":4,"type":"MIGRATION_SEND","detail":"gen 6900","wallMs":1795475869880,"peer":5,"msgLamport":4861}
+{"lamport":4890,"node":4,"type":"MIGRATION_RECV","detail":"gen 6850","wallMs":1795475869926,"peer":3,"msgLamport":4889}
+{"lamport":4892,"node":4,"type":"MIGRATION_ROUND","detail":"gen 6950","wallMs":1795475869976}
+{"lamport":4893,"node":4,"type":"MIGRATION_SEND","detail":"gen 6950","wallMs":1795475869976,"peer":5,"msgLamport":4893}
+{"lamport":4937,"node":4,"type":"MIGRATION_RECV","detail":"gen 6900","wallMs":1795475870001,"peer":3,"msgLamport":4928}
+{"lamport":4939,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7000","wallMs":1795475870010}
+{"lamport":4940,"node":4,"type":"MIGRATION_SEND","detail":"gen 7000","wallMs":1795475870010,"peer":5,"msgLamport":4940}
+{"lamport":4951,"node":4,"type":"CHECKPOINT","detail":"gen 7000","wallMs":1795475870021}
+{"lamport":4952,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7050","wallMs":1795475870055}
+{"lamport":4953,"node":4,"type":"MIGRATION_SEND","detail":"gen 7050","wallMs":1795475870055,"peer":5,"msgLamport":4953}
+{"lamport":4973,"node":4,"type":"MIGRATION_RECV","detail":"gen 6950","wallMs":1795475870071,"peer":3,"msgLamport":4969}
+{"lamport":4975,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7100","wallMs":1795475870096}
+{"lamport":4976,"node":4,"type":"MIGRATION_SEND","detail":"gen 7100","wallMs":1795475870098,"peer":5,"msgLamport":4976}
+{"lamport":4994,"node":4,"type":"MIGRATION_RECV","detail":"gen 7000","wallMs":1795475870124,"peer":3,"msgLamport":4983}
+{"lamport":4996,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7150","wallMs":1795475870139}
+{"lamport":4997,"node":4,"type":"MIGRATION_SEND","detail":"gen 7150","wallMs":1795475870139,"peer":5,"msgLamport":4997}
+{"lamport":5006,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7200","wallMs":1795475870176}
+{"lamport":5007,"node":4,"type":"MIGRATION_SEND","detail":"gen 7200","wallMs":1795475870177,"peer":5,"msgLamport":5007}
+{"lamport":5008,"node":4,"type":"MIGRATION_RECV","detail":"gen 7050","wallMs":1795475870178,"peer":3,"msgLamport":5006}
+{"lamport":5028,"node":4,"type":"MIGRATION_RECV","detail":"gen 7100","wallMs":1795475870216,"peer":3,"msgLamport":5027}
+{"lamport":5030,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7250","wallMs":1795475870218}
+{"lamport":5031,"node":4,"type":"MIGRATION_SEND","detail":"gen 7250","wallMs":1795475870218,"peer":5,"msgLamport":5031}
+{"lamport":5043,"node":4,"type":"CHECKPOINT","detail":"gen 7250","wallMs":1795475870226}
+{"lamport":5050,"node":4,"type":"MIGRATION_RECV","detail":"gen 7150","wallMs":1795475870262,"peer":3,"msgLamport":5049}
+{"lamport":5052,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7300","wallMs":1795475870275}
+{"lamport":5053,"node":4,"type":"MIGRATION_SEND","detail":"gen 7300","wallMs":1795475870275,"peer":5,"msgLamport":5053}
+{"lamport":5067,"node":4,"type":"MIGRATION_RECV","detail":"gen 7200","wallMs":1795475870304,"peer":3,"msgLamport":5062}
+{"lamport":5069,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7350","wallMs":1795475870320}
+{"lamport":5070,"node":4,"type":"MIGRATION_SEND","detail":"gen 7350","wallMs":1795475870320,"peer":5,"msgLamport":5070}
+{"lamport":5090,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7400","wallMs":1795475870346}
+{"lamport":5091,"node":4,"type":"MIGRATION_SEND","detail":"gen 7400","wallMs":1795475870346,"peer":5,"msgLamport":5091}
+{"lamport":5107,"node":4,"type":"MIGRATION_RECV","detail":"gen 7250","wallMs":1795475870362,"peer":3,"msgLamport":5092}
+{"lamport":5109,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7450","wallMs":1795475870389}
+{"lamport":5110,"node":4,"type":"MIGRATION_SEND","detail":"gen 7450","wallMs":1795475870389,"peer":5,"msgLamport":5110}
+{"lamport":5124,"node":4,"type":"MIGRATION_RECV","detail":"gen 7300","wallMs":1795475870419,"peer":3,"msgLamport":5115}
+{"lamport":5126,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7500","wallMs":1795475870430}
+{"lamport":5127,"node":4,"type":"MIGRATION_SEND","detail":"gen 7500","wallMs":1795475870430,"peer":5,"msgLamport":5127}
+{"lamport":5148,"node":4,"type":"CHECKPOINT","detail":"gen 7500","wallMs":1795475870436}
+{"lamport":5149,"node":4,"type":"MIGRATION_RECV","detail":"gen 7350","wallMs":1795475870464,"peer":3,"msgLamport":5146}
+{"lamport":5151,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7550","wallMs":1795475870469}
+{"lamport":5152,"node":4,"type":"MIGRATION_SEND","detail":"gen 7550","wallMs":1795475870469,"peer":5,"msgLamport":5152}
+{"lamport":5166,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7600","wallMs":1795475870508}
+{"lamport":5167,"node":4,"type":"MIGRATION_SEND","detail":"gen 7600","wallMs":1795475870508,"peer":5,"msgLamport":5167}
+{"lamport":5168,"node":4,"type":"MIGRATION_RECV","detail":"gen 7400","wallMs":1795475870508,"peer":3,"msgLamport":5167}
+{"lamport":5196,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7650","wallMs":1795475870544}
+{"lamport":5197,"node":4,"type":"MIGRATION_SEND","detail":"gen 7650","wallMs":1795475870544,"peer":5,"msgLamport":5197}
+{"lamport":5222,"node":4,"type":"MIGRATION_RECV","detail":"gen 7450","wallMs":1795475870563,"peer":3,"msgLamport":5194}
+{"lamport":5224,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7700","wallMs":1795475870584}
+{"lamport":5225,"node":4,"type":"MIGRATION_SEND","detail":"gen 7700","wallMs":1795475870584,"peer":5,"msgLamport":5225}
+{"lamport":5238,"node":4,"type":"MIGRATION_RECV","detail":"gen 7500","wallMs":1795475870614,"peer":3,"msgLamport":5228}
+{"lamport":5240,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7750","wallMs":1795475870627}
+{"lamport":5241,"node":4,"type":"MIGRATION_SEND","detail":"gen 7750","wallMs":1795475870627,"peer":5,"msgLamport":5241}
+{"lamport":5286,"node":4,"type":"CHECKPOINT","detail":"gen 7750","wallMs":1795475870672}
+{"lamport":5287,"node":4,"type":"MIGRATION_RECV","detail":"gen 7550","wallMs":1795475870678,"peer":3,"msgLamport":5262}
+{"lamport":5289,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7800","wallMs":1795475870706}
+{"lamport":5290,"node":4,"type":"MIGRATION_SEND","detail":"gen 7800","wallMs":1795475870706,"peer":5,"msgLamport":5290}
+{"lamport":5312,"node":4,"type":"MIGRATION_RECV","detail":"gen 7600","wallMs":1795475870725,"peer":3,"msgLamport":5296}
+{"lamport":5314,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7850","wallMs":1795475870767}
+{"lamport":5315,"node":4,"type":"MIGRATION_SEND","detail":"gen 7850","wallMs":1795475870767,"peer":5,"msgLamport":5315}
+{"lamport":5337,"node":4,"type":"MIGRATION_RECV","detail":"gen 7650","wallMs":1795475870774,"peer":3,"msgLamport":5327}
+{"lamport":5355,"node":4,"type":"MIGRATION_RECV","detail":"gen 7700","wallMs":1795475870814,"peer":3,"msgLamport":5354}
+{"lamport":5357,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7900","wallMs":1795475870818}
+{"lamport":5358,"node":4,"type":"MIGRATION_SEND","detail":"gen 7900","wallMs":1795475870818,"peer":5,"msgLamport":5358}
+{"lamport":5372,"node":4,"type":"MIGRATION_ROUND","detail":"gen 7950","wallMs":1795475870851}
+{"lamport":5373,"node":4,"type":"MIGRATION_SEND","detail":"gen 7950","wallMs":1795475870851,"peer":5,"msgLamport":5373}
+{"lamport":5375,"node":4,"type":"MIGRATION_RECV","detail":"gen 7750","wallMs":1795475870856,"peer":3,"msgLamport":5374}
+{"lamport":5391,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8000","wallMs":1795475870885}
+{"lamport":5392,"node":4,"type":"MIGRATION_SEND","detail":"gen 8000","wallMs":1795475870885,"peer":5,"msgLamport":5392}
+{"lamport":5408,"node":4,"type":"CHECKPOINT","detail":"gen 8000","wallMs":1795475870893}
+{"lamport":5409,"node":4,"type":"MIGRATION_RECV","detail":"gen 7800","wallMs":1795475870897,"peer":3,"msgLamport":5396}
+{"lamport":5411,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8050","wallMs":1795475870925}
+{"lamport":5412,"node":4,"type":"MIGRATION_SEND","detail":"gen 8050","wallMs":1795475870925,"peer":5,"msgLamport":5412}
+{"lamport":5434,"node":4,"type":"MIGRATION_RECV","detail":"gen 7850","wallMs":1795475870937,"peer":3,"msgLamport":5413}
+{"lamport":5436,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8100","wallMs":1795475870956}
+{"lamport":5437,"node":4,"type":"MIGRATION_SEND","detail":"gen 8100","wallMs":1795475870956,"peer":5,"msgLamport":5437}
+{"lamport":5451,"node":4,"type":"MIGRATION_RECV","detail":"gen 7900","wallMs":1795475870978,"peer":3,"msgLamport":5440}
+{"lamport":5453,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8150","wallMs":1795475870993}
+{"lamport":5454,"node":4,"type":"MIGRATION_SEND","detail":"gen 8150","wallMs":1795475870993,"peer":5,"msgLamport":5454}
+{"lamport":5474,"node":4,"type":"MIGRATION_RECV","detail":"gen 7950","wallMs":1795475871014,"peer":3,"msgLamport":5464}
+{"lamport":5476,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8200","wallMs":1795475871022}
+{"lamport":5477,"node":4,"type":"MIGRATION_SEND","detail":"gen 8200","wallMs":1795475871022,"peer":5,"msgLamport":5477}
+{"lamport":5489,"node":4,"type":"MIGRATION_RECV","detail":"gen 8000","wallMs":1795475871043,"peer":3,"msgLamport":5486}
+{"lamport":5491,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8250","wallMs":1795475871052}
+{"lamport":5492,"node":4,"type":"MIGRATION_SEND","detail":"gen 8250","wallMs":1795475871054,"peer":5,"msgLamport":5492}
+{"lamport":5513,"node":4,"type":"CHECKPOINT","detail":"gen 8250","wallMs":1795475871068}
+{"lamport":5515,"node":4,"type":"MIGRATION_RECV","detail":"gen 8050","wallMs":1795475871077,"peer":3,"msgLamport":5514}
+{"lamport":5517,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8300","wallMs":1795475871097}
+{"lamport":5518,"node":4,"type":"MIGRATION_SEND","detail":"gen 8300","wallMs":1795475871099,"peer":5,"msgLamport":5518}
+{"lamport":5539,"node":4,"type":"MIGRATION_RECV","detail":"gen 8100","wallMs":1795475871106,"peer":3,"msgLamport":5531}
+{"lamport":5541,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8350","wallMs":1795475871141}
+{"lamport":5542,"node":4,"type":"MIGRATION_SEND","detail":"gen 8350","wallMs":1795475871141,"peer":5,"msgLamport":5542}
+{"lamport":5563,"node":4,"type":"MIGRATION_RECV","detail":"gen 8150","wallMs":1795475871148,"peer":3,"msgLamport":5552}
+{"lamport":5566,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8400","wallMs":1795475871184}
+{"lamport":5567,"node":4,"type":"MIGRATION_SEND","detail":"gen 8400","wallMs":1795475871184,"peer":5,"msgLamport":5567}
+{"lamport":5571,"node":4,"type":"MIGRATION_RECV","detail":"gen 8200","wallMs":1795475871188,"peer":3,"msgLamport":5570}
+{"lamport":5590,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8450","wallMs":1795475871221}
+{"lamport":5591,"node":4,"type":"MIGRATION_SEND","detail":"gen 8450","wallMs":1795475871221,"peer":5,"msgLamport":5591}
+{"lamport":5610,"node":4,"type":"MIGRATION_RECV","detail":"gen 8250","wallMs":1795475871230,"peer":3,"msgLamport":5593}
+{"lamport":5612,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8500","wallMs":1795475871280}
+{"lamport":5613,"node":4,"type":"MIGRATION_SEND","detail":"gen 8500","wallMs":1795475871280,"peer":5,"msgLamport":5613}
+{"lamport":5636,"node":4,"type":"MIGRATION_RECV","detail":"gen 8300","wallMs":1795475871285,"peer":3,"msgLamport":5626}
+{"lamport":5639,"node":4,"type":"CHECKPOINT","detail":"gen 8500","wallMs":1795475871288}
+{"lamport":5640,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8550","wallMs":1795475871328}
+{"lamport":5641,"node":4,"type":"MIGRATION_SEND","detail":"gen 8550","wallMs":1795475871328,"peer":5,"msgLamport":5641}
+{"lamport":5666,"node":4,"type":"MIGRATION_RECV","detail":"gen 8350","wallMs":1795475871345,"peer":3,"msgLamport":5643}
+{"lamport":5668,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8600","wallMs":1795475871361}
+{"lamport":5669,"node":4,"type":"MIGRATION_SEND","detail":"gen 8600","wallMs":1795475871361,"peer":5,"msgLamport":5669}
+{"lamport":5686,"node":4,"type":"MIGRATION_RECV","detail":"gen 8400","wallMs":1795475871389,"peer":3,"msgLamport":5675}
+{"lamport":5688,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8650","wallMs":1795475871395}
+{"lamport":5689,"node":4,"type":"MIGRATION_SEND","detail":"gen 8650","wallMs":1795475871395,"peer":5,"msgLamport":5689}
+{"lamport":5696,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8700","wallMs":1795475871425}
+{"lamport":5697,"node":4,"type":"MIGRATION_SEND","detail":"gen 8700","wallMs":1795475871425,"peer":5,"msgLamport":5697}
+{"lamport":5706,"node":4,"type":"MIGRATION_RECV","detail":"gen 8450","wallMs":1795475871428,"peer":3,"msgLamport":5705}
+{"lamport":5717,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8750","wallMs":1795475871464}
+{"lamport":5718,"node":4,"type":"MIGRATION_SEND","detail":"gen 8750","wallMs":1795475871464,"peer":5,"msgLamport":5718}
+{"lamport":5738,"node":4,"type":"MIGRATION_RECV","detail":"gen 8500","wallMs":1795475871468,"peer":3,"msgLamport":5722}
+{"lamport":5740,"node":4,"type":"CHECKPOINT","detail":"gen 8750","wallMs":1795475871483}
+{"lamport":5746,"node":4,"type":"MIGRATION_RECV","detail":"gen 8550","wallMs":1795475871510,"peer":3,"msgLamport":5745}
+{"lamport":5748,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8800","wallMs":1795475871514}
+{"lamport":5749,"node":4,"type":"MIGRATION_SEND","detail":"gen 8800","wallMs":1795475871516,"peer":5,"msgLamport":5749}
+{"lamport":5770,"node":4,"type":"MIGRATION_RECV","detail":"gen 8600","wallMs":1795475871546,"peer":3,"msgLamport":5763}
+{"lamport":5772,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8850","wallMs":1795475871553}
+{"lamport":5773,"node":4,"type":"MIGRATION_SEND","detail":"gen 8850","wallMs":1795475871553,"peer":5,"msgLamport":5773}
+{"lamport":5792,"node":4,"type":"MIGRATION_RECV","detail":"gen 8650","wallMs":1795475871576,"peer":3,"msgLamport":5787}
+{"lamport":5794,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8900","wallMs":1795475871592}
+{"lamport":5795,"node":4,"type":"MIGRATION_SEND","detail":"gen 8900","wallMs":1795475871592,"peer":5,"msgLamport":5795}
+{"lamport":5816,"node":4,"type":"MIGRATION_RECV","detail":"gen 8700","wallMs":1795475871608,"peer":3,"msgLamport":5807}
+{"lamport":5818,"node":4,"type":"MIGRATION_ROUND","detail":"gen 8950","wallMs":1795475871622}
+{"lamport":5819,"node":4,"type":"MIGRATION_SEND","detail":"gen 8950","wallMs":1795475871622,"peer":5,"msgLamport":5819}
+{"lamport":5842,"node":4,"type":"MIGRATION_RECV","detail":"gen 8750","wallMs":1795475871638,"peer":3,"msgLamport":5841}
+{"lamport":5844,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9000","wallMs":1795475871667}
+{"lamport":5845,"node":4,"type":"MIGRATION_SEND","detail":"gen 9000","wallMs":1795475871668,"peer":5,"msgLamport":5845}
+{"lamport":5871,"node":4,"type":"MIGRATION_RECV","detail":"gen 8800","wallMs":1795475871672,"peer":3,"msgLamport":5857}
+{"lamport":5874,"node":4,"type":"CHECKPOINT","detail":"gen 9000","wallMs":1795475871674}
+{"lamport":5877,"node":4,"type":"MIGRATION_RECV","detail":"gen 8850","wallMs":1795475871701,"peer":3,"msgLamport":5876}
+{"lamport":5879,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9050","wallMs":1795475871731}
+{"lamport":5880,"node":4,"type":"MIGRATION_SEND","detail":"gen 9050","wallMs":1795475871731,"peer":5,"msgLamport":5880}
+{"lamport":5905,"node":4,"type":"MIGRATION_RECV","detail":"gen 8900","wallMs":1795475871748,"peer":3,"msgLamport":5887}
+{"lamport":5907,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9100","wallMs":1795475871775}
+{"lamport":5908,"node":4,"type":"MIGRATION_SEND","detail":"gen 9100","wallMs":1795475871775,"peer":5,"msgLamport":5908}
+{"lamport":5927,"node":4,"type":"MIGRATION_RECV","detail":"gen 8950","wallMs":1795475871801,"peer":3,"msgLamport":5916}
+{"lamport":5929,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9150","wallMs":1795475871819}
+{"lamport":5930,"node":4,"type":"MIGRATION_SEND","detail":"gen 9150","wallMs":1795475871819,"peer":5,"msgLamport":5930}
+{"lamport":5952,"node":4,"type":"MIGRATION_RECV","detail":"gen 9000","wallMs":1795475871838,"peer":3,"msgLamport":5942}
+{"lamport":5954,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9200","wallMs":1795475871860}
+{"lamport":5955,"node":4,"type":"MIGRATION_SEND","detail":"gen 9200","wallMs":1795475871860,"peer":5,"msgLamport":5955}
+{"lamport":5971,"node":4,"type":"MIGRATION_RECV","detail":"gen 9050","wallMs":1795475871876,"peer":3,"msgLamport":5961}
+{"lamport":5973,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9250","wallMs":1795475871901}
+{"lamport":5974,"node":4,"type":"MIGRATION_SEND","detail":"gen 9250","wallMs":1795475871901,"peer":5,"msgLamport":5974}
+{"lamport":5983,"node":4,"type":"MIGRATION_RECV","detail":"gen 9100","wallMs":1795475871904,"peer":3,"msgLamport":5982}
+{"lamport":5997,"node":4,"type":"CHECKPOINT","detail":"gen 9250","wallMs":1795475871925}
+{"lamport":5998,"node":4,"type":"MIGRATION_RECV","detail":"gen 9150","wallMs":1795475871944,"peer":3,"msgLamport":5997}
+{"lamport":6000,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9300","wallMs":1795475871956}
+{"lamport":6001,"node":4,"type":"MIGRATION_SEND","detail":"gen 9300","wallMs":1795475871956,"peer":5,"msgLamport":6001}
+{"lamport":6023,"node":4,"type":"MIGRATION_RECV","detail":"gen 9200","wallMs":1795475871983,"peer":3,"msgLamport":6016}
+{"lamport":6025,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9350","wallMs":1795475872000}
+{"lamport":6026,"node":4,"type":"MIGRATION_SEND","detail":"gen 9350","wallMs":1795475872000,"peer":5,"msgLamport":6026}
+{"lamport":6038,"node":4,"type":"MIGRATION_RECV","detail":"gen 9250","wallMs":1795475872010,"peer":3,"msgLamport":6037}
+{"lamport":6060,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9400","wallMs":1795475872078}
+{"lamport":6061,"node":4,"type":"MIGRATION_SEND","detail":"gen 9400","wallMs":1795475872078,"peer":5,"msgLamport":6061}
+{"lamport":6062,"node":4,"type":"MIGRATION_RECV","detail":"gen 9300","wallMs":1795475872080,"peer":3,"msgLamport":6048}
+{"lamport":6099,"node":4,"type":"MIGRATION_RECV","detail":"gen 9350","wallMs":1795475872124,"peer":3,"msgLamport":6084}
+{"lamport":6101,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9450","wallMs":1795475872144}
+{"lamport":6102,"node":4,"type":"MIGRATION_SEND","detail":"gen 9450","wallMs":1795475872144,"peer":5,"msgLamport":6102}
+{"lamport":6115,"node":4,"type":"MIGRATION_RECV","detail":"gen 9400","wallMs":1795475872162,"peer":3,"msgLamport":6105}
+{"lamport":6125,"node":4,"type":"MIGRATION_RECV","detail":"gen 9450","wallMs":1795475872195,"peer":3,"msgLamport":6124}
+{"lamport":6127,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9500","wallMs":1795475872213}
+{"lamport":6128,"node":4,"type":"MIGRATION_SEND","detail":"gen 9500","wallMs":1795475872213,"peer":5,"msgLamport":6128}
+{"lamport":6148,"node":4,"type":"CHECKPOINT","detail":"gen 9500","wallMs":1795475872258}
+{"lamport":6152,"node":4,"type":"MIGRATION_RECV","detail":"gen 9500","wallMs":1795475872261,"peer":3,"msgLamport":6151}
+{"lamport":6154,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9550","wallMs":1795475872287}
+{"lamport":6155,"node":4,"type":"MIGRATION_SEND","detail":"gen 9550","wallMs":1795475872287,"peer":5,"msgLamport":6155}
+{"lamport":6182,"node":4,"type":"MIGRATION_RECV","detail":"gen 9550","wallMs":1795475872333,"peer":3,"msgLamport":6181}
+{"lamport":6184,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9600","wallMs":1795475872358}
+{"lamport":6185,"node":4,"type":"MIGRATION_SEND","detail":"gen 9600","wallMs":1795475872372,"peer":5,"msgLamport":6185}
+{"lamport":6216,"node":4,"type":"MIGRATION_RECV","detail":"gen 9600","wallMs":1795475872407,"peer":3,"msgLamport":6212}
+{"lamport":6218,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9650","wallMs":1795475872452}
+{"lamport":6219,"node":4,"type":"MIGRATION_SEND","detail":"gen 9650","wallMs":1795475872453,"peer":5,"msgLamport":6219}
+{"lamport":6258,"node":4,"type":"MIGRATION_RECV","detail":"gen 9650","wallMs":1795475872532,"peer":3,"msgLamport":6257}
+{"lamport":6260,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9700","wallMs":1795475872558}
+{"lamport":6261,"node":4,"type":"MIGRATION_SEND","detail":"gen 9700","wallMs":1795475872559,"peer":5,"msgLamport":6261}
+{"lamport":6296,"node":4,"type":"MIGRATION_RECV","detail":"gen 9700","wallMs":1795475872617,"peer":3,"msgLamport":6295}
+{"lamport":6298,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9750","wallMs":1795475872624}
+{"lamport":6299,"node":4,"type":"MIGRATION_SEND","detail":"gen 9750","wallMs":1795475872624,"peer":5,"msgLamport":6299}
+{"lamport":6330,"node":4,"type":"CHECKPOINT","detail":"gen 9750","wallMs":1795475872660}
+{"lamport":6332,"node":4,"type":"MIGRATION_RECV","detail":"gen 9750","wallMs":1795475872677,"peer":3,"msgLamport":6331}
+{"lamport":6334,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9800","wallMs":1795475872687}
+{"lamport":6335,"node":4,"type":"MIGRATION_SEND","detail":"gen 9800","wallMs":1795475872688,"peer":5,"msgLamport":6335}
+{"lamport":6355,"node":4,"type":"MIGRATION_RECV","detail":"gen 9800","wallMs":1795475872713,"peer":3,"msgLamport":6354}
+{"lamport":6369,"node":4,"type":"MIGRATION_RECV","detail":"gen 9850","wallMs":1795475872746,"peer":3,"msgLamport":6365}
+{"lamport":6371,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9850","wallMs":1795475872776}
+{"lamport":6372,"node":4,"type":"MIGRATION_SEND","detail":"gen 9850","wallMs":1795475872776,"peer":5,"msgLamport":6372}
+{"lamport":6396,"node":4,"type":"MIGRATION_RECV","detail":"gen 9900","wallMs":1795475872787,"peer":3,"msgLamport":6384}
+{"lamport":6404,"node":4,"type":"MIGRATION_RECV","detail":"gen 9950","wallMs":1795475872825,"peer":3,"msgLamport":6403}
+{"lamport":6406,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9900","wallMs":1795475872847}
+{"lamport":6407,"node":4,"type":"MIGRATION_SEND","detail":"gen 9900","wallMs":1795475872847,"peer":5,"msgLamport":6407}
+{"lamport":6429,"node":4,"type":"MIGRATION_RECV","detail":"gen 10000","wallMs":1795475872853,"peer":3,"msgLamport":6425}
+{"lamport":6432,"node":4,"type":"MIGRATION_ROUND","detail":"gen 9950","wallMs":1795475872928}
+{"lamport":6433,"node":4,"type":"MIGRATION_SEND","detail":"gen 9950","wallMs":1795475872930,"peer":5,"msgLamport":6433}
+{"lamport":6471,"node":4,"type":"MIGRATION_RECV","detail":"gen 10050","wallMs":1795475872989,"peer":3,"msgLamport":6470}
+{"lamport":6473,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10000","wallMs":1795475873053}
+{"lamport":6474,"node":4,"type":"MIGRATION_SEND","detail":"gen 10000","wallMs":1795475873053,"peer":5,"msgLamport":6474}
+{"lamport":6513,"node":4,"type":"CHECKPOINT","detail":"gen 10000","wallMs":1795475873184}
+{"lamport":6546,"node":4,"type":"MIGRATION_RECV","detail":"gen 10100","wallMs":1795475873200,"peer":3,"msgLamport":6545}
+{"lamport":6548,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10050","wallMs":1795475873239}
+{"lamport":6549,"node":4,"type":"MIGRATION_SEND","detail":"gen 10050","wallMs":1795475873240,"peer":5,"msgLamport":6549}
+{"lamport":6578,"node":4,"type":"MIGRATION_RECV","detail":"gen 10150","wallMs":1795475873260,"peer":3,"msgLamport":6564}
+{"lamport":6580,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10100","wallMs":1795475873299}
+{"lamport":6581,"node":4,"type":"MIGRATION_SEND","detail":"gen 10100","wallMs":1795475873299,"peer":5,"msgLamport":6581}
+{"lamport":6602,"node":4,"type":"MIGRATION_RECV","detail":"gen 10200","wallMs":1795475873332,"peer":3,"msgLamport":6601}
+{"lamport":6604,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10150","wallMs":1795475873368}
+{"lamport":6605,"node":4,"type":"MIGRATION_SEND","detail":"gen 10150","wallMs":1795475873368,"peer":5,"msgLamport":6605}
+{"lamport":6626,"node":4,"type":"MIGRATION_RECV","detail":"gen 10250","wallMs":1795475873390,"peer":3,"msgLamport":6612}
+{"lamport":6628,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10200","wallMs":1795475873418}
+{"lamport":6629,"node":4,"type":"MIGRATION_SEND","detail":"gen 10200","wallMs":1795475873418,"peer":5,"msgLamport":6629}
+{"lamport":6649,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10250","wallMs":1795475873456}
+{"lamport":6650,"node":4,"type":"MIGRATION_SEND","detail":"gen 10250","wallMs":1795475873457,"peer":5,"msgLamport":6650}
+{"lamport":6656,"node":4,"type":"MIGRATION_RECV","detail":"gen 10300","wallMs":1795475873463,"peer":3,"msgLamport":6634}
+{"lamport":6658,"node":4,"type":"CHECKPOINT","detail":"gen 10250","wallMs":1795475873471}
+{"lamport":6659,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10300","wallMs":1795475873504}
+{"lamport":6660,"node":4,"type":"MIGRATION_SEND","detail":"gen 10300","wallMs":1795475873504,"peer":5,"msgLamport":6660}
+{"lamport":6667,"node":4,"type":"MIGRATION_RECV","detail":"gen 10350","wallMs":1795475873506,"peer":3,"msgLamport":6666}
+{"lamport":6679,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10350","wallMs":1795475873549}
+{"lamport":6680,"node":4,"type":"MIGRATION_SEND","detail":"gen 10350","wallMs":1795475873549,"peer":5,"msgLamport":6680}
+{"lamport":6702,"node":4,"type":"MIGRATION_RECV","detail":"gen 10400","wallMs":1795475873566,"peer":3,"msgLamport":6682}
+{"lamport":6704,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10400","wallMs":1795475873605}
+{"lamport":6705,"node":4,"type":"MIGRATION_SEND","detail":"gen 10400","wallMs":1795475873605,"peer":5,"msgLamport":6705}
+{"lamport":6726,"node":4,"type":"MIGRATION_RECV","detail":"gen 10450","wallMs":1795475873639,"peer":3,"msgLamport":6718}
+{"lamport":6752,"node":4,"type":"MIGRATION_RECV","detail":"gen 10500","wallMs":1795475873674,"peer":3,"msgLamport":6751}
+{"lamport":6754,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10450","wallMs":1795475873688}
+{"lamport":6755,"node":4,"type":"MIGRATION_SEND","detail":"gen 10450","wallMs":1795475873688,"peer":5,"msgLamport":6755}
+{"lamport":6780,"node":4,"type":"MIGRATION_RECV","detail":"gen 10550","wallMs":1795475873717,"peer":3,"msgLamport":6777}
+{"lamport":6782,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10500","wallMs":1795475873750}
+{"lamport":6783,"node":4,"type":"MIGRATION_SEND","detail":"gen 10500","wallMs":1795475873752,"peer":5,"msgLamport":6783}
+{"lamport":6816,"node":4,"type":"MIGRATION_RECV","detail":"gen 10600","wallMs":1795475873764,"peer":3,"msgLamport":6796}
+{"lamport":6818,"node":4,"type":"CHECKPOINT","detail":"gen 10500","wallMs":1795475873766}
+{"lamport":6819,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10550","wallMs":1795475873806}
+{"lamport":6824,"node":4,"type":"MIGRATION_RECV","detail":"gen 10650","wallMs":1795475873808,"peer":3,"msgLamport":6823}
+{"lamport":6825,"node":4,"type":"MIGRATION_SEND","detail":"gen 10550","wallMs":1795475873808,"peer":5,"msgLamport":6825}
+{"lamport":6856,"node":4,"type":"MIGRATION_RECV","detail":"gen 10700","wallMs":1795475873857,"peer":3,"msgLamport":6855}
+{"lamport":6858,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10600","wallMs":1795475873859}
+{"lamport":6859,"node":4,"type":"MIGRATION_SEND","detail":"gen 10600","wallMs":1795475873859,"peer":5,"msgLamport":6859}
+{"lamport":6871,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10650","wallMs":1795475873898}
+{"lamport":6872,"node":4,"type":"MIGRATION_SEND","detail":"gen 10650","wallMs":1795475873898,"peer":5,"msgLamport":6872}
+{"lamport":6885,"node":4,"type":"MIGRATION_RECV","detail":"gen 10750","wallMs":1795475873926,"peer":3,"msgLamport":6872}
+{"lamport":6887,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10700","wallMs":1795475873928}
+{"lamport":6888,"node":4,"type":"MIGRATION_SEND","detail":"gen 10700","wallMs":1795475873928,"peer":5,"msgLamport":6888}
+{"lamport":6903,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10750","wallMs":1795475873976}
+{"lamport":6904,"node":4,"type":"MIGRATION_SEND","detail":"gen 10750","wallMs":1795475873976,"peer":5,"msgLamport":6904}
+{"lamport":6932,"node":4,"type":"CHECKPOINT","detail":"gen 10750","wallMs":1795475874003}
+{"lamport":6933,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10800","wallMs":1795475874032}
+{"lamport":6934,"node":4,"type":"MIGRATION_SEND","detail":"gen 10800","wallMs":1795475874032,"peer":5,"msgLamport":6934}
+{"lamport":6941,"node":4,"type":"MIGRATION_RECV","detail":"gen 10800","wallMs":1795475874035,"peer":3,"msgLamport":6940}
+{"lamport":6966,"node":4,"type":"MIGRATION_RECV","detail":"gen 10850","wallMs":1795475874089,"peer":3,"msgLamport":6965}
+{"lamport":6968,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10850","wallMs":1795475874105}
+{"lamport":6969,"node":4,"type":"MIGRATION_SEND","detail":"gen 10850","wallMs":1795475874107,"peer":5,"msgLamport":6969}
+{"lamport":6994,"node":4,"type":"MIGRATION_RECV","detail":"gen 10900","wallMs":1795475874134,"peer":3,"msgLamport":6989}
+{"lamport":6996,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10900","wallMs":1795475874180}
+{"lamport":6997,"node":4,"type":"MIGRATION_SEND","detail":"gen 10900","wallMs":1795475874180,"peer":5,"msgLamport":6997}
+{"lamport":7028,"node":4,"type":"MIGRATION_ROUND","detail":"gen 10950","wallMs":1795475874211}
+{"lamport":7029,"node":4,"type":"MIGRATION_SEND","detail":"gen 10950","wallMs":1795475874212,"peer":5,"msgLamport":7029}
+{"lamport":7033,"node":4,"type":"MIGRATION_RECV","detail":"gen 10950","wallMs":1795475874213,"peer":3,"msgLamport":7032}
+{"lamport":7047,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11000","wallMs":1795475874245}
+{"lamport":7048,"node":4,"type":"MIGRATION_SEND","detail":"gen 11000","wallMs":1795475874245,"peer":5,"msgLamport":7048}
+{"lamport":7064,"node":4,"type":"CHECKPOINT","detail":"gen 11000","wallMs":1795475874252}
+{"lamport":7065,"node":4,"type":"MIGRATION_RECV","detail":"gen 11000","wallMs":1795475874267,"peer":3,"msgLamport":7063}
+{"lamport":7067,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11050","wallMs":1795475874313}
+{"lamport":7068,"node":4,"type":"MIGRATION_SEND","detail":"gen 11050","wallMs":1795475874313,"peer":5,"msgLamport":7068}
+{"lamport":7097,"node":4,"type":"MIGRATION_RECV","detail":"gen 11050","wallMs":1795475874330,"peer":3,"msgLamport":7089}
+{"lamport":7099,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11100","wallMs":1795475874342}
+{"lamport":7100,"node":4,"type":"MIGRATION_SEND","detail":"gen 11100","wallMs":1795475874342,"peer":5,"msgLamport":7100}
+{"lamport":7110,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11150","wallMs":1795475874385}
+{"lamport":7111,"node":4,"type":"MIGRATION_SEND","detail":"gen 11150","wallMs":1795475874385,"peer":5,"msgLamport":7111}
+{"lamport":7126,"node":4,"type":"MIGRATION_RECV","detail":"gen 11100","wallMs":1795475874402,"peer":3,"msgLamport":7106}
+{"lamport":7128,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11200","wallMs":1795475874417}
+{"lamport":7129,"node":4,"type":"MIGRATION_SEND","detail":"gen 11200","wallMs":1795475874417,"peer":5,"msgLamport":7129}
+{"lamport":7137,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11250","wallMs":1795475874455}
+{"lamport":7138,"node":4,"type":"MIGRATION_SEND","detail":"gen 11250","wallMs":1795475874455,"peer":5,"msgLamport":7138}
+{"lamport":7140,"node":4,"type":"MIGRATION_RECV","detail":"gen 11150","wallMs":1795475874457,"peer":3,"msgLamport":7132}
+{"lamport":7154,"node":4,"type":"CHECKPOINT","detail":"gen 11250","wallMs":1795475874475}
+{"lamport":7155,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11300","wallMs":1795475874501}
+{"lamport":7156,"node":4,"type":"MIGRATION_SEND","detail":"gen 11300","wallMs":1795475874501,"peer":5,"msgLamport":7156}
+{"lamport":7180,"node":4,"type":"MIGRATION_RECV","detail":"gen 11200","wallMs":1795475874520,"peer":3,"msgLamport":7167}
+{"lamport":7182,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11350","wallMs":1795475874552}
+{"lamport":7183,"node":4,"type":"MIGRATION_SEND","detail":"gen 11350","wallMs":1795475874554,"peer":5,"msgLamport":7183}
+{"lamport":7199,"node":4,"type":"MIGRATION_RECV","detail":"gen 11250","wallMs":1795475874566,"peer":3,"msgLamport":7197}
+{"lamport":7211,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11400","wallMs":1795475874609}
+{"lamport":7212,"node":4,"type":"MIGRATION_SEND","detail":"gen 11400","wallMs":1795475874609,"peer":5,"msgLamport":7212}
+{"lamport":7216,"node":4,"type":"MIGRATION_RECV","detail":"gen 11300","wallMs":1795475874613,"peer":3,"msgLamport":7215}
+{"lamport":7261,"node":4,"type":"MIGRATION_RECV","detail":"gen 11350","wallMs":1795475874704,"peer":3,"msgLamport":7260}
+{"lamport":7263,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11450","wallMs":1795475874708}
+{"lamport":7264,"node":4,"type":"MIGRATION_SEND","detail":"gen 11450","wallMs":1795475874708,"peer":5,"msgLamport":7264}
+{"lamport":7314,"node":4,"type":"MIGRATION_RECV","detail":"gen 11400","wallMs":1795475874778,"peer":3,"msgLamport":7313}
+{"lamport":7316,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11500","wallMs":1795475874782}
+{"lamport":7317,"node":4,"type":"MIGRATION_SEND","detail":"gen 11500","wallMs":1795475874782,"peer":5,"msgLamport":7317}
+{"lamport":7328,"node":4,"type":"CHECKPOINT","detail":"gen 11500","wallMs":1795475874795}
+{"lamport":7329,"node":4,"type":"MIGRATION_RECV","detail":"gen 11450","wallMs":1795475874828,"peer":3,"msgLamport":7324}
+{"lamport":7331,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11550","wallMs":1795475874837}
+{"lamport":7332,"node":4,"type":"MIGRATION_SEND","detail":"gen 11550","wallMs":1795475874837,"peer":5,"msgLamport":7332}
+{"lamport":7357,"node":4,"type":"MIGRATION_RECV","detail":"gen 11500","wallMs":1795475874878,"peer":3,"msgLamport":7356}
+{"lamport":7359,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11600","wallMs":1795475874910}
+{"lamport":7360,"node":4,"type":"MIGRATION_SEND","detail":"gen 11600","wallMs":1795475874910,"peer":5,"msgLamport":7360}
+{"lamport":7420,"node":4,"type":"MIGRATION_RECV","detail":"gen 11550","wallMs":1795475875044,"peer":3,"msgLamport":7419}
+{"lamport":7422,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11650","wallMs":1795475875055}
+{"lamport":7423,"node":4,"type":"MIGRATION_SEND","detail":"gen 11650","wallMs":1795475875057,"peer":5,"msgLamport":7423}
+{"lamport":7457,"node":4,"type":"MIGRATION_RECV","detail":"gen 11600","wallMs":1795475875073,"peer":3,"msgLamport":7447}
+{"lamport":7459,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11700","wallMs":1795475875112}
+{"lamport":7460,"node":4,"type":"MIGRATION_SEND","detail":"gen 11700","wallMs":1795475875112,"peer":5,"msgLamport":7460}
+{"lamport":7485,"node":4,"type":"MIGRATION_RECV","detail":"gen 11650","wallMs":1795475875135,"peer":3,"msgLamport":7469}
+{"lamport":7487,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11750","wallMs":1795475875143}
+{"lamport":7488,"node":4,"type":"MIGRATION_SEND","detail":"gen 11750","wallMs":1795475875143,"peer":5,"msgLamport":7488}
+{"lamport":7502,"node":4,"type":"CHECKPOINT","detail":"gen 11750","wallMs":1795475875151}
+{"lamport":7503,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11800","wallMs":1795475875178}
+{"lamport":7504,"node":4,"type":"MIGRATION_SEND","detail":"gen 11800","wallMs":1795475875178,"peer":5,"msgLamport":7504}
+{"lamport":7523,"node":4,"type":"MIGRATION_RECV","detail":"gen 11700","wallMs":1795475875195,"peer":3,"msgLamport":7505}
+{"lamport":7525,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11850","wallMs":1795475875204}
+{"lamport":7526,"node":4,"type":"MIGRATION_SEND","detail":"gen 11850","wallMs":1795475875204,"peer":5,"msgLamport":7526}
+{"lamport":7537,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11900","wallMs":1795475875233}
+{"lamport":7538,"node":4,"type":"MIGRATION_SEND","detail":"gen 11900","wallMs":1795475875233,"peer":5,"msgLamport":7538}
+{"lamport":7553,"node":4,"type":"MIGRATION_RECV","detail":"gen 11750","wallMs":1795475875251,"peer":3,"msgLamport":7542}
+{"lamport":7555,"node":4,"type":"MIGRATION_ROUND","detail":"gen 11950","wallMs":1795475875267}
+{"lamport":7556,"node":4,"type":"MIGRATION_SEND","detail":"gen 11950","wallMs":1795475875267,"peer":5,"msgLamport":7556}
+{"lamport":7568,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12000","wallMs":1795475875306}
+{"lamport":7569,"node":4,"type":"MIGRATION_SEND","detail":"gen 12000","wallMs":1795475875307,"peer":5,"msgLamport":7569}
+{"lamport":7571,"node":4,"type":"CHECKPOINT","detail":"gen 12000","wallMs":1795475875312}
+{"lamport":7585,"node":4,"type":"MIGRATION_RECV","detail":"gen 11800","wallMs":1795475875325,"peer":3,"msgLamport":7574}
+{"lamport":7587,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12050","wallMs":1795475875352}
+{"lamport":7588,"node":4,"type":"MIGRATION_SEND","detail":"gen 12050","wallMs":1795475875352,"peer":5,"msgLamport":7588}
+{"lamport":7606,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12100","wallMs":1795475875383}
+{"lamport":7607,"node":4,"type":"MIGRATION_SEND","detail":"gen 12100","wallMs":1795475875383,"peer":5,"msgLamport":7607}
+{"lamport":7624,"node":4,"type":"MIGRATION_RECV","detail":"gen 11850","wallMs":1795475875400,"peer":3,"msgLamport":7615}
+{"lamport":7626,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12150","wallMs":1795475875410}
+{"lamport":7627,"node":4,"type":"MIGRATION_SEND","detail":"gen 12150","wallMs":1795475875410,"peer":5,"msgLamport":7627}
+{"lamport":7639,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12200","wallMs":1795475875442}
+{"lamport":7640,"node":4,"type":"MIGRATION_SEND","detail":"gen 12200","wallMs":1795475875442,"peer":5,"msgLamport":7640}
+{"lamport":7658,"node":4,"type":"MIGRATION_RECV","detail":"gen 11900","wallMs":1795475875450,"peer":3,"msgLamport":7646}
+{"lamport":7660,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12250","wallMs":1795475875476}
+{"lamport":7661,"node":4,"type":"MIGRATION_SEND","detail":"gen 12250","wallMs":1795475875478,"peer":5,"msgLamport":7661}
+{"lamport":7680,"node":4,"type":"CHECKPOINT","detail":"gen 12250","wallMs":1795475875485}
+{"lamport":7681,"node":4,"type":"MIGRATION_RECV","detail":"gen 11950","wallMs":1795475875490,"peer":3,"msgLamport":7665}
+{"lamport":7692,"node":4,"type":"MIGRATION_RECV","detail":"gen 12000","wallMs":1795475875526,"peer":3,"msgLamport":7691}
+{"lamport":7694,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12300","wallMs":1795475875534}
+{"lamport":7695,"node":4,"type":"MIGRATION_SEND","detail":"gen 12300","wallMs":1795475875534,"peer":5,"msgLamport":7695}
+{"lamport":7714,"node":4,"type":"MIGRATION_RECV","detail":"gen 12050","wallMs":1795475875584,"peer":3,"msgLamport":7713}
+{"lamport":7716,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12350","wallMs":1795475875586}
+{"lamport":7717,"node":4,"type":"MIGRATION_SEND","detail":"gen 12350","wallMs":1795475875586,"peer":5,"msgLamport":7717}
+{"lamport":7735,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12400","wallMs":1795475875621}
+{"lamport":7736,"node":4,"type":"MIGRATION_SEND","detail":"gen 12400","wallMs":1795475875623,"peer":5,"msgLamport":7736}
+{"lamport":7751,"node":4,"type":"MIGRATION_RECV","detail":"gen 12100","wallMs":1795475875644,"peer":3,"msgLamport":7746}
+{"lamport":7769,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12450","wallMs":1795475875653}
+{"lamport":7770,"node":4,"type":"MIGRATION_SEND","detail":"gen 12450","wallMs":1795475875653,"peer":5,"msgLamport":7770}
+{"lamport":7781,"node":4,"type":"MIGRATION_RECV","detail":"gen 12150","wallMs":1795475875699,"peer":3,"msgLamport":7772}
+{"lamport":7783,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12500","wallMs":1795475875711}
+{"lamport":7784,"node":4,"type":"MIGRATION_SEND","detail":"gen 12500","wallMs":1795475875711,"peer":5,"msgLamport":7784}
+{"lamport":7807,"node":4,"type":"CHECKPOINT","detail":"gen 12500","wallMs":1795475875750}
+{"lamport":7819,"node":4,"type":"MIGRATION_RECV","detail":"gen 12200","wallMs":1795475875759,"peer":3,"msgLamport":7818}
+{"lamport":7821,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12550","wallMs":1795475875779}
+{"lamport":7822,"node":4,"type":"MIGRATION_SEND","detail":"gen 12550","wallMs":1795475875779,"peer":5,"msgLamport":7822}
+{"lamport":7842,"node":4,"type":"MIGRATION_RECV","detail":"gen 12250","wallMs":1795475875803,"peer":3,"msgLamport":7836}
+{"lamport":7844,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12600","wallMs":1795475875811}
+{"lamport":7845,"node":4,"type":"MIGRATION_SEND","detail":"gen 12600","wallMs":1795475875812,"peer":5,"msgLamport":7845}
+{"lamport":7857,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12650","wallMs":1795475875841}
+{"lamport":7858,"node":4,"type":"MIGRATION_SEND","detail":"gen 12650","wallMs":1795475875841,"peer":5,"msgLamport":7858}
+{"lamport":7872,"node":4,"type":"MIGRATION_RECV","detail":"gen 12300","wallMs":1795475875851,"peer":3,"msgLamport":7857}
+{"lamport":7874,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12700","wallMs":1795475875868}
+{"lamport":7875,"node":4,"type":"MIGRATION_SEND","detail":"gen 12700","wallMs":1795475875869,"peer":5,"msgLamport":7875}
+{"lamport":7896,"node":4,"type":"MIGRATION_RECV","detail":"gen 12350","wallMs":1795475875937,"peer":3,"msgLamport":7885}
+{"lamport":7897,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12750","wallMs":1795475875938}
+{"lamport":7899,"node":4,"type":"MIGRATION_SEND","detail":"gen 12750","wallMs":1795475875938,"peer":5,"msgLamport":7899}
+{"lamport":7919,"node":4,"type":"CHECKPOINT","detail":"gen 12750","wallMs":1795475875945}
+{"lamport":7920,"node":4,"type":"MIGRATION_RECV","detail":"gen 12400","wallMs":1795475875962,"peer":3,"msgLamport":7915}
+{"lamport":7922,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12800","wallMs":1795475875988}
+{"lamport":7923,"node":4,"type":"MIGRATION_SEND","detail":"gen 12800","wallMs":1795475875988,"peer":5,"msgLamport":7923}
+{"lamport":7952,"node":4,"type":"MIGRATION_RECV","detail":"gen 12450","wallMs":1795475876003,"peer":3,"msgLamport":7937}
+{"lamport":7959,"node":4,"type":"MIGRATION_RECV","detail":"gen 12500","wallMs":1795475876033,"peer":3,"msgLamport":7958}
+{"lamport":7961,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12850","wallMs":1795475876052}
+{"lamport":7962,"node":4,"type":"MIGRATION_SEND","detail":"gen 12850","wallMs":1795475876052,"peer":5,"msgLamport":7962}
+{"lamport":7994,"node":4,"type":"MIGRATION_RECV","detail":"gen 12550","wallMs":1795475876074,"peer":3,"msgLamport":7977}
+{"lamport":7996,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12900","wallMs":1795475876093}
+{"lamport":7997,"node":4,"type":"MIGRATION_SEND","detail":"gen 12900","wallMs":1795475876093,"peer":5,"msgLamport":7997}
+{"lamport":8013,"node":4,"type":"MIGRATION_RECV","detail":"gen 12600","wallMs":1795475876118,"peer":3,"msgLamport":8009}
+{"lamport":8015,"node":4,"type":"MIGRATION_ROUND","detail":"gen 12950","wallMs":1795475876127}
+{"lamport":8016,"node":4,"type":"MIGRATION_SEND","detail":"gen 12950","wallMs":1795475876127,"peer":5,"msgLamport":8016}
+{"lamport":8036,"node":4,"type":"MIGRATION_RECV","detail":"gen 12650","wallMs":1795475876156,"peer":3,"msgLamport":8027}
+{"lamport":8038,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13000","wallMs":1795475876163}
+{"lamport":8039,"node":4,"type":"MIGRATION_SEND","detail":"gen 13000","wallMs":1795475876165,"peer":5,"msgLamport":8039}
+{"lamport":8053,"node":4,"type":"CHECKPOINT","detail":"gen 13000","wallMs":1795475876171}
+{"lamport":8055,"node":4,"type":"MIGRATION_RECV","detail":"gen 12700","wallMs":1795475876190,"peer":3,"msgLamport":8054}
+{"lamport":8057,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13050","wallMs":1795475876202}
+{"lamport":8058,"node":4,"type":"MIGRATION_SEND","detail":"gen 13050","wallMs":1795475876202,"peer":5,"msgLamport":8058}
+{"lamport":8078,"node":4,"type":"MIGRATION_RECV","detail":"gen 12750","wallMs":1795475876232,"peer":3,"msgLamport":8069}
+{"lamport":8080,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13100","wallMs":1795475876245}
+{"lamport":8081,"node":4,"type":"MIGRATION_SEND","detail":"gen 13100","wallMs":1795475876247,"peer":5,"msgLamport":8081}
+{"lamport":8102,"node":4,"type":"MIGRATION_RECV","detail":"gen 12800","wallMs":1795475876293,"peer":3,"msgLamport":8101}
+{"lamport":8104,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13150","wallMs":1795475876317}
+{"lamport":8105,"node":4,"type":"MIGRATION_SEND","detail":"gen 13150","wallMs":1795475876319,"peer":5,"msgLamport":8105}
+{"lamport":8131,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13200","wallMs":1795475876357}
+{"lamport":8132,"node":4,"type":"MIGRATION_SEND","detail":"gen 13200","wallMs":1795475876359,"peer":5,"msgLamport":8132}
+{"lamport":8152,"node":4,"type":"MIGRATION_RECV","detail":"gen 12850","wallMs":1795475876368,"peer":3,"msgLamport":8138}
+{"lamport":8154,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13250","wallMs":1795475876397}
+{"lamport":8155,"node":4,"type":"MIGRATION_SEND","detail":"gen 13250","wallMs":1795475876397,"peer":5,"msgLamport":8155}
+{"lamport":8172,"node":4,"type":"MIGRATION_RECV","detail":"gen 12900","wallMs":1795475876405,"peer":3,"msgLamport":8166}
+{"lamport":8174,"node":4,"type":"CHECKPOINT","detail":"gen 13250","wallMs":1795475876413}
+{"lamport":8175,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13300","wallMs":1795475876437}
+{"lamport":8176,"node":4,"type":"MIGRATION_SEND","detail":"gen 13300","wallMs":1795475876437,"peer":5,"msgLamport":8176}
+{"lamport":8195,"node":4,"type":"MIGRATION_RECV","detail":"gen 12950","wallMs":1795475876451,"peer":3,"msgLamport":8191}
+{"lamport":8197,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13350","wallMs":1795475876472}
+{"lamport":8198,"node":4,"type":"MIGRATION_SEND","detail":"gen 13350","wallMs":1795475876472,"peer":5,"msgLamport":8198}
+{"lamport":8216,"node":4,"type":"MIGRATION_RECV","detail":"gen 13000","wallMs":1795475876490,"peer":3,"msgLamport":8207}
+{"lamport":8218,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13400","wallMs":1795475876512}
+{"lamport":8219,"node":4,"type":"MIGRATION_SEND","detail":"gen 13400","wallMs":1795475876512,"peer":5,"msgLamport":8219}
+{"lamport":8241,"node":4,"type":"MIGRATION_RECV","detail":"gen 13050","wallMs":1795475876535,"peer":3,"msgLamport":8233}
+{"lamport":8243,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13450","wallMs":1795475876548}
+{"lamport":8244,"node":4,"type":"MIGRATION_SEND","detail":"gen 13450","wallMs":1795475876550,"peer":5,"msgLamport":8244}
+{"lamport":8265,"node":4,"type":"MIGRATION_RECV","detail":"gen 13100","wallMs":1795475876582,"peer":3,"msgLamport":8264}
+{"lamport":8267,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13500","wallMs":1795475876600}
+{"lamport":8268,"node":4,"type":"MIGRATION_SEND","detail":"gen 13500","wallMs":1795475876600,"peer":5,"msgLamport":8268}
+{"lamport":8291,"node":4,"type":"MIGRATION_RECV","detail":"gen 13150","wallMs":1795475876622,"peer":3,"msgLamport":8279}
+{"lamport":8293,"node":4,"type":"CHECKPOINT","detail":"gen 13500","wallMs":1795475876624}
+{"lamport":8307,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13550","wallMs":1795475876664}
+{"lamport":8308,"node":4,"type":"MIGRATION_SEND","detail":"gen 13550","wallMs":1795475876664,"peer":5,"msgLamport":8308}
+{"lamport":8334,"node":4,"type":"MIGRATION_RECV","detail":"gen 13200","wallMs":1795475876677,"peer":3,"msgLamport":8310}
+{"lamport":8336,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13600","wallMs":1795475876702}
+{"lamport":8337,"node":4,"type":"MIGRATION_SEND","detail":"gen 13600","wallMs":1795475876702,"peer":5,"msgLamport":8337}
+{"lamport":8355,"node":4,"type":"MIGRATION_RECV","detail":"gen 13250","wallMs":1795475876720,"peer":3,"msgLamport":8341}
+{"lamport":8357,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13650","wallMs":1795475876732}
+{"lamport":8358,"node":4,"type":"MIGRATION_SEND","detail":"gen 13650","wallMs":1795475876733,"peer":5,"msgLamport":8358}
+{"lamport":8377,"node":4,"type":"MIGRATION_RECV","detail":"gen 13300","wallMs":1795475876761,"peer":3,"msgLamport":8376}
+{"lamport":8379,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13700","wallMs":1795475876781}
+{"lamport":8380,"node":4,"type":"MIGRATION_SEND","detail":"gen 13700","wallMs":1795475876781,"peer":5,"msgLamport":8380}
+{"lamport":8401,"node":4,"type":"MIGRATION_RECV","detail":"gen 13350","wallMs":1795475876792,"peer":3,"msgLamport":8397}
+{"lamport":8418,"node":4,"type":"MIGRATION_RECV","detail":"gen 13400","wallMs":1795475876822,"peer":3,"msgLamport":8417}
+{"lamport":8420,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13750","wallMs":1795475876828}
+{"lamport":8421,"node":4,"type":"MIGRATION_SEND","detail":"gen 13750","wallMs":1795475876828,"peer":5,"msgLamport":8421}
+{"lamport":8432,"node":4,"type":"MIGRATION_RECV","detail":"gen 13450","wallMs":1795475876850,"peer":3,"msgLamport":8430}
+{"lamport":8434,"node":4,"type":"CHECKPOINT","detail":"gen 13750","wallMs":1795475876852}
+{"lamport":8453,"node":4,"type":"MIGRATION_RECV","detail":"gen 13500","wallMs":1795475876879,"peer":3,"msgLamport":8452}
+{"lamport":8455,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13800","wallMs":1795475876881}
+{"lamport":8456,"node":4,"type":"MIGRATION_SEND","detail":"gen 13800","wallMs":1795475876881,"peer":5,"msgLamport":8456}
+{"lamport":8461,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13850","wallMs":1795475876924}
+{"lamport":8462,"node":4,"type":"MIGRATION_SEND","detail":"gen 13850","wallMs":1795475876924,"peer":5,"msgLamport":8462}
+{"lamport":8485,"node":4,"type":"MIGRATION_RECV","detail":"gen 13550","wallMs":1795475876927,"peer":3,"msgLamport":8462}
+{"lamport":8493,"node":4,"type":"MIGRATION_RECV","detail":"gen 13600","wallMs":1795475876965,"peer":3,"msgLamport":8492}
+{"lamport":8495,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13900","wallMs":1795475876967}
+{"lamport":8496,"node":4,"type":"MIGRATION_SEND","detail":"gen 13900","wallMs":1795475876967,"peer":5,"msgLamport":8496}
+{"lamport":8519,"node":4,"type":"MIGRATION_RECV","detail":"gen 13650","wallMs":1795475877021,"peer":3,"msgLamport":8518}
+{"lamport":8521,"node":4,"type":"MIGRATION_ROUND","detail":"gen 13950","wallMs":1795475877026}
+{"lamport":8522,"node":4,"type":"MIGRATION_SEND","detail":"gen 13950","wallMs":1795475877026,"peer":5,"msgLamport":8522}
+{"lamport":8542,"node":4,"type":"MIGRATION_RECV","detail":"gen 13700","wallMs":1795475877057,"peer":3,"msgLamport":8536}
+{"lamport":8544,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14000","wallMs":1795475877089}
+{"lamport":8545,"node":4,"type":"MIGRATION_SEND","detail":"gen 14000","wallMs":1795475877089,"peer":5,"msgLamport":8545}
+{"lamport":8564,"node":4,"type":"MIGRATION_RECV","detail":"gen 13750","wallMs":1795475877101,"peer":3,"msgLamport":8555}
+{"lamport":8577,"node":4,"type":"MIGRATION_RECV","detail":"gen 13800","wallMs":1795475877140,"peer":3,"msgLamport":8572}
+{"lamport":8579,"node":4,"type":"CHECKPOINT","detail":"gen 14000","wallMs":1795475877160}
+{"lamport":8598,"node":4,"type":"MIGRATION_RECV","detail":"gen 13850","wallMs":1795475877167,"peer":3,"msgLamport":8597}
+{"lamport":8600,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14050","wallMs":1795475877185}
+{"lamport":8601,"node":4,"type":"MIGRATION_SEND","detail":"gen 14050","wallMs":1795475877186,"peer":5,"msgLamport":8601}
+{"lamport":8617,"node":4,"type":"MIGRATION_RECV","detail":"gen 13900","wallMs":1795475877210,"peer":3,"msgLamport":8604}
+{"lamport":8631,"node":4,"type":"MIGRATION_RECV","detail":"gen 13950","wallMs":1795475877238,"peer":3,"msgLamport":8630}
+{"lamport":8633,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14100","wallMs":1795475877244}
+{"lamport":8634,"node":4,"type":"MIGRATION_SEND","detail":"gen 14100","wallMs":1795475877246,"peer":5,"msgLamport":8634}
+{"lamport":8652,"node":4,"type":"MIGRATION_RECV","detail":"gen 14000","wallMs":1795475877266,"peer":3,"msgLamport":8651}
+{"lamport":8665,"node":4,"type":"MIGRATION_RECV","detail":"gen 14050","wallMs":1795475877303,"peer":3,"msgLamport":8664}
+{"lamport":8667,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14150","wallMs":1795475877312}
+{"lamport":8668,"node":4,"type":"MIGRATION_SEND","detail":"gen 14150","wallMs":1795475877313,"peer":5,"msgLamport":8668}
+{"lamport":8679,"node":4,"type":"MIGRATION_RECV","detail":"gen 14100","wallMs":1795475877335,"peer":3,"msgLamport":8677}
+{"lamport":8681,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14200","wallMs":1795475877373}
+{"lamport":8682,"node":4,"type":"MIGRATION_SEND","detail":"gen 14200","wallMs":1795475877373,"peer":5,"msgLamport":8682}
+{"lamport":8691,"node":4,"type":"MIGRATION_RECV","detail":"gen 14150","wallMs":1795475877383,"peer":3,"msgLamport":8690}
+{"lamport":8712,"node":4,"type":"MIGRATION_RECV","detail":"gen 14200","wallMs":1795475877411,"peer":3,"msgLamport":8711}
+{"lamport":8714,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14250","wallMs":1795475877431}
+{"lamport":8715,"node":4,"type":"MIGRATION_SEND","detail":"gen 14250","wallMs":1795475877431,"peer":5,"msgLamport":8715}
+{"lamport":8737,"node":4,"type":"MIGRATION_RECV","detail":"gen 14250","wallMs":1795475877444,"peer":3,"msgLamport":8727}
+{"lamport":8739,"node":4,"type":"CHECKPOINT","detail":"gen 14250","wallMs":1795475877450}
+{"lamport":8740,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14300","wallMs":1795475877485}
+{"lamport":8741,"node":4,"type":"MIGRATION_SEND","detail":"gen 14300","wallMs":1795475877485,"peer":5,"msgLamport":8741}
+{"lamport":8762,"node":4,"type":"MIGRATION_RECV","detail":"gen 14300","wallMs":1795475877491,"peer":3,"msgLamport":8748}
+{"lamport":8773,"node":4,"type":"MIGRATION_RECV","detail":"gen 14350","wallMs":1795475877530,"peer":3,"msgLamport":8772}
+{"lamport":8775,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14350","wallMs":1795475877532}
+{"lamport":8776,"node":4,"type":"MIGRATION_SEND","detail":"gen 14350","wallMs":1795475877532,"peer":5,"msgLamport":8776}
+{"lamport":8791,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14400","wallMs":1795475877573}
+{"lamport":8792,"node":4,"type":"MIGRATION_SEND","detail":"gen 14400","wallMs":1795475877573,"peer":5,"msgLamport":8792}
+{"lamport":8793,"node":4,"type":"MIGRATION_RECV","detail":"gen 14400","wallMs":1795475877575,"peer":3,"msgLamport":8791}
+{"lamport":8815,"node":4,"type":"MIGRATION_RECV","detail":"gen 14450","wallMs":1795475877606,"peer":3,"msgLamport":8813}
+{"lamport":8817,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14450","wallMs":1795475877627}
+{"lamport":8818,"node":4,"type":"MIGRATION_SEND","detail":"gen 14450","wallMs":1795475877627,"peer":5,"msgLamport":8818}
+{"lamport":8857,"node":4,"type":"MIGRATION_RECV","detail":"gen 14500","wallMs":1795475877650,"peer":3,"msgLamport":8841}
+{"lamport":8867,"node":4,"type":"MIGRATION_RECV","detail":"gen 14550","wallMs":1795475877680,"peer":3,"msgLamport":8866}
+{"lamport":8884,"node":4,"type":"MIGRATION_RECV","detail":"gen 14600","wallMs":1795475877707,"peer":3,"msgLamport":8883}
+{"lamport":8886,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14500","wallMs":1795475877707}
+{"lamport":8887,"node":4,"type":"MIGRATION_SEND","detail":"gen 14500","wallMs":1795475877709,"peer":5,"msgLamport":8887}
+{"lamport":8897,"node":4,"type":"CHECKPOINT","detail":"gen 14500","wallMs":1795475877718}
+{"lamport":8898,"node":4,"type":"MIGRATION_RECV","detail":"gen 14650","wallMs":1795475877738,"peer":3,"msgLamport":8897}
+{"lamport":8900,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14550","wallMs":1795475877764}
+{"lamport":8901,"node":4,"type":"MIGRATION_SEND","detail":"gen 14550","wallMs":1795475877764,"peer":5,"msgLamport":8901}
+{"lamport":8916,"node":4,"type":"MIGRATION_RECV","detail":"gen 14700","wallMs":1795475877766,"peer":3,"msgLamport":8915}
+{"lamport":8934,"node":4,"type":"MIGRATION_RECV","detail":"gen 14750","wallMs":1795475877802,"peer":3,"msgLamport":8928}
+{"lamport":8936,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14600","wallMs":1795475877817}
+{"lamport":8937,"node":4,"type":"MIGRATION_SEND","detail":"gen 14600","wallMs":1795475877817,"peer":5,"msgLamport":8937}
+{"lamport":8954,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14650","wallMs":1795475877851}
+{"lamport":8955,"node":4,"type":"MIGRATION_RECV","detail":"gen 14800","wallMs":1795475877857,"peer":3,"msgLamport":8944}
+{"lamport":8957,"node":4,"type":"MIGRATION_SEND","detail":"gen 14650","wallMs":1795475877859,"peer":5,"msgLamport":8957}
+{"lamport":8976,"node":4,"type":"MIGRATION_RECV","detail":"gen 14850","wallMs":1795475877890,"peer":3,"msgLamport":8972}
+{"lamport":8978,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14700","wallMs":1795475877919}
+{"lamport":8979,"node":4,"type":"MIGRATION_SEND","detail":"gen 14700","wallMs":1795475877920,"peer":5,"msgLamport":8979}
+{"lamport":9008,"node":4,"type":"MIGRATION_RECV","detail":"gen 14900","wallMs":1795475877929,"peer":3,"msgLamport":8991}
+{"lamport":9019,"node":4,"type":"MIGRATION_RECV","detail":"gen 14950","wallMs":1795475877971,"peer":3,"msgLamport":9018}
+{"lamport":9021,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14750","wallMs":1795475877973}
+{"lamport":9022,"node":4,"type":"MIGRATION_SEND","detail":"gen 14750","wallMs":1795475877973,"peer":5,"msgLamport":9022}
+{"lamport":9042,"node":4,"type":"CHECKPOINT","detail":"gen 14750","wallMs":1795475877983}
+{"lamport":9051,"node":4,"type":"MIGRATION_RECV","detail":"gen 15000","wallMs":1795475878043,"peer":3,"msgLamport":9050}
+{"lamport":9053,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14800","wallMs":1795475878045}
+{"lamport":9054,"node":4,"type":"MIGRATION_SEND","detail":"gen 14800","wallMs":1795475878045,"peer":5,"msgLamport":9054}
+{"lamport":9079,"node":4,"type":"MIGRATION_RECV","detail":"gen 15050","wallMs":1795475878083,"peer":3,"msgLamport":9078}
+{"lamport":9093,"node":4,"type":"MIGRATION_RECV","detail":"gen 15100","wallMs":1795475878113,"peer":3,"msgLamport":9092}
+{"lamport":9108,"node":4,"type":"MIGRATION_RECV","detail":"gen 15150","wallMs":1795475878138,"peer":3,"msgLamport":9107}
+{"lamport":9123,"node":4,"type":"MIGRATION_RECV","detail":"gen 15200","wallMs":1795475878166,"peer":3,"msgLamport":9122}
+{"lamport":9125,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14850","wallMs":1795475878189}
+{"lamport":9126,"node":4,"type":"MIGRATION_SEND","detail":"gen 14850","wallMs":1795475878189,"peer":5,"msgLamport":9126}
+{"lamport":9134,"node":4,"type":"MIGRATION_RECV","detail":"gen 15250","wallMs":1795475878197,"peer":3,"msgLamport":9133}
+{"lamport":9154,"node":4,"type":"MIGRATION_RECV","detail":"gen 15300","wallMs":1795475878232,"peer":3,"msgLamport":9147}
+{"lamport":9156,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14900","wallMs":1795475878241}
+{"lamport":9157,"node":4,"type":"MIGRATION_SEND","detail":"gen 14900","wallMs":1795475878242,"peer":5,"msgLamport":9157}
+{"lamport":9172,"node":4,"type":"MIGRATION_RECV","detail":"gen 15350","wallMs":1795475878258,"peer":3,"msgLamport":9166}
+{"lamport":9174,"node":4,"type":"MIGRATION_ROUND","detail":"gen 14950","wallMs":1795475878283}
+{"lamport":9175,"node":4,"type":"MIGRATION_SEND","detail":"gen 14950","wallMs":1795475878283,"peer":5,"msgLamport":9175}
+{"lamport":9188,"node":4,"type":"MIGRATION_RECV","detail":"gen 15400","wallMs":1795475878289,"peer":3,"msgLamport":9183}
+{"lamport":9194,"node":4,"type":"MIGRATION_RECV","detail":"gen 15450","wallMs":1795475878320,"peer":3,"msgLamport":9193}
+{"lamport":9196,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15000","wallMs":1795475878348}
+{"lamport":9197,"node":4,"type":"MIGRATION_SEND","detail":"gen 15000","wallMs":1795475878349,"peer":5,"msgLamport":9197}
+{"lamport":9213,"node":4,"type":"MIGRATION_RECV","detail":"gen 15500","wallMs":1795475878358,"peer":3,"msgLamport":9202}
+{"lamport":9216,"node":4,"type":"CHECKPOINT","detail":"gen 15000","wallMs":1795475878363}
+{"lamport":9217,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15050","wallMs":1795475878405}
+{"lamport":9218,"node":4,"type":"MIGRATION_SEND","detail":"gen 15050","wallMs":1795475878406,"peer":5,"msgLamport":9218}
+{"lamport":9237,"node":4,"type":"MIGRATION_RECV","detail":"gen 15550","wallMs":1795475878422,"peer":3,"msgLamport":9230}
+{"lamport":9239,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15100","wallMs":1795475878448}
+{"lamport":9240,"node":4,"type":"MIGRATION_SEND","detail":"gen 15100","wallMs":1795475878448,"peer":5,"msgLamport":9240}
+{"lamport":9248,"node":4,"type":"MIGRATION_RECV","detail":"gen 15600","wallMs":1795475878457,"peer":3,"msgLamport":9247}
+{"lamport":9269,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15150","wallMs":1795475878497}
+{"lamport":9270,"node":4,"type":"MIGRATION_SEND","detail":"gen 15150","wallMs":1795475878498,"peer":5,"msgLamport":9270}
+{"lamport":9285,"node":4,"type":"MIGRATION_RECV","detail":"gen 15650","wallMs":1795475878511,"peer":3,"msgLamport":9276}
+{"lamport":9287,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15200","wallMs":1795475878540}
+{"lamport":9288,"node":4,"type":"MIGRATION_SEND","detail":"gen 15200","wallMs":1795475878541,"peer":5,"msgLamport":9288}
+{"lamport":9310,"node":4,"type":"MIGRATION_RECV","detail":"gen 15700","wallMs":1795475878549,"peer":3,"msgLamport":9295}
+{"lamport":9312,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15250","wallMs":1795475878589}
+{"lamport":9313,"node":4,"type":"MIGRATION_SEND","detail":"gen 15250","wallMs":1795475878591,"peer":5,"msgLamport":9313}
+{"lamport":9341,"node":4,"type":"MIGRATION_RECV","detail":"gen 15750","wallMs":1795475878597,"peer":3,"msgLamport":9320}
+{"lamport":9344,"node":4,"type":"CHECKPOINT","detail":"gen 15250","wallMs":1795475878614}
+{"lamport":9367,"node":4,"type":"MIGRATION_RECV","detail":"gen 15800","wallMs":1795475878656,"peer":3,"msgLamport":9366}
+{"lamport":9368,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15300","wallMs":1795475878656}
+{"lamport":9370,"node":4,"type":"MIGRATION_SEND","detail":"gen 15300","wallMs":1795475878656,"peer":5,"msgLamport":9370}
+{"lamport":9392,"node":4,"type":"MIGRATION_RECV","detail":"gen 15850","wallMs":1795475878686,"peer":3,"msgLamport":9390}
+{"lamport":9393,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15350","wallMs":1795475878686}
+{"lamport":9395,"node":4,"type":"MIGRATION_SEND","detail":"gen 15350","wallMs":1795475878686,"peer":5,"msgLamport":9395}
+{"lamport":9410,"node":4,"type":"MIGRATION_RECV","detail":"gen 15900","wallMs":1795475878719,"peer":3,"msgLamport":9409}
+{"lamport":9412,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15400","wallMs":1795475878727}
+{"lamport":9413,"node":4,"type":"MIGRATION_SEND","detail":"gen 15400","wallMs":1795475878727,"peer":5,"msgLamport":9413}
+{"lamport":9435,"node":4,"type":"MIGRATION_RECV","detail":"gen 15950","wallMs":1795475878752,"peer":3,"msgLamport":9429}
+{"lamport":9437,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15450","wallMs":1795475878761}
+{"lamport":9438,"node":4,"type":"MIGRATION_SEND","detail":"gen 15450","wallMs":1795475878761,"peer":5,"msgLamport":9438}
+{"lamport":9455,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15500","wallMs":1795475878789}
+{"lamport":9456,"node":4,"type":"MIGRATION_SEND","detail":"gen 15500","wallMs":1795475878789,"peer":5,"msgLamport":9456}
+{"lamport":9470,"node":4,"type":"CHECKPOINT","detail":"gen 15500","wallMs":1795475878795}
+{"lamport":9471,"node":4,"type":"MIGRATION_RECV","detail":"gen 16000","wallMs":1795475878807,"peer":3,"msgLamport":9454}
+{"lamport":9473,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15550","wallMs":1795475878821}
+{"lamport":9474,"node":4,"type":"MIGRATION_SEND","detail":"gen 15550","wallMs":1795475878821,"peer":5,"msgLamport":9474}
+{"lamport":9489,"node":4,"type":"MIGRATION_RECV","detail":"gen 16050","wallMs":1795475878848,"peer":3,"msgLamport":9484}
+{"lamport":9491,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15600","wallMs":1795475878856}
+{"lamport":9492,"node":4,"type":"MIGRATION_SEND","detail":"gen 15600","wallMs":1795475878858,"peer":5,"msgLamport":9492}
+{"lamport":9515,"node":4,"type":"MIGRATION_RECV","detail":"gen 16100","wallMs":1795475878883,"peer":3,"msgLamport":9505}
+{"lamport":9517,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15650","wallMs":1795475878891}
+{"lamport":9518,"node":4,"type":"MIGRATION_SEND","detail":"gen 15650","wallMs":1795475878891,"peer":5,"msgLamport":9518}
+{"lamport":9530,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15700","wallMs":1795475878923}
+{"lamport":9531,"node":4,"type":"MIGRATION_SEND","detail":"gen 15700","wallMs":1795475878923,"peer":5,"msgLamport":9531}
+{"lamport":9546,"node":4,"type":"MIGRATION_RECV","detail":"gen 16150","wallMs":1795475878931,"peer":3,"msgLamport":9523}
+{"lamport":9548,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15750","wallMs":1795475878955}
+{"lamport":9549,"node":4,"type":"MIGRATION_SEND","detail":"gen 15750","wallMs":1795475878955,"peer":5,"msgLamport":9549}
+{"lamport":9560,"node":4,"type":"CHECKPOINT","detail":"gen 15750","wallMs":1795475878961}
+{"lamport":9562,"node":4,"type":"MIGRATION_RECV","detail":"gen 16200","wallMs":1795475878980,"peer":3,"msgLamport":9561}
+{"lamport":9564,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15800","wallMs":1795475878988}
+{"lamport":9565,"node":4,"type":"MIGRATION_SEND","detail":"gen 15800","wallMs":1795475878988,"peer":5,"msgLamport":9565}
+{"lamport":9580,"node":4,"type":"MIGRATION_RECV","detail":"gen 16250","wallMs":1795475879017,"peer":3,"msgLamport":9577}
+{"lamport":9582,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15850","wallMs":1795475879020}
+{"lamport":9583,"node":4,"type":"MIGRATION_SEND","detail":"gen 15850","wallMs":1795475879020,"peer":5,"msgLamport":9583}
+{"lamport":9602,"node":4,"type":"MIGRATION_RECV","detail":"gen 16300","wallMs":1795475879053,"peer":3,"msgLamport":9601}
+{"lamport":9603,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15900","wallMs":1795475879053}
+{"lamport":9605,"node":4,"type":"MIGRATION_SEND","detail":"gen 15900","wallMs":1795475879053,"peer":5,"msgLamport":9605}
+{"lamport":9627,"node":4,"type":"MIGRATION_RECV","detail":"gen 16350","wallMs":1795475879086,"peer":3,"msgLamport":9626}
+{"lamport":9629,"node":4,"type":"MIGRATION_ROUND","detail":"gen 15950","wallMs":1795475879089}
+{"lamport":9630,"node":4,"type":"MIGRATION_SEND","detail":"gen 15950","wallMs":1795475879089,"peer":5,"msgLamport":9630}
+{"lamport":9643,"node":4,"type":"MIGRATION_RECV","detail":"gen 16400","wallMs":1795475879123,"peer":3,"msgLamport":9640}
+{"lamport":9645,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16000","wallMs":1795475879125}
+{"lamport":9646,"node":4,"type":"MIGRATION_SEND","detail":"gen 16000","wallMs":1795475879127,"peer":5,"msgLamport":9646}
+{"lamport":9662,"node":4,"type":"CHECKPOINT","detail":"gen 16000","wallMs":1795475879137}
+{"lamport":9663,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16050","wallMs":1795475879164}
+{"lamport":9664,"node":4,"type":"MIGRATION_SEND","detail":"gen 16050","wallMs":1795475879164,"peer":5,"msgLamport":9664}
+{"lamport":9679,"node":4,"type":"MIGRATION_RECV","detail":"gen 16450","wallMs":1795475879179,"peer":3,"msgLamport":9663}
+{"lamport":9681,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16100","wallMs":1795475879196}
+{"lamport":9682,"node":4,"type":"MIGRATION_SEND","detail":"gen 16100","wallMs":1795475879196,"peer":5,"msgLamport":9682}
+{"lamport":9699,"node":4,"type":"MIGRATION_RECV","detail":"gen 16500","wallMs":1795475879212,"peer":3,"msgLamport":9691}
+{"lamport":9701,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16150","wallMs":1795475879226}
+{"lamport":9702,"node":4,"type":"MIGRATION_SEND","detail":"gen 16150","wallMs":1795475879226,"peer":5,"msgLamport":9702}
+{"lamport":9722,"node":4,"type":"MIGRATION_RECV","detail":"gen 16550","wallMs":1795475879250,"peer":3,"msgLamport":9721}
+{"lamport":9724,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16200","wallMs":1795475879257}
+{"lamport":9725,"node":4,"type":"MIGRATION_SEND","detail":"gen 16200","wallMs":1795475879257,"peer":5,"msgLamport":9725}
+{"lamport":9741,"node":4,"type":"MIGRATION_RECV","detail":"gen 16600","wallMs":1795475879282,"peer":3,"msgLamport":9740}
+{"lamport":9743,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16250","wallMs":1795475879286}
+{"lamport":9744,"node":4,"type":"MIGRATION_SEND","detail":"gen 16250","wallMs":1795475879288,"peer":5,"msgLamport":9744}
+{"lamport":9760,"node":4,"type":"CHECKPOINT","detail":"gen 16250","wallMs":1795475879294}
+{"lamport":9761,"node":4,"type":"MIGRATION_RECV","detail":"gen 16650","wallMs":1795475879310,"peer":3,"msgLamport":9759}
+{"lamport":9763,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16300","wallMs":1795475879324}
+{"lamport":9764,"node":4,"type":"MIGRATION_SEND","detail":"gen 16300","wallMs":1795475879326,"peer":5,"msgLamport":9764}
+{"lamport":9786,"node":4,"type":"MIGRATION_RECV","detail":"gen 16700","wallMs":1795475879337,"peer":3,"msgLamport":9779}
+{"lamport":9788,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16350","wallMs":1795475879362}
+{"lamport":9789,"node":4,"type":"MIGRATION_SEND","detail":"gen 16350","wallMs":1795475879362,"peer":5,"msgLamport":9789}
+{"lamport":9808,"node":4,"type":"MIGRATION_RECV","detail":"gen 16750","wallMs":1795475879374,"peer":3,"msgLamport":9804}
+{"lamport":9810,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16400","wallMs":1795475879411}
+{"lamport":9811,"node":4,"type":"MIGRATION_SEND","detail":"gen 16400","wallMs":1795475879411,"peer":5,"msgLamport":9811}
+{"lamport":9835,"node":4,"type":"MIGRATION_RECV","detail":"gen 16800","wallMs":1795475879421,"peer":3,"msgLamport":9821}
+{"lamport":9837,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16450","wallMs":1795475879445}
+{"lamport":9838,"node":4,"type":"MIGRATION_SEND","detail":"gen 16450","wallMs":1795475879445,"peer":5,"msgLamport":9838}
+{"lamport":9855,"node":4,"type":"MIGRATION_RECV","detail":"gen 16850","wallMs":1795475879469,"peer":3,"msgLamport":9854}
+{"lamport":9857,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16500","wallMs":1795475879480}
+{"lamport":9858,"node":4,"type":"MIGRATION_SEND","detail":"gen 16500","wallMs":1795475879480,"peer":5,"msgLamport":9858}
+{"lamport":9876,"node":4,"type":"CHECKPOINT","detail":"gen 16500","wallMs":1795475879492}
+{"lamport":9877,"node":4,"type":"MIGRATION_RECV","detail":"gen 16900","wallMs":1795475879509,"peer":3,"msgLamport":9869}
+{"lamport":9900,"node":4,"type":"MIGRATION_RECV","detail":"gen 16950","wallMs":1795475879541,"peer":3,"msgLamport":9899}
+{"lamport":9901,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16550","wallMs":1795475879543}
+{"lamport":9903,"node":4,"type":"MIGRATION_SEND","detail":"gen 16550","wallMs":1795475879543,"peer":5,"msgLamport":9903}
+{"lamport":9910,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16600","wallMs":1795475879575}
+{"lamport":9911,"node":4,"type":"MIGRATION_SEND","detail":"gen 16600","wallMs":1795475879576,"peer":5,"msgLamport":9911}
+{"lamport":9928,"node":4,"type":"MIGRATION_RECV","detail":"gen 17000","wallMs":1795475879586,"peer":3,"msgLamport":9911}
+{"lamport":9930,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16650","wallMs":1795475879610}
+{"lamport":9931,"node":4,"type":"MIGRATION_SEND","detail":"gen 16650","wallMs":1795475879610,"peer":5,"msgLamport":9931}
+{"lamport":9942,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16700","wallMs":1795475879639}
+{"lamport":9943,"node":4,"type":"MIGRATION_SEND","detail":"gen 16700","wallMs":1795475879639,"peer":5,"msgLamport":9943}
+{"lamport":9962,"node":4,"type":"MIGRATION_RECV","detail":"gen 17050","wallMs":1795475879655,"peer":3,"msgLamport":9961}
+{"lamport":9964,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16750","wallMs":1795475879676}
+{"lamport":9965,"node":4,"type":"MIGRATION_SEND","detail":"gen 16750","wallMs":1795475879676,"peer":5,"msgLamport":9965}
+{"lamport":9987,"node":4,"type":"CHECKPOINT","detail":"gen 16750","wallMs":1795475879695}
+{"lamport":9993,"node":4,"type":"MIGRATION_RECV","detail":"gen 17100","wallMs":1795475879716,"peer":3,"msgLamport":9992}
+{"lamport":9995,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16800","wallMs":1795475879743}
+{"lamport":9996,"node":4,"type":"MIGRATION_SEND","detail":"gen 16800","wallMs":1795475879743,"peer":5,"msgLamport":9996}
+{"lamport":10024,"node":4,"type":"MIGRATION_RECV","detail":"gen 17150","wallMs":1795475879766,"peer":3,"msgLamport":10013}
+{"lamport":10026,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16850","wallMs":1795475879787}
+{"lamport":10027,"node":4,"type":"MIGRATION_SEND","detail":"gen 16850","wallMs":1795475879787,"peer":5,"msgLamport":10027}
+{"lamport":10048,"node":4,"type":"MIGRATION_RECV","detail":"gen 17200","wallMs":1795475879810,"peer":3,"msgLamport":10034}
+{"lamport":10050,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16900","wallMs":1795475879821}
+{"lamport":10051,"node":4,"type":"MIGRATION_SEND","detail":"gen 16900","wallMs":1795475879823,"peer":5,"msgLamport":10051}
+{"lamport":10066,"node":4,"type":"MIGRATION_ROUND","detail":"gen 16950","wallMs":1795475879849}
+{"lamport":10067,"node":4,"type":"MIGRATION_SEND","detail":"gen 16950","wallMs":1795475879849,"peer":5,"msgLamport":10067}
+{"lamport":10069,"node":4,"type":"MIGRATION_RECV","detail":"gen 17250","wallMs":1795475879852,"peer":3,"msgLamport":10064}
+{"lamport":10082,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17000","wallMs":1795475879880}
+{"lamport":10083,"node":4,"type":"MIGRATION_SEND","detail":"gen 17000","wallMs":1795475879880,"peer":5,"msgLamport":10083}
+{"lamport":10098,"node":4,"type":"CHECKPOINT","detail":"gen 17000","wallMs":1795475879886}
+{"lamport":10102,"node":4,"type":"MIGRATION_RECV","detail":"gen 17300","wallMs":1795475879926,"peer":3,"msgLamport":10101}
+{"lamport":10119,"node":4,"type":"MIGRATION_RECV","detail":"gen 17350","wallMs":1795475879965,"peer":3,"msgLamport":10118}
+{"lamport":10121,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17050","wallMs":1795475879976}
+{"lamport":10122,"node":4,"type":"MIGRATION_SEND","detail":"gen 17050","wallMs":1795475879976,"peer":5,"msgLamport":10122}
+{"lamport":10139,"node":4,"type":"MIGRATION_RECV","detail":"gen 17400","wallMs":1795475879998,"peer":3,"msgLamport":10133}
+{"lamport":10141,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17100","wallMs":1795475880025}
+{"lamport":10142,"node":4,"type":"MIGRATION_SEND","detail":"gen 17100","wallMs":1795475880025,"peer":5,"msgLamport":10142}
+{"lamport":10166,"node":4,"type":"MIGRATION_RECV","detail":"gen 17450","wallMs":1795475880031,"peer":3,"msgLamport":10158}
+{"lamport":10173,"node":4,"type":"MIGRATION_RECV","detail":"gen 17500","wallMs":1795475880075,"peer":3,"msgLamport":10172}
+{"lamport":10175,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17150","wallMs":1795475880086}
+{"lamport":10176,"node":4,"type":"MIGRATION_SEND","detail":"gen 17150","wallMs":1795475880086,"peer":5,"msgLamport":10176}
+{"lamport":10208,"node":4,"type":"MIGRATION_RECV","detail":"gen 17550","wallMs":1795475880128,"peer":3,"msgLamport":10207}
+{"lamport":10210,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17200","wallMs":1795475880134}
+{"lamport":10211,"node":4,"type":"MIGRATION_SEND","detail":"gen 17200","wallMs":1795475880134,"peer":5,"msgLamport":10211}
+{"lamport":10222,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17250","wallMs":1795475880185}
+{"lamport":10223,"node":4,"type":"MIGRATION_SEND","detail":"gen 17250","wallMs":1795475880185,"peer":5,"msgLamport":10223}
+{"lamport":10254,"node":4,"type":"CHECKPOINT","detail":"gen 17250","wallMs":1795475880195}
+{"lamport":10255,"node":4,"type":"MIGRATION_RECV","detail":"gen 17600","wallMs":1795475880195,"peer":3,"msgLamport":10236}
+{"lamport":10257,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17300","wallMs":1795475880229}
+{"lamport":10269,"node":4,"type":"MIGRATION_RECV","detail":"gen 17650","wallMs":1795475880231,"peer":3,"msgLamport":10268}
+{"lamport":10258,"node":4,"type":"MIGRATION_SEND","detail":"gen 17300","wallMs":1795475880233,"peer":5,"msgLamport":10258}
+{"lamport":10280,"node":4,"type":"MIGRATION_RECV","detail":"gen 17700","wallMs":1795475880263,"peer":3,"msgLamport":10274}
+{"lamport":10282,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17350","wallMs":1795475880267}
+{"lamport":10283,"node":4,"type":"MIGRATION_SEND","detail":"gen 17350","wallMs":1795475880267,"peer":5,"msgLamport":10283}
+{"lamport":10315,"node":4,"type":"MIGRATION_RECV","detail":"gen 17750","wallMs":1795475880302,"peer":3,"msgLamport":10314}
+{"lamport":10317,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17400","wallMs":1795475880317}
+{"lamport":10318,"node":4,"type":"MIGRATION_SEND","detail":"gen 17400","wallMs":1795475880317,"peer":5,"msgLamport":10318}
+{"lamport":10333,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17450","wallMs":1795475880356}
+{"lamport":10334,"node":4,"type":"MIGRATION_SEND","detail":"gen 17450","wallMs":1795475880356,"peer":5,"msgLamport":10334}
+{"lamport":10343,"node":4,"type":"MIGRATION_RECV","detail":"gen 17800","wallMs":1795475880361,"peer":3,"msgLamport":10342}
+{"lamport":10362,"node":4,"type":"MIGRATION_RECV","detail":"gen 17850","wallMs":1795475880395,"peer":3,"msgLamport":10361}
+{"lamport":10364,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17500","wallMs":1795475880395}
+{"lamport":10365,"node":4,"type":"MIGRATION_SEND","detail":"gen 17500","wallMs":1795475880397,"peer":5,"msgLamport":10365}
+{"lamport":10377,"node":4,"type":"CHECKPOINT","detail":"gen 17500","wallMs":1795475880412}
+{"lamport":10380,"node":4,"type":"MIGRATION_RECV","detail":"gen 17900","wallMs":1795475880434,"peer":3,"msgLamport":10379}
+{"lamport":10382,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17550","wallMs":1795475880436}
+{"lamport":10383,"node":4,"type":"MIGRATION_SEND","detail":"gen 17550","wallMs":1795475880438,"peer":5,"msgLamport":10383}
+{"lamport":10404,"node":4,"type":"MIGRATION_RECV","detail":"gen 17950","wallMs":1795475880477,"peer":3,"msgLamport":10403}
+{"lamport":10406,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17600","wallMs":1795475880483}
+{"lamport":10407,"node":4,"type":"MIGRATION_SEND","detail":"gen 17600","wallMs":1795475880483,"peer":5,"msgLamport":10407}
+{"lamport":10436,"node":4,"type":"MIGRATION_RECV","detail":"gen 18000","wallMs":1795475880514,"peer":3,"msgLamport":10435}
+{"lamport":10438,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17650","wallMs":1795475880520}
+{"lamport":10439,"node":4,"type":"MIGRATION_SEND","detail":"gen 17650","wallMs":1795475880520,"peer":5,"msgLamport":10439}
+{"lamport":10456,"node":4,"type":"MIGRATION_RECV","detail":"gen 18050","wallMs":1795475880553,"peer":3,"msgLamport":10455}
+{"lamport":10458,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17700","wallMs":1795475880553}
+{"lamport":10459,"node":4,"type":"MIGRATION_SEND","detail":"gen 17700","wallMs":1795475880553,"peer":5,"msgLamport":10459}
+{"lamport":10470,"node":4,"type":"MIGRATION_RECV","detail":"gen 18100","wallMs":1795475880585,"peer":3,"msgLamport":10466}
+{"lamport":10472,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17750","wallMs":1795475880588}
+{"lamport":10473,"node":4,"type":"MIGRATION_SEND","detail":"gen 17750","wallMs":1795475880588,"peer":5,"msgLamport":10473}
+{"lamport":10487,"node":4,"type":"CHECKPOINT","detail":"gen 17750","wallMs":1795475880601}
+{"lamport":10517,"node":4,"type":"MIGRATION_ROUND","detail":"gen 17800","wallMs":1795475880650}
+{"lamport":10518,"node":4,"type":"MIGRATION_SEND","detail":"gen 17800","wallMs":1795475880650,"peer":5,"msgLamport":10518}
+{"lamport":10544,"node":4,"type":"ISLAND_STOP","detail":"job-1795475859660 custo 21807 gen 17822","wallMs":1795475880691}

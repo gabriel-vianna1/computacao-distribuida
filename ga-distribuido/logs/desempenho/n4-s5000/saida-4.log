@@ -1,0 +1,36 @@
+20:20:52.359 INFO  no 4 ouvindo na porta 50074
+20:20:52.372 INFO  iniciando eleicao: inicializacao
+20:20:52.374 INFO  no 4 e o lider, epoca 1
+20:20:54.394 INFO  iniciando job-1795476054393 com a instancia kroA100
+20:20:54.411 INFO  ilha entrou no job-1795476054393
+20:20:54.553 INFO  melhor global 77832 (no 4, geracao 50)
+20:20:54.589 INFO  melhor global 74209 (no 3, geracao 50)
+20:20:54.598 INFO  melhor global 69471 (no 1, geracao 50)
+20:20:54.610 INFO  melhor global 55715 (no 4, geracao 100)
+20:20:54.624 INFO  melhor global 51075 (no 1, geracao 100)
+20:20:54.635 INFO  melhor global 51011 (no 2, geracao 100)
+20:20:54.643 INFO  melhor global 44995 (no 4, geracao 150)
+20:20:54.654 INFO  melhor global 42134 (no 1, geracao 150)
+20:20:54.663 INFO  melhor global 39090 (no 4, geracao 200)
+20:20:54.684 INFO  melhor global 38696 (no 2, geracao 150)
+20:20:54.693 INFO  melhor global 34595 (no 4, geracao 250)
+20:20:54.722 INFO  melhor global 32635 (no 2, geracao 200)
+20:20:54.738 INFO  melhor global 31183 (no 1, geracao 250)
+20:20:54.748 INFO  melhor global 27739 (no 2, geracao 250)
+20:20:54.781 INFO  melhor global 26827 (no 4, geracao 350)
+20:20:54.810 INFO  melhor global 26061 (no 3, geracao 300)
+20:20:54.818 INFO  melhor global 25692 (no 1, geracao 350)
+20:20:54.834 INFO  melhor global 24839 (no 4, geracao 400)
+20:20:54.849 INFO  melhor global 24185 (no 3, geracao 350)
+20:20:54.878 INFO  melhor global 23332 (no 4, geracao 450)
+20:20:54.907 INFO  melhor global 23167 (no 1, geracao 450)
+20:20:54.911 INFO  melhor global 22997 (no 2, geracao 400)
+20:20:54.931 INFO  melhor global 22343 (no 3, geracao 450)
+20:20:54.960 INFO  melhor global 22164 (no 3, geracao 500)
+20:20:55.066 INFO  melhor global 22126 (no 4, geracao 800)
+20:21:15.396 INFO  parando job-1795476054393: 20 s de execucao
+20:21:15.462 INFO  ===== RESULTADO job-1795476054393 =====
+20:21:15.464 INFO  instancia: kroA100  motivo da parada: 20 s de execucao
+20:21:15.464 INFO  geracoes: 45999  tempo: 21052 ms
+20:21:15.480 INFO  melhor custo: 22126 (ilha 4)  gap: 3.97%
+20:21:15.480 INFO  rota: [81, 49, 43, 1, 53, 39, 63, 68, 72, 67, 84, 80, 24, 60, 57, 92, 27, 66, 7, 41, 88, 30, 79, 55, 96, 3, 64, 25, 65, 52, 18, 74, 91, 0, 62, 5, 48, 89, 78, 87, 15, 69, 21, 93, 17, 23, 37, 98, 35, 83, 9, 71, 20, 73, 58, 16, 14, 10, 31, 46, 90, 44, 97, 22, 59, 61, 76, 50, 86, 8, 6, 56, 19, 85, 34, 26, 11, 54, 82, 33, 28, 45, 42, 2, 13, 70, 40, 99, 47, 29, 38, 95, 77, 51, 4, 36, 32, 75, 12, 94]

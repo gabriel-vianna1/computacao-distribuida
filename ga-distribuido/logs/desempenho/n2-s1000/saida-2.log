@@ -1,0 +1,35 @@
+20:12:55.185 INFO  no 2 ouvindo na porta 50072
+20:12:55.193 INFO  iniciando eleicao: inicializacao
+20:12:55.194 INFO  no 2 e o lider, epoca 1
+20:12:57.199 INFO  iniciando job-1795475577198 com a instancia kroA100
+20:12:57.205 INFO  ilha entrou no job-1795475577198
+20:12:57.302 INFO  melhor global 69169 (no 2, geracao 50)
+20:12:57.325 INFO  melhor global 50379 (no 2, geracao 100)
+20:12:57.343 INFO  melhor global 45347 (no 1, geracao 100)
+20:12:57.354 INFO  melhor global 41285 (no 2, geracao 150)
+20:12:57.389 INFO  melhor global 37590 (no 1, geracao 150)
+20:12:57.397 INFO  melhor global 36160 (no 2, geracao 200)
+20:12:57.423 INFO  melhor global 31619 (no 2, geracao 250)
+20:12:57.441 INFO  melhor global 28786 (no 1, geracao 250)
+20:12:57.477 INFO  melhor global 26254 (no 2, geracao 300)
+20:12:57.496 INFO  melhor global 25279 (no 1, geracao 300)
+20:12:57.520 INFO  melhor global 25034 (no 2, geracao 350)
+20:12:57.538 INFO  melhor global 24689 (no 1, geracao 350)
+20:12:57.542 INFO  melhor global 24558 (no 2, geracao 400)
+20:12:57.558 INFO  melhor global 24102 (no 2, geracao 450)
+20:12:57.587 INFO  melhor global 23878 (no 1, geracao 450)
+20:12:57.632 INFO  melhor global 23864 (no 2, geracao 500)
+20:12:57.663 INFO  melhor global 23856 (no 1, geracao 500)
+20:12:57.691 INFO  melhor global 23814 (no 2, geracao 550)
+20:12:57.716 INFO  melhor global 23726 (no 1, geracao 550)
+20:12:57.729 INFO  melhor global 23644 (no 2, geracao 600)
+20:12:57.787 INFO  melhor global 23617 (no 2, geracao 700)
+20:12:57.803 INFO  melhor global 23573 (no 1, geracao 700)
+20:13:16.399 INFO  melhor global 23498 (no 1, geracao 61400)
+20:13:16.400 INFO  melhor global 23448 (no 1, geracao 61450)
+20:13:18.200 INFO  parando job-1795475577198: 20 s de execucao
+20:13:18.227 INFO  ===== RESULTADO job-1795475577198 =====
+20:13:18.227 INFO  instancia: kroA100  motivo da parada: 20 s de execucao
+20:13:18.227 INFO  geracoes: 69149  tempo: 21023 ms
+20:13:18.233 INFO  melhor custo: 23448 (ilha 1)  gap: 10.18%
+20:13:18.233 INFO  rota: [34, 85, 26, 11, 54, 82, 33, 45, 42, 40, 70, 99, 47, 13, 2, 28, 29, 38, 95, 77, 51, 4, 36, 32, 75, 12, 94, 81, 1, 53, 39, 63, 43, 49, 84, 67, 72, 68, 66, 91, 7, 41, 88, 30, 79, 55, 96, 3, 64, 25, 65, 69, 21, 15, 87, 93, 17, 23, 37, 98, 35, 20, 73, 58, 16, 14, 10, 71, 9, 83, 78, 52, 18, 74, 89, 48, 5, 62, 0, 46, 31, 44, 90, 97, 22, 92, 27, 57, 60, 80, 24, 50, 86, 8, 6, 56, 19, 76, 59, 61]

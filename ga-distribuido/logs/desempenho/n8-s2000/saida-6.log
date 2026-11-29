@@ -1,0 +1,9 @@
+20:15:45.734 INFO  no 6 ouvindo na porta 50076
+20:15:45.762 INFO  iniciando eleicao: inicializacao
+20:15:47.227 INFO  lider agora e o no 2, epoca 1
+20:15:47.242 INFO  iniciando eleicao: lider com ID menor que o meu
+20:15:47.310 INFO  lider agora e o no 3, epoca 1
+20:15:47.311 INFO  iniciando eleicao: lider com ID menor que o meu
+20:15:47.479 INFO  lider agora e o no 8, epoca 1
+20:15:48.281 INFO  ilha entrou no job-1795475748132
+20:15:50.228 WARN  nao consegui gravar o checkpoint: java.nio.file.AccessDeniedException: logs\desempenho\n8-s2000\checkpoints\node-6.ckpt.tmp -> logs\desempenho\n8-s2000\checkpoints\node-6.ckpt

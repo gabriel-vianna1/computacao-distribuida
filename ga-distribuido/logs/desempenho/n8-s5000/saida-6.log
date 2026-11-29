@@ -1,0 +1,7 @@
+20:21:21.650 INFO  no 6 ouvindo na porta 50076
+20:21:21.675 INFO  iniciando eleicao: inicializacao
+20:21:22.819 INFO  lider agora e o no 3, epoca 1
+20:21:22.838 INFO  iniciando eleicao: lider com ID menor que o meu
+20:21:22.993 INFO  lider agora e o no 8, epoca 1
+20:21:23.032 INFO  iniciando eleicao: Election recebido do no 5
+20:21:23.840 INFO  ilha entrou no job-1795476083752

@@ -1,0 +1,12 @@
+20:43:03.984 INFO  no 1 ouvindo na porta 50051
+20:43:03.993 INFO  iniciando eleicao: inicializacao
+20:43:04.353 INFO  lider agora e o no 3, epoca 1
+20:43:06.051 INFO  ilha entrou no job-1795477386010
+20:43:12.749 INFO  iniciando eleicao: ReportProgress falhou
+20:43:14.268 INFO  lider agora e o no 2, epoca 2
+20:43:21.503 INFO  lider agora e o no 3, epoca 3
+20:43:29.981 INFO  no 1 ouvindo na porta 50051
+20:43:29.991 INFO  iniciando eleicao: inicializacao
+20:43:30.348 INFO  lider agora e o no 3, epoca 3
+20:43:30.351 INFO  fora do job-1795477386010, pedindo o job ao lider
+20:43:30.402 INFO  ilha retomou o job-1795477386010 do checkpoint da geracao 500

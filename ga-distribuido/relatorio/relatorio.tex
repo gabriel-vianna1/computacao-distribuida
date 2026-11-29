@@ -1,0 +1,315 @@
+% RASCUNHO: o grupo deve reescrever com as próprias palavras antes de entregar.
+% Compila no Overleaf a partir do template "SBC Conferences Template" (que traz sbc-template.sty e sbc.bst):
+% crie o projeto pelo template, substitua o .tex por este arquivo e envie também referencias.bib.
+\documentclass[12pt]{article}
+
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+
+\sloppy
+
+\title{Algoritmo Genético Distribuído no Modelo de Ilhas\\para o Problema do Caixeiro Viajante}
+
+% TODO: nomes completos dos integrantes
+\author{Integrante 1, Integrante 2, Integrante 3, Integrante 4}
+
+\address{Instituto de Ciências Exatas e Informática -- PUC Minas\\
+  Belo Horizonte -- MG -- Brasil
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+  This paper describes a distributed genetic algorithm for the Traveling Salesman Problem based on the
+  island model. Every node is an island and any node may become the coordinator. Nodes communicate through
+  gRPC, elect a leader with the Bully algorithm extended with epochs, and order events with Lamport clocks.
+  The second stage adds fault handling (leader and island crashes, lost messages and network partitions),
+  replica control through primary-backup replication of the coordinator state and population checkpoints,
+  and a performance analysis with 1, 2, 4 and 8 nodes.
+\end{abstract}
+
+\begin{resumo}
+  Este trabalho descreve um algoritmo genético distribuído para o Problema do Caixeiro Viajante no modelo
+  de ilhas. Todo nó é uma ilha e qualquer nó pode assumir a coordenação. Os nós se comunicam por gRPC,
+  elegem um líder com o algoritmo Bully estendido com épocas e ordenam eventos com relógios de Lamport.
+  A segunda etapa acrescenta tratamento de falhas (queda do líder e de ilhas, perda de mensagens e partição
+  de rede), controle de réplicas por replicação primário-backup do estado do coordenador e checkpoint das
+  populações, e uma análise de desempenho com 1, 2, 4 e 8 nós.
+\end{resumo}
+
+\section{Problema}
+
+O Problema do Caixeiro Viajante (TSP) consiste em encontrar a rota de menor custo que visita cada cidade
+exatamente uma vez e retorna à origem. Por ser NP-difícil, instâncias com dezenas de cidades já tornam a
+busca exata cara, o que motiva heurísticas como algoritmos genéticos (AG). Usamos instâncias da TSPLIB no
+formato \texttt{EUC\_2D}: \texttt{berlin52} (ótimo 7542) para desenvolvimento e \texttt{kroA100}
+(ótimo 21282) para a demonstração e os experimentos. A distância é a euclidiana arredondada, como define a
+TSPLIB, e a qualidade é medida pelo \emph{gap}: $(\textit{custo} - \textit{ótimo})/\textit{ótimo}$.
+
+Cada ilha executa um AG com população de 200 permutações, seleção por torneio ($k=5$), \emph{Order
+Crossover} (taxa 0,9), mutação por inversão de um trecho (taxa 0,2) e elitismo de 2 indivíduos. No modelo
+de ilhas, várias populações evoluem em paralelo e trocam periodicamente seus melhores indivíduos
+(migração). Isso mantém a diversidade e divide o trabalho de forma natural entre máquinas: a cada 50
+gerações, cada ilha envia seus 5 melhores indivíduos ao vizinho do anel, onde eles substituem os piores.
+
+\section{Arquitetura}
+
+Existe um único tipo de processo, o \emph{nó}, e todos executam o mesmo binário. Cada nó tem três papéis:
+\textbf{ilha}, que executa o AG em uma thread própria; \textbf{participante da eleição}, que monitora o
+líder; e \textbf{coordenador}, ativo apenas no líder, que inicia o job, recebe relatórios, mantém o melhor
+global e decide a parada. Optamos por nós pares, e não por um mestre fixo, para que a eleição de líder
+fosse necessária de fato: qualquer nó pode assumir a coordenação, e derrubar o líder durante a execução
+não interrompe o trabalho. A lista de membros é estática, definida em um arquivo de configuração igual em
+todas as máquinas.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[node distance=1.2cm and 2.4cm, every node/.style={font=\small},
+    nodo/.style={draw, rounded corners, minimum width=2.4cm, minimum height=0.9cm, align=center},
+    seta/.style={-{Stealth}, thick}]
+  \node[nodo, fill=gray!15] (l) {Nó 3 (líder)\\ilha + coordenador};
+  \node[nodo, below left=of l] (a) {Nó 1\\ilha};
+  \node[nodo, below right=of l] (b) {Nó 2\\ilha};
+  \draw[seta] (l) -- node[above left, align=center]{Heartbeat + estado\\StartJob / StopJob} (a);
+  \draw[seta] (l) -- node[above right]{Heartbeat + estado} (b);
+  \draw[seta, dashed] (a) to[bend left=12] node[below left, align=center]{ReportProgress} (l);
+  \draw[seta, dotted] (a) -- node[below]{Migrate} (b);
+  \draw[seta, dotted] (b) to[bend right=40] node[right]{Migrate} (l);
+  \draw[seta, dotted] (l) to[bend right=40] node[left]{Migrate} (a);
+\end{tikzpicture}
+\caption{Mensagens entre os nós. A migração segue o anel ordenado por ID (1 $\to$ 2 $\to$ 3 $\to$ 1).}
+\label{fig:arq}
+\end{figure}
+
+A Figura~\ref{fig:arq} resume a comunicação. O ciclo de vida é: (1) os nós sobem e iniciam uma eleição;
+(2) o nó de maior ID vivo vence e anuncia \texttt{Coordinator}; (3) após 2\,s de estabilização, o líder
+envia \texttt{StartJob} com o nome da instância e os parâmetros, e cada nó carrega o arquivo localmente,
+o que evita trafegar a matriz de distâncias; (4) as ilhas evoluem, migram em anel e reportam ao líder a
+cada 50 gerações; (5) o líder para o job ao atingir 5000 gerações, 10 rodadas sem melhora ou 120\,s, envia
+\texttt{StopJob} e recebe de cada ilha a melhor rota final.
+
+\begin{table}[ht]
+\centering
+\caption{Principais mensagens (\texttt{node.proto}). Toda mensagem carrega um cabeçalho com
+\texttt{sender\_id}, \texttt{lamport} e \texttt{epoch}.}
+\label{tab:msgs}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+RPC & Sentido & Conteúdo principal \\
+\midrule
+\texttt{Election} / \texttt{Coordinator} & entre pares & ID do líder e nova época \\
+\texttt{Heartbeat} & líder $\to$ todos, 1\,s & ID do job e cópia do estado do coordenador \\
+\texttt{StartJob} / \texttt{StopJob} & líder $\to$ todos & instância e parâmetros do AG / melhor rota final \\
+\texttt{Migrate} & ilha $\to$ vizinho do anel & 5 melhores rotas e a geração \\
+\texttt{ReportProgress} & ilha $\to$ líder & melhor rota, custo médio, geração, tempo do job \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A Tabela~\ref{tab:msgs} lista as mensagens. Todas as chamadas são unárias e assíncronas, para que a thread
+da ilha nunca espere pela rede, e têm \emph{deadline} de 1\,s.
+
+\section{Implementação dos requisitos}
+
+\subsection{Comunicação por RPC (gRPC)}
+
+A comunicação usa gRPC com Protocol Buffers em Java~21. O serviço é definido em \texttt{node.proto}, e o
+código de cliente e servidor é gerado pelo Maven. Para não bloquear o AG, as chamadas de saída usam os
+stubs assíncronos (\texttt{FutureStub}) com \emph{callbacks}. Os migrantes recebidos vão para uma fila
+thread-safe e são incorporados no início da geração seguinte, de forma que a ilha nunca espera migrantes.
+
+\subsection{Eleição de líder: Bully com época}
+
+Uma eleição começa na inicialização, quando o líder fica 3\,s sem enviar heartbeat ou quando uma chamada a
+ele falha. O nó envia \texttt{Election} aos nós de ID maior. Se ninguém responder em 1,5\,s, ele vence,
+incrementa a época e anuncia \texttt{Coordinator}. Se alguém responder, ele espera o anúncio por até 4\,s
+e, caso não chegue, recomeça. Acrescentamos ao Bully uma \textbf{época}: um contador que aumenta a cada
+novo líder e viaja em todo cabeçalho. Um nó só aceita um líder cuja época não seja menor que a sua, o que
+impede que um líder antigo volte a dar ordens e descarta mensagens atrasadas de líderes anteriores.
+
+\subsection{Relógios lógicos: Lamport}
+
+Cada nó mantém um relógio de Lamport, incrementado em eventos locais relevantes e em cada envio. No
+recebimento, o relógio passa a $\max(\textit{local}, \textit{recebido}) + 1$, e empates são desfeitos pelo
+ID do nó. O relógio tem três usos. (1) \textbf{Log global ordenado}: cada nó grava seus eventos em um
+arquivo JSON, e a ferramenta \texttt{LogMerger} junta os arquivos em uma linha do tempo ordenada por
+$(\textit{lamport}, \textit{nó})$ e confere se todo recebimento de migração aparece depois do seu envio.
+(2) \textbf{Desempate no melhor global}: entre soluções de mesmo custo, o líder fica com a encontrada
+primeiro na ordem lógica. (3) \textbf{Descarte de relatórios atrasados}: um relatório com Lamport menor
+que o último aceito do mesmo nó é ignorado. Ao reiniciar, o nó retoma o relógio do próprio log, para que
+seus eventos não fiquem fora de ordem.
+
+\subsection{Controle de réplicas}
+
+\textbf{Estado do coordenador (primário-backup).} O líder (primário) envia em todo heartbeat uma cópia do
+seu estado: job, melhor global, tempo decorrido, maior geração, rodadas sem melhora e último job
+encerrado. Cada nó (backup) guarda só a cópia mais nova, ordenada por época e versão. Quem vence uma
+eleição restaura essa cópia e continua de onde o líder anterior parou, sem reiniciar o job nem perder o
+melhor global. Além disso, cada nó devolve a cópia que conhece na resposta ao \texttt{Coordinator}. Isso
+cobre o nó que acabou de religar e, por ter o maior ID, vence a eleição sem ter recebido nenhum
+heartbeat. A replicação é assíncrona, então o backup pode estar até cerca de 1\,s atrás do primário. Para
+um AG isso é aceitável: no pior caso perde-se uma melhora, que volta no relatório seguinte. As cópias são
+fundidas de forma monótona: uma cópia só substitui um valor se ele for melhor (custo menor ou geração
+maior).
+
+\textbf{Checkpoint das populações.} A cada 250 gerações, cada ilha grava sua população em disco. A
+gravação é atômica: o arquivo é escrito em um temporário e depois renomeado, para que uma queda no meio
+nunca deixe um checkpoint corrompido. Uma ilha que volta ao job retoma do checkpoint, desde que ele seja do
+mesmo job e da mesma instância.
+
+\section{Tratamento de falhas e testes}
+
+A Tabela~\ref{tab:falhas} resume as falhas tratadas. Para testar partição e perda de mensagens de forma
+repetível, sem mexer em firewall, implementamos uma injeção de falhas que corta a comunicação com nós
+escolhidos ou descarta um tipo de RPC recebido.
+
+\begin{table}[ht]
+\centering
+\caption{Falhas tratadas e como foram testadas.}
+\label{tab:falhas}
+\small
+\begin{tabular}{@{}p{3.3cm}p{7.2cm}p{3.6cm}@{}}
+\toprule
+Falha & Tratamento & Teste \\
+\midrule
+Queda do líder & Nova eleição após 3\,s sem heartbeat; o novo líder restaura a réplica & automatizado e demo \\
+Líder antigo volta & Ao ver uma época maior, deixa de coordenar na hora (\emph{fencing}) e entra na eleição & automatizado e demo \\
+Queda de ilha & Vizinho suspeito sai do anel; sondas vazias detectam a volta & automatizado e demo \\
+Ilha volta & Pede o job pelo heartbeat e retoma do checkpoint & automatizado e demo \\
+\texttt{StopJob} perdido & Heartbeat informa o último job encerrado; a ilha para sozinha & automatizado \\
+Partição de rede & Cada lado elege um líder; na cura, a maior época prevalece & automatizado \\
+Mensagem atrasada & Descartada por época ou por Lamport & automatizado \\
+Migrante inválido & Só permutações válidas entram; o custo é recalculado & automatizado \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Os 42 testes automatizados incluem cenários com nós reais conversando por gRPC em localhost. Também
+fizemos uma demonstração com processos reais, com os relógios de parede dos nós propositalmente
+defasados. Nela, o nó~3 (líder) foi derrubado e o nó~2 assumiu em cerca de 4\,s com época~2, restaurando
+a réplica. O nó~3 religado se anunciou com época~1, foi recusado, aprendeu a época atual e venceu com
+época~3, recebendo o estado do nó~2. O nó~1 foi derrubado e, ao voltar, retomou a população da geração
+500. O job seguiu o mesmo do início ao fim. Das 80 migrações conferidas no log, nenhuma ficou fora de
+ordem por Lamport, enquanto 50 apareceriam invertidas se ordenadas pelos relógios de parede.
+
+\section{Análise de desempenho}
+
+Comparamos 1, 2, 4 e 8 nós na instância \texttt{kroA100}, com 20\,s por execução e 5 sementes, todos na
+mesma máquina (Intel i7-1255U, com 2 núcleos de desempenho e 8 de eficiência, e 8\,GB de RAM). Cada ilha
+mantém população de 200, de modo que mais nós significa mais população total. A Figura~\ref{fig:perf}
+mostra os resultados.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}
+\begin{axis}[name=gap, width=6cm, height=4.4cm, ybar, bar width=12pt,
+    xlabel={Nós}, ylabel={Gap final médio (\%)}, symbolic x coords={1,2,4,8}, xtick=data,
+    ymin=0, ymax=14, nodes near coords, nodes near coords style={font=\scriptsize},
+    every node near coord/.append style={/pgf/number format/precision=1}]
+  \addplot+[error bars/.cd, y dir=both, y explicit]
+    coordinates {(1,4.62) +- (0,3.47) (2,8.46) +- (0,3.59) (4,4.50) +- (0,1.72) (8,4.24) +- (0,2.77)};
+\end{axis}
+\begin{axis}[at={(gap.east)}, anchor=west, xshift=1.5cm, width=6cm, height=4.4cm,
+    xlabel={Nós}, ylabel={Gerações/s (total)}, xtick={1,2,4,8}, ymin=0, ymax=30000,
+    legend style={font=\scriptsize, at={(0.02,0.98)}, anchor=north west},
+    scaled y ticks=false, yticklabel style={/pgf/number format/fixed}]
+  \addplot+[mark=*] coordinates {(1,6628) (2,7645) (4,8456) (8,7218)};
+  \addlegendentry{cluster}
+  \addplot+[mark=square*, dashed] coordinates {(1,6628) (4,20176) (8,27571)};
+  \addlegendentry{JVMs sem rede}
+\end{axis}
+\end{tikzpicture}
+\caption{À esquerda, gap final médio com desvio padrão (5 sementes, 20\,s). À direita, vazão total do
+cluster comparada à de JVMs independentes, sem comunicação, rodando ao mesmo tempo na mesma máquina.}
+\label{fig:perf}
+\end{figure}
+
+A qualidade final ficou parecida com 1, 4 e 8 nós (gap médio entre 4,2\% e 4,6\%), e o desvio caiu com 4
+e 8 nós, isto é, o resultado ficou mais estável. Com 2 nós o gap foi pior (8,5\%), mas o desvio é grande
+para apenas 5 sementes, e não tiramos conclusão desse ponto. Já a vazão total quase não cresceu: de 6628
+gerações/s com 1 nó para 8456 com 4 e 7218 com 8. Por consequência, o tempo até o melhor global atingir
+gap de 10\% aumentou de 0,2\,s (1 nó) para 0,6\,s (4 nós) e 1,1\,s (8 nós), um \emph{speedup} menor que 1.
+
+Investigamos a causa. JVMs independentes, sem comunicação, rodando ao mesmo tempo somam cerca de 20 mil
+gerações/s com 4 processos e 27,5 mil com 8, mas o cluster de 4 nós ficou entre 8,5 mil e 11,5 mil.
+Espaçando a migração e os relatórios de 50 para 500 gerações, o mesmo cluster subiu para cerca de 16,9 mil,
+o que mostra que a troca frequente de mensagens tem custo alto nessa máquina. Um perfil com o Java Flight
+Recorder confirmou que a thread da ilha não fica bloqueada: ela gasta o tempo no próprio AG, mas só obtém
+CPU em cerca de metade do tempo. Cada JVM ocupa perto de 1,8 núcleo (ilha, thread de rede e compilador
+JIT), e com 4 JVMs a máquina chegou a 80--95\% de uso. Além disso, ilhas nos núcleos de eficiência fizeram
+cerca de 35\% menos gerações que as dos núcleos de desempenho. Concluímos que o gargalo do experimento é a
+máquina única, somada ao custo das mensagens, e não o algoritmo distribuído em si. O sistema já pode ser
+executado em máquinas separadas na rede local, bastando trocar os endereços na configuração.
+
+\section{Desafios encontrados}
+
+\textbf{Cancelamento por contexto do gRPC.} Mensagens enviadas de dentro de um handler herdavam o contexto
+da requisição recebida e eram canceladas quando ela terminava. A falha era intermitente: um reenvio de
+\texttt{StartJob} às vezes chegava e às vezes não. A solução foi enviar a partir do contexto raiz.
+
+\textbf{Líder religado iniciando outro job.} Um líder que voltava sem memória não sabia do job em
+andamento e, se nenhum relatório chegasse durante a estabilização, iniciava um job novo por cima do atual.
+Resolvemos fazendo cada nó informar o job, e depois também o estado replicado, na resposta ao
+\texttt{Coordinator}.
+
+\textbf{Época de um nó religado.} O nó religado volta com época 0 e, por ter o maior ID, se anuncia com
+época 1, que os outros recusam. A recusa traz a época atual: o nó a aprende, repete a eleição e vence com
+uma época maior. É o mesmo mecanismo de \emph{fencing} que destitui o líder de uma partição quando ela se
+desfaz.
+
+\textbf{Testes que passavam pelo motivo errado.} O teste da réplica passava mesmo sem restauração, porque
+o novo líder recebia um relatório a tempo. Alargamos as rodadas para que só a réplica explicasse o
+resultado e confirmamos que, desligando a restauração, o teste falha.
+
+\textbf{Ambiente de testes.} No Git Bash do Windows, \texttt{kill -9} encerra só o processo intermediário,
+e não a JVM, e uma execução pareceu funcionar sem que nenhuma queda tivesse ocorrido. Também foi preciso
+um freio opcional por geração na demonstração, porque sem ele o job terminava antes de dar tempo de
+derrubar o líder.
+
+\section{Papel de cada integrante}
+
+% TODO: trocar "Integrante N" pelos nomes e ajustar ao que cada um fez de fato.
+\begin{itemize}
+  \item \textbf{Integrante 1 -- problema e algoritmo genético:} leitura das instâncias da TSPLIB e matriz
+    de distâncias; ilha e operadores genéticos (torneio, OX, inversão, elitismo); fila de migrantes e
+    validação dos migrantes recebidos; checkpoint das populações em disco; comparação de 1 contra 3 ilhas.
+  \item \textbf{Integrante 2 -- comunicação e falhas de rede:} definição do \texttt{node.proto}; servidor e
+    clientes gRPC com \emph{deadlines} e chamadas assíncronas; anel de migração com nós suspeitos e sondas;
+    injeção de falhas (partição e perda de mensagens); configuração do cluster e build com Maven.
+  \item \textbf{Integrante 3 -- eleição e coordenação:} algoritmo Bully com época e \emph{fencing};
+    monitoramento do líder por heartbeat; coordenador (início do job, relatórios, critérios de parada,
+    \texttt{StopJob}); replicação primário-backup do estado do coordenador e sua restauração.
+  \item \textbf{Integrante 4 -- relógios lógicos e avaliação:} relógios de Lamport e log de eventos;
+    \texttt{LogMerger} e verificação de causalidade; regras do melhor global (desempate e descarte de
+    relatórios atrasados); testes de cluster e scripts de demonstração; análise de desempenho e diagnóstico.
+\end{itemize}
+
+\section{Conclusão e melhorias futuras}
+
+Construímos um AG distribuído no modelo de ilhas em que todos os nós são pares. A eleição Bully com época
+garante um único coordenador mesmo após quedas e partições, os relógios de Lamport dão uma linha do tempo
+causalmente consistente, e a replicação do estado do coordenador, junto com os checkpoints das
+populações, permite que o job sobreviva à queda de qualquer nó sem recomeçar. Os testes automatizados e a
+demonstração com processos reais confirmaram esses comportamentos.
+
+Na análise de desempenho em uma única máquina, mais nós deixaram o resultado mais estável, mas não mais
+rápido, devido à disputa por CPU e ao custo das mensagens. Como melhorias, propomos: executar os
+experimentos em máquinas separadas; espaçar ou agrupar migrações e relatórios; acrescentar busca local
+(2-opt) ao AG, que hoje converge cedo; persistir também o estado do coordenador em disco; e permitir a
+entrada dinâmica de nós no cluster.
+
+\bibliographystyle{sbc}
+\bibliography{referencias}
+\nocite{*}
+
+\end{document}

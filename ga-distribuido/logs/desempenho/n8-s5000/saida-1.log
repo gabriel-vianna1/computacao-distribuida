@@ -1,0 +1,6 @@
+20:21:21.057 INFO  no 1 ouvindo na porta 50071
+20:21:21.072 INFO  iniciando eleicao: inicializacao
+20:21:22.857 INFO  lider agora e o no 3, epoca 1
+20:21:23.027 INFO  lider agora e o no 8, epoca 1
+20:21:23.825 INFO  ilha entrou no job-1795476083752
+20:21:31.843 WARN  nao consegui gravar o checkpoint: java.nio.file.AccessDeniedException: logs\desempenho\n8-s5000\checkpoints\node-1.ckpt.tmp -> logs\desempenho\n8-s5000\checkpoints\node-1.ckpt

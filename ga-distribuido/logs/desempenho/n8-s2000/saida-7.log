@@ -1,0 +1,11 @@
+20:15:45.790 INFO  no 7 ouvindo na porta 50077
+20:15:45.818 INFO  iniciando eleicao: inicializacao
+20:15:47.203 INFO  lider agora e o no 1, epoca 1
+20:15:47.404 INFO  iniciando eleicao: lider com ID menor que o meu
+20:15:47.406 INFO  lider agora e o no 2, epoca 1
+20:15:47.407 INFO  iniciando eleicao: lider com ID menor que o meu
+20:15:47.410 INFO  lider agora e o no 3, epoca 1
+20:15:47.416 INFO  iniciando eleicao: lider com ID menor que o meu
+20:15:47.608 INFO  lider agora e o no 8, epoca 1
+20:15:47.632 INFO  iniciando eleicao: Election recebido do no 6
+20:15:48.257 INFO  ilha entrou no job-1795475748132

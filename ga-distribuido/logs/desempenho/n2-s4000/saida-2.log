@@ -1,0 +1,26 @@
+20:18:32.414 INFO  no 2 ouvindo na porta 50072
+20:18:32.422 INFO  iniciando eleicao: inicializacao
+20:18:32.423 INFO  no 2 e o lider, epoca 1
+20:18:34.432 INFO  iniciando job-1795475914429 com a instancia kroA100
+20:18:34.445 INFO  ilha entrou no job-1795475914429
+20:18:34.507 INFO  melhor global 69190 (no 2, geracao 50)
+20:18:34.533 INFO  melhor global 53338 (no 2, geracao 100)
+20:18:34.553 INFO  melhor global 41628 (no 2, geracao 150)
+20:18:34.565 INFO  melhor global 40195 (no 1, geracao 100)
+20:18:34.575 INFO  melhor global 31794 (no 2, geracao 200)
+20:18:34.592 INFO  melhor global 30022 (no 1, geracao 150)
+20:18:34.597 INFO  melhor global 29337 (no 2, geracao 250)
+20:18:34.623 INFO  melhor global 27066 (no 1, geracao 200)
+20:18:34.635 INFO  melhor global 25193 (no 2, geracao 300)
+20:18:34.652 INFO  melhor global 24161 (no 2, geracao 350)
+20:18:34.668 INFO  melhor global 23461 (no 2, geracao 400)
+20:18:34.687 INFO  melhor global 23183 (no 2, geracao 450)
+20:18:34.697 INFO  melhor global 23118 (no 1, geracao 350)
+20:18:34.709 INFO  melhor global 23103 (no 2, geracao 500)
+20:18:34.767 INFO  melhor global 23076 (no 2, geracao 650)
+20:18:55.424 INFO  parando job-1795475914429: 20 s de execucao
+20:18:55.440 INFO  ===== RESULTADO job-1795475914429 =====
+20:18:55.440 INFO  instancia: kroA100  motivo da parada: 20 s de execucao
+20:18:55.440 INFO  geracoes: 90732  tempo: 21008 ms
+20:18:55.451 INFO  melhor custo: 23076 (ilha 2)  gap: 8.43%
+20:18:55.451 INFO  rota: [61, 19, 85, 34, 26, 11, 6, 8, 56, 86, 50, 24, 67, 84, 54, 82, 33, 28, 45, 42, 2, 13, 70, 40, 99, 47, 51, 77, 95, 29, 38, 4, 36, 32, 75, 12, 94, 81, 49, 72, 43, 1, 53, 39, 63, 68, 80, 60, 57, 66, 27, 92, 91, 7, 41, 88, 30, 79, 55, 96, 3, 64, 25, 65, 69, 21, 93, 15, 87, 78, 52, 18, 74, 5, 48, 89, 17, 23, 37, 98, 35, 83, 9, 62, 0, 46, 71, 20, 73, 58, 16, 14, 10, 31, 44, 90, 97, 22, 76, 59]

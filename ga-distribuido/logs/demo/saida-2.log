@@ -1,0 +1,22 @@
+20:43:03.953 INFO  no 2 ouvindo na porta 50052
+20:43:03.961 INFO  iniciando eleicao: inicializacao
+20:43:04.324 INFO  lider agora e o no 3, epoca 1
+20:43:04.331 INFO  iniciando eleicao: Election recebido do no 1
+20:43:06.051 INFO  ilha entrou no job-1795477386010
+20:43:12.749 INFO  iniciando eleicao: Election recebido do no 1
+20:43:12.757 WARN  no 3 suspeito
+20:43:14.257 INFO  no 2 e o lider, epoca 2
+20:43:14.258 INFO  assumindo a coordenacao do job-1795477386010
+20:43:14.259 INFO  estado do coordenador restaurado da replica: melhor 51954, geracao 100
+20:43:14.270 INFO  estado do coordenador restaurado da replica: melhor 51954, geracao 100
+20:43:14.432 INFO  melhor global 28461 (no 2, geracao 250)
+20:43:16.126 INFO  melhor global 27300 (no 2, geracao 300)
+20:43:16.130 INFO  melhor global 26966 (no 1, geracao 300)
+20:43:17.807 INFO  melhor global 25537 (no 2, geracao 350)
+20:43:19.479 INFO  melhor global 24816 (no 2, geracao 400)
+20:43:21.157 INFO  melhor global 24137 (no 2, geracao 450)
+20:43:21.482 INFO  no 3 voltou
+20:43:21.503 WARN  epoca 3 maior que a minha (2): deixo de ser lider
+20:43:21.505 INFO  iniciando eleicao: epoca maior vista
+20:43:21.506 INFO  lider agora e o no 3, epoca 3
+20:43:30.264 INFO  iniciando eleicao: Election recebido do no 1

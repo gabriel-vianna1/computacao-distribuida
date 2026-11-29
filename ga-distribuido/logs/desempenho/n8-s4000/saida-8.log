@@ -1,0 +1,51 @@
+20:19:30.313 INFO  no 8 ouvindo na porta 50078
+20:19:30.350 INFO  iniciando eleicao: inicializacao
+20:19:30.369 INFO  no 8 e o lider, epoca 1
+20:19:31.365 WARN  no 4 suspeito
+20:19:32.410 INFO  iniciando job-1795475972403 com a instancia kroA100
+20:19:32.448 INFO  ilha entrou no job-1795475972403
+20:19:32.767 INFO  no 4 voltou
+20:19:32.957 INFO  melhor global 71988 (no 1, geracao 50)
+20:19:32.969 INFO  melhor global 68973 (no 6, geracao 50)
+20:19:33.063 INFO  melhor global 49646 (no 1, geracao 100)
+20:19:33.085 INFO  melhor global 49122 (no 6, geracao 100)
+20:19:33.117 INFO  melhor global 39427 (no 1, geracao 150)
+20:19:33.183 INFO  melhor global 32079 (no 1, geracao 200)
+20:19:33.236 INFO  melhor global 29815 (no 1, geracao 250)
+20:19:33.374 INFO  melhor global 26652 (no 1, geracao 300)
+20:19:33.482 WARN  StartJob nao chegou ao no 4: io.grpc.StatusRuntimeException: DEADLINE_EXCEEDED: CallOptions deadline exceeded after 0.999829400s. Name resolution delay 0.000000000 seconds. [closed=[], open=[[remote_addr=/127.0.0.1:50074]]]
+20:19:33.495 INFO  melhor global 25202 (no 1, geracao 350)
+20:19:33.496 INFO  melhor global 25075 (no 1, geracao 400)
+20:19:33.513 INFO  melhor global 24775 (no 6, geracao 400)
+20:19:33.548 INFO  melhor global 24286 (no 1, geracao 450)
+20:19:33.586 INFO  melhor global 24162 (no 2, geracao 100)
+20:19:33.594 INFO  melhor global 24143 (no 1, geracao 500)
+20:19:33.643 INFO  melhor global 24105 (no 1, geracao 550)
+20:19:33.678 INFO  melhor global 24076 (no 6, geracao 550)
+20:19:33.701 INFO  melhor global 23963 (no 1, geracao 600)
+20:19:33.770 INFO  melhor global 23545 (no 1, geracao 650)
+20:19:33.797 INFO  melhor global 23093 (no 1, geracao 700)
+20:19:33.836 INFO  melhor global 22756 (no 1, geracao 750)
+20:19:33.921 INFO  melhor global 22586 (no 2, geracao 150)
+20:19:33.995 INFO  melhor global 22559 (no 2, geracao 200)
+20:19:34.301 INFO  melhor global 22509 (no 2, geracao 250)
+20:19:34.446 INFO  melhor global 22460 (no 3, geracao 300)
+20:19:34.508 INFO  melhor global 22266 (no 1, geracao 1450)
+20:19:34.580 INFO  melhor global 22200 (no 6, geracao 1400)
+20:19:34.681 INFO  melhor global 22132 (no 2, geracao 300)
+20:19:35.137 INFO  melhor global 22027 (no 4, geracao 300)
+20:19:35.394 INFO  melhor global 22001 (no 4, geracao 400)
+20:19:36.230 INFO  melhor global 21983 (no 6, geracao 3350)
+20:19:36.272 INFO  melhor global 21957 (no 6, geracao 3400)
+20:19:36.293 INFO  melhor global 21945 (no 8, geracao 1150)
+20:19:36.309 INFO  melhor global 21919 (no 6, geracao 3450)
+20:19:36.359 INFO  melhor global 21913 (no 7, geracao 1450)
+20:19:36.418 INFO  melhor global 21651 (no 8, geracao 1200)
+20:19:36.689 INFO  melhor global 21649 (no 1, geracao 3950)
+20:19:47.045 INFO  melhor global 21478 (no 5, geracao 8300)
+20:19:53.357 INFO  parando job-1795475972403: 20 s de execucao
+20:19:53.464 INFO  ===== RESULTADO job-1795475972403 =====
+20:19:53.464 INFO  instancia: kroA100  motivo da parada: 20 s de execucao
+20:19:53.464 INFO  geracoes: 25879  tempo: 21039 ms
+20:19:53.468 INFO  melhor custo: 21478 (ilha 5)  gap: 0.92%
+20:19:53.472 INFO  rota: [99, 47, 29, 38, 95, 77, 51, 4, 36, 32, 75, 12, 94, 81, 1, 53, 39, 63, 43, 49, 84, 67, 72, 68, 80, 24, 86, 50, 60, 57, 66, 27, 92, 46, 0, 62, 89, 48, 5, 91, 7, 41, 88, 30, 79, 55, 96, 74, 18, 3, 64, 25, 65, 69, 21, 93, 15, 87, 52, 78, 17, 23, 37, 98, 35, 83, 9, 71, 20, 73, 58, 16, 14, 10, 31, 44, 90, 97, 22, 76, 59, 61, 34, 85, 26, 11, 19, 56, 8, 6, 54, 82, 33, 28, 45, 42, 2, 13, 70, 40]
