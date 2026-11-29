@@ -1,0 +1,173 @@
+
+\documentclass[12pt]{article}
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{tabularx}
+\usepackage{array}
+\sloppy
+
+\title{Algoritmo genético distribuído em ilhas para o problema do caixeiro viajante}
+% alterar
+\author{Gabriel Costa, Gabriel Diniz, Matheus Coxir, Pedro Félix}
+
+\address{Department of Computer Science \\ Pontifical Catholic University of Minas Gerais
+  (PUC Minas)\\
+     Belo Horizonte, MG -- Brazil
+  \email{\{gabriel.vianna, matheus.coxir\}@sga.pucminas.br}
+  \vspace{-0.3cm} 
+  \email{\{gabriel.vianna.729281, pedro.santos.630242\}@sga.pucminas.br}
+  \vspace{-0.28cm} 
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This report describes a distributed genetic algorithm for the traveling salesman problem. Each process evolves its own population of tours and periodically exchanges selected tours with another island. The processes use gRPC to communicate, the Bully algorithm to elect a coordinator, and Lamport clocks to order events. The second delivery added recovery mechanisms for node failures and an analysis of performance with islands running on one and two computers.
+\end{abstract}
+
+\begin{resumo}
+Este trabalho descreve um algoritmo genético distribuído para o problema do caixeiro-viajante. Cada processo evolui sua própria população de rotas e, periodicamente, troca rotas selecionadas com outra ilha. Os processos usam gRPC para se comunicar, o algoritmo Bully para eleger um coordenador e relógios de Lamport para ordenar eventos. Na segunda entrega, foram adicionados mecanismos de recuperação diante de falhas e uma análise de desempenho com ilhas executadas em um e dois computadores.
+\end{resumo}
+
+\section{Tema escolhido}
+
+Foi escolhido como problema e ser resolvido o clássico problema do caixeiro viajante. Nele, procura-se o circuito de menor custo que visite cada cidade uma vez e retorne ao ponto de partida. O sistema lê instâncias da TSPLIB com coordenadas de um plano de duas dimensões. Para avaliar uma rota determinada, calcula-se a distância euclidiana entre cada par de cidades consecutivas, arredonda cada distância para o inteiro mais próximo e soma o total de trechos utilizados, incluindo o retorno à primeira cidade.
+
+As instâncias usadas nos testes vêm da TSPLIB, uma coleção de problemas do caixeiro-viajante usada como referência para comparar métodos. Neste trabalho, os testes de desempenho usam a instância \texttt{kroA100}, com 100 cidades. Para ela, considera-se como referência o custo ótimo conhecido de 21\,282. Assim, o gap indica, em porcentagem, quanto o custo encontrado ficou acima dessa referência. Um gap menor significa que a rota encontrada ficou mais próxima do custo ótimo.
+
+Para a computação distribuída foram criadas ilhas, em que cada uma mantém uma população de 200 rotas, representadas por permutações das cidades. As sementes variam com o identificador da ilha para que os processos explorem populações iniciais diferentes. A seleção por torneio escolhe a melhor rota entre cinco candidatos aleatórios, e o cruzamento ordenado preserva um segmento de um dos pais e completa a rota na ordem do outro, sem repetir cidades, sendo também possível fazer uma mutação, que inverte um trecho da rota. As taxas de cruzamento e mutação são, respectivamente, 0,9 e 0,2. Assim, as duas melhores rotas de cada geração passam diretamente à seguinte.
+
+\section{Arquitetura e troca de mensagens}
+
+Cada nó executa o mesmo programa Java e conhece os identificadores e endereços dos demais por um arquivo de configuração (config/cluster.properties). Todos os nós mantêm uma ilha e participam da eleição, logo o nó eleito acumula o papel de coordenador.
+
+No início, os nós participam da eleição Bully, que escolhe um coordenador. Todos continua executando suas próprias ilhas, assim como o coordenador. Por sua vez, ele inicia a execução, informa aos participantes qual instância e quais parâmetros usar, recebe relatórios e mantém a melhor rota global encontrada. Para a coordenação, as ilhas enviam relatórios ao líder, que também envia heartbeats e, ao atingir um limite de parada, avisa os nós para encerrar o trabalho.
+
+Na comunicação, cada ilha envia suas melhores rotas ao líder, mas transmite suas rotas diretamente à próxima ilha disponível em um anel ordenado por id. Foi definido que a cada 50 gerações, cada ilha envia ao líder um relatório com sua melhor rota e envia suas cinco melhores rotas à próxima ilha ativa do anel. A receptora guarda em uma fila e as incorpora no início de uma geração, substituindo as piores. Assim, uma ilha pode continuar evoluindo enquanto aguarda a chegada de novas rotas.
+
+Para não sobrecarregar a comunicação, aada nó carrega localmente a instância indicada pelo líder, o que evita transmitir a matriz de distâncias no início, o que assume que cada nó possui as instâncias do lider. Durante a busca, o coordenador compara as rotas recebidas e solicita a parada ao atingir um dos limites que foram definidos: 5.000 gerações em uma ilha, dez rodadas de relatório sem melhora global ou 120 segundos de execução.
+
+Além disso, também foram implementados mecanismos de falha, em que cada ilha passou a salvar em disco sua população e a geração alcançada em intervalos configurados. O arquivo é escrito primeiro como temporário e depois renomeado, para reduzir o risco de deixar um checkpoint incompleto se o processo cair durante a própria gravação. Quando o processo volta, a ilha carrega o checkpoint apenas se ele pertencer à mesma execução (mesmo lider ainda) e à mesma instância. Nesse caso, retoma daquela geração com uma nova sequência de escolhas aleatórias. Porém, se não houver um checkpoint compatível, começa uma população nova com uma semente aleatória para evitar que sejam geradas as mesmas rotas anteriores. O coordenador também envia cópias de seu estado nos heartbeats, para que um novo líder possa recuperar a execução em andamento se ele cair. Se uma ilha vizinha falhar, as migrações tentam alcançar o próximo nó ativo, pulando o nó marcado como "suspeito" até receber uma resposta dele.
+
+\section{Implementação dos requisitos escolhidos}
+
+\subsection{Chamadas remotas com gRPC}
+
+O arquivo \texttt{node.proto} define as sete operações listadas na Tabela~\ref{tab:rpc} e os tipos de mensagem usados pelo Protocol Buffers. Todas são chamadas unárias, ou seja, cada chamada envia uma única requisição e recebe uma única resposta. As mensagens incluem um cabeçalho com o ID do remetente, seu relógio lógico de Lamport e a época de liderança conhecida. Os clientes definem um prazo de resposta para cada chamada e se uma chamada de migração falha, o emissor marca o destino como suspeito e tenta encaminhar os migrantes ao próximo nó ativo do anel.
+
+\begin{table}[htbp]
+\centering
+\caption{Origem, destino e conteúdo das chamadas do serviço distribuído.}
+\label{tab:rpc}
+\small
+\begin{tabularx}{\linewidth}{@{}l >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}X@{}}
+\hline
+\textbf{Chamada} & \textbf{Fluxo} & \textbf{Conteúdo e finalidade} \\
+\hline
+\texttt{Election} & Candidato aos nós de ID maior & Consulta se algum par de maior prioridade está ativo. A resposta informa se ele está disponível. \\
+\texttt{Coordinator} & Eleito aos pares & Anuncia o ID do líder e a época da eleição. O par pode devolver o identificador da execução ativa. \\
+\texttt{Heartbeat} & Líder aos pares & Informa quem coordena e qual execução está em andamento. \\
+\texttt{StartJob} & Líder às ilhas & Distribui o identificador da execução, o nome da instância e os parâmetros. No sentido inverso, uma ilha pede reenvio informando a instância vazia. \\
+\texttt{Migrate} & Ilha à vizinha & Envia a geração e as rotas selecionadas, com custo e ilha de origem. Uma lista vazia serve para sondar um vizinho suspeito. \\
+\texttt{ReportProgress} & Ilha ao líder & Informa geração, melhor rota, custo médio e tempo decorrido da execução. \\
+\texttt{StopJob} & Líder às ilhas & Identifica a execução a encerrar. A resposta traz a melhor rota local e o número de gerações. \\
+\hline
+\end{tabularx}
+\end{table}
+
+\subsection{Eleição de líder pelo algoritmo Bully}
+
+Na inicialização, ou após três segundos sem receber a mensagem periódica do líder (um heartbeat), um nó consulta os pares de ID superior. Se algum responder, o candidato aguarda o anúncio do coordenador. Se o anúncio não chegar dentro do prazo, ele repete a eleição e quando nenhum nó superior responde, o candidato anuncia sua liderança com uma nova época. A época distingue eleições sucessivas, então se dois candidatos anunciam liderança na mesma época, prevalece sempre o de ID maior.
+
+\subsection{Relógios lógicos de Lamport}
+
+Sempre ao enviar uma mensagem, o processo incrementa seu contador lógico e inclui o valor no cabeçalho. Ao receber uma mensagem ele atualiza o contador pela regra $L \leftarrow \max(L,L_{\mathrm{recebido}})+1$. Logo, o recebimento tem marca lógica sempre maior que o envio correspondente. Além disso, cada nó registra seus eventos localmente e ao final, o \texttt{LogMerger} reúne os arquivos e os ordena pelo par (marca lógica, ID do nó), com o ID considerado como critério de desempate entre marcas iguais.
+
+O coordenador também usa o relógio para descartar um relatório de rotas com marca inferior à última aceita do mesmo remetente. Se dois relatórios trazem rotas de mesmo custo, o par (marca lógica, ID) determina qual delas permanece como melhor global. Para fins de teste, foi feita uma execução de demonstração da Entrega 2, conferindo 80 pares de envio e recebimento de migrantes, que mostraram não ter violações da ordem causal definida por Lamport. Esse resultado complementa a verificação descrita anteriormente e mostra que a ordenação permanece consistente durante a execução do sistema.
+
+\section{Desafios encontrados}
+
+A passagem dos testes em uma única máquina para dois computadores trouxe desafios de sincronização e coleta dos resultados. Como cada máquina iniciava seus processos separadamente, foi preciso alinhar o horário de início das execuções e reservar uma janela para os processos subirem e encerrarem. O líder também aguarda dois segundos antes de iniciar o trabalho para sincronizar. Durante essa entrada, alguns nós são marcados temporariamente como suspeitos, mas todos os nós se recuperaram e as execuções terminaram. Foi importante distinguir esse atraso inicial de uma queda durante o trabalho.
+
+Outro ajuste foi reunir os registros das duas máquinas antes de calcular a vazão. Cada computador grava localmente as gerações de suas ilhas. Por isso, os arquivos das duas máquinas foram reunidos por execução antes de gerar o relatório. Os dados de melhor rota e de tempo até um gap alvo já eram registrados pelo líder, que acompanha o conjunto das ilhas.
+
+A execução em máquinas diferentes também tornou visível a diferença entre seus relógios físicos. No teste com oito ilhas, foram conferidas 16\,976 migrações: nenhuma violou a ordem causal de Lamport, mas 2\,967 pareceriam invertidas se a análise usasse apenas os horários registrados pelos computadores.
+
+Por fim, a primeira bateria completa foi interrompida quando o notebook entrou em suspensão devido ao tempo necessário para executar todo o algoritmo, o que foi fácilmente resolvido alterando configurações no sistema operacional para adiar a suspensão.Também foram corrigidos problemas da implementação, como chamadas gRPC canceladas ao fim de uma requisição e a disputa entre anúncios de liderança na mesma época.
+
+\section{Tratamento de falhas}
+
+A segunda entrega acrescentou recursos para lidar com a queda e o retorno de nós. De forma simples, caso o coordenador deixe de enviar heartbeats, os outros nós iniciam uma nova eleição. O novo líder pode recuperar uma cópia do estado da execução, incluindo a melhor rota global conhecida. As épocas das eleições ajudam os nós a reconhecer um líder antigo que volte a participar e a seguir a eleição mais recente.
+
+As ilhas também podem continuar de onde pararam. Ao reiniciar, um nó procura um checkpoint correspondente à execução e à instância atual; se encontrar, retoma sua população a partir dele. Além disso, se uma ilha vizinha ficar indisponível, as migrações tentam seguir para o próximo nó ativo. Heartbeats também ajudam a perceber o retorno de participantes e a recuperar mensagens de parada que não tenham chegado.
+
+O projeto inclui testes de situações como queda do líder, retorno de uma ilha, perda de uma mensagem de parada e recuperação de uma partição de rede. As falhas de comunicação podem ser simuladas pelo próprio programa, o que permite repetir esses cenários sem alterar a rede física. Na demonstração descrita na documentação do código, um líder foi substituído após uma queda, uma ilha reiniciada retomou a execução de um checkpoint e o trabalho foi concluído.
+
+\section{Testes de desempenho com um e dois computadores}
+
+Para comparar a execução em uma máquina com a execução distribuída em duas, foram usadas cinco sementes e a instância \texttt{kroA100} (que possui 100 cidades). Cada execução em média 20 segundos, com parada por tempo. Foram comparadas execuções com 1, 2, 4 e 8 ilhas, sendo cada uma com população de 200 rotas envolvendo essas 100 cidades. No teste com dois computadores, as ilhas foram divididas igualmente entre as máquinas, exceto no caso de uma ilha, executado apenas no computador principal (maior poder computacional em relação ao outro computador testado).
+
+Os testes foram realizados em 1 notebook e 1 computador desktop, em uma rede local cabeada em condições ideais, sem instabilidades e outros dispositivos utilizando a rede. O desktop possui a CPU \texttt{i7-12700}, enquanto o notebook possui a CPU \texttt{i7-1255U}, o que deixa o desktop em vantagem em termos de poder computacional.
+
+Para uma melhor visualização dos resultados, foi montada a Tabela~\ref{tab:desempenho}, que resume a vazão total, sua escala em relação à configuração de uma ilha no mesmo cenário e o gap médio em relação ao custo ótimo conhecido.
+
+\begin{table}[htbp]
+\centering
+\caption{Vazão e qualidade das soluções nos testes com um e dois computadores.}
+\label{tab:desempenho}
+\small
+\begin{tabular}{c|rr|rr}
+\hline
+& \multicolumn{2}{c|}{1 computador} & \multicolumn{2}{c}{2 computadores} \\
+Ilhas & Vazão (ger./s) & Escala & Vazão (ger./s) & Escala \\
+\hline
+1 & 6\,628 & 1,00$\times$ & 8\,565 & 1,00$\times$ \\
+2 & 7\,645 & 1,15$\times$ & 10\,482 & 1,22$\times$ \\
+4 & 8\,456 & 1,28$\times$ & 19\,722 & 2,30$\times$ \\
+8 & 7\,218 & 1,09$\times$ & 36\,332 & 4,24$\times$ \\
+\hline
+\multicolumn{5}{c}{Gap médio em relação ao ótimo} \\
+\hline
+Ilhas & \multicolumn{2}{c|}{1 computador} & \multicolumn{2}{c}{2 computadores} \\
+1 & \multicolumn{2}{c|}{4,62\%} & \multicolumn{2}{c}{4,62\%} \\
+2 & \multicolumn{2}{c|}{8,46\%} & \multicolumn{2}{c}{6,32\%} \\
+4 & \multicolumn{2}{c|}{4,50\%} & \multicolumn{2}{c}{7,03\%} \\
+8 & \multicolumn{2}{c|}{4,24\%} & \multicolumn{2}{c}{2,21\%} \\
+\hline
+\end{tabular}
+\end{table}
+
+A vazão representa o total de gerações concluídas por segundo, somando as ilhas de uma execução. A vazão relativa compara esse valor com o da configuração de uma ilha no mesmo cenário. Por exemplo, 4,24$\times$ significa que a configuração de oito ilhas concluiu, em média, 4,24 vezes mais gerações por segundo do que a configuração de uma ilha, no teste com dois computadores. Como o número de ilhas também aumenta a população total em busca, essa comparação indica o crescimento do trabalho processado por segundo; não é uma medida de quanto tempo seria necessário para concluir uma tarefa fixa.
+
+Ao longo dos testes, notou-se que em um computador, adicionar ilhas aumentou pouco a vazão. O melhor resultado foi 1,28 vezes a vazão de uma ilha, com quatro ilhas. Com oito, a escala caiu para 1,09 vezes. Nesse cenário, os processos disputam os mesmos recursos da máquina, o que é totalmente esperado. Com dois computadores, a vazão cresceu com o número de ilhas, chegando a 4,24 vezes a base com oito ilhas, o que era um resultado esperado tendo em vista o uso compartilhado do processamento nesse cenário em relação ao cenário com 1 computador disputando recursos. Essa comparação também mostra que o computador desktop (cenário com 1 computador) é responsável pela maioria das vazão no cenário com o desktop (computador 1) + notebook. A escala dentro de cada cenário permite uma comparação mais adequada do efeito de adicionar ilhas sobre o mesmo cenário.
+
+Na qualidade das soluções, o caso de oito ilhas em dois computadores teve o menor gap médio da tabela, de 2,21\%. Importante ressaltar que, as TSPLIB que fornece a instância com 100 cidades, também oferece a rota ótima, o que permite comparar a rota encontrada entre os testes com a rota ideal daquela instância, sendo o gap essa diferença percentual. Assim, com essa configuração, as 5 execuções também atingiram gap de até 5\% em cerca de 0,2 segundo. Já com uma ilha, 3 das cinco execuções alcançaram esse valor. Como foram usadas 5 sementes, os resultados das demais configurações devem ser lidos como uma tendência, e não como uma conclusão definitiva. A computação distribuída tem como objetivo acelerar esse processo, o que pode gerar resultados melhores como consequência.
+
+\section{Conclusão}
+
+O trabalho desenvolveu um algoritmo genético distribuído em ilhas para buscar rotas de menor custo no problema do caixeiro-viajante. Além da troca de rotas entre os nós, a segunda entrega acrescentou recursos para lidar com falhas, como a eleição de um novo líder, a recuperação do estado da execução e a retomada de ilhas a partir de checkpoints.
+
+Nos testes de desempenho, adicionar ilhas em um único computador aumentou pouco a vazão: com oito ilhas, ela chegou a 1,09 vezes a configuração de uma ilha. Com dois computadores, a mesma configuração chegou a 4,24 vezes. O menor gap médio também ocorreu com oito ilhas em dois computadores, com 2,21\%. Os resultados indicam que distribuir as ilhas entre máquinas trouxe ganhos de processamento neste experimento, enquanto executar mais processos na mesma máquina limitou esse crescimento, o que já era esperado.
+
+Contudo, ainda existem algumas limitações. Nos experimento, foram usadas configurações de computadores diferentes, e cada grupo de resultados foi calculado a partir de cinco sementes distintas. Por isso, os valores absolutos de vazão entre os cenários não devem ser comparados diretamente, e os resultados de qualidade devem ser vistos como uma tendência. Ainda assim, os testes mostram como a distribuição em máquinas separadas pode ampliar a quantidade de gerações exploradas no mesmo intervalo de tempo.
+
+\section{Participação dos integrantes}
+
+A divisão de responsabilidades da primeira entrega envolveu em separar o trabalho em 4 partes:
+\begin{itemize}
+  \item \textbf{Gabriel Costa (algoritmo genético).} Implementar a avaliação das rotas, os operadores genéticos e a evolução de cada ilha. Selecionar as rotas para migração e incorporar as recebidas à população.
+  
+  \item \textbf{Gabriel Diniz (comunicação entre os nós).} Definir as mensagens em Protocol Buffers, integrar clientes e serviços gRPC e verificar o envio de comandos, rotas e relatórios entre os processos.
+  
+  \item \textbf{Matheus Coxir (relógios lógicos e registros).} Integrar o relógio de Lamport ao envio e ao recebimento de mensagens, reunir os registros dos nós e verificar se cada envio de migrantes precede seu recebimento na ordenação lógica, além de realizar os testes distribuídos.
+
+  \item \textbf{Pedro Félix (eleição de líder).}  Implementar o algoritmo Bully, monitorar o líder por mensagens periódicas e testar a eleição de um novo coordenador após a queda do líder.
+\end{itemize}
+
+Além disso, todos os membros participaram na escrita e revisão do relatório e no tratamento de falhas envolvendo cada divisão.
+
+\end{document}
