@@ -2,10 +2,6 @@
 
 Trabalho prático de Computação Distribuída — PUC Minas, 2026.2. Resolve o TSP com ilhas que migram em anel.
 
-- **Entrega 1:** gRPC, eleição Bully com época e relógios de Lamport ([`../plano-entrega1.md`](../plano-entrega1.md)).
-- **Entrega 2:** tratamento de falhas, controle de réplicas (estado do coordenador replicado e checkpoint das populações) e análise de desempenho com 1, 2, 4 e 8 nós.
-
-As decisões, os desafios e os números medidos estão em [`NOTAS-DESENVOLVIMENTO.md`](NOTAS-DESENVOLVIMENTO.md).
 
 ## Compilar e testar
 
